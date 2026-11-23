@@ -1,5 +1,86 @@
 [
  {
+  "url": "https://www.torsas.se/wp-content/uploads/binau_protokoll_121121.pdf",
+  "titel": "BIN AU Protokoll 121121",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "b69123c3f5feda638a4db8bb11cc7403720a8e8f5e59b06c6ed0dd0c2e271c70",
+  "sökning": 3,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 15,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.torsas.se/wp-content/uploads/binau_protokoll_121024.pdf",
+  "titel": "BIN AU Protokoll 121024",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "33d3d3282325c66781b69cff7924d47eb2a860c100c237471c2826a216b55161",
+  "sökning": 3,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 13,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.torsas.se/wp-content/uploads/binau_protokoll_120926.pdf",
+  "titel": "BIN AU Protokoll 120926",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "cb47b601e4f51fccfd10320d93b38a737c05e36fdf41b28ccba52c15388beb6a",
+  "sökning": 3,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 18,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.torsas.se/wp-content/uploads/binau_protokoll_120829.pdf",
+  "titel": "BIN AU Protokoll 120829",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "b73021426b712d1dd3cba3ca000764b36d456c2f43e5078a1b154dbdbb4739e1",
+  "sökning": 3,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 18,
+  "nämner_reformen": true,
+  "ord": [
+   "lärares arbetstid"
+  ],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 2,
+    "ord": "lärares arbetstid",
+    "reform": true,
+    "utdrag": "§ 77 Skrivelse Flytta ej Gullaboskola 4-5-6 till Torsås § 78 Framställan till bildningsnämnden om förläggning av lärares arbetstid § 79 Korrespondensgymnasiets fortlevnad § 80 Kurser och konferenser Justerandes signaturer",
+    "belopp_nara": false
+   },
+   {
+    "sida": 15,
+    "ord": "lärares arbetstid",
+    "reform": true,
+    "utdrag": "2012-08-29 AU § 78/12 12/BIN0128 Framställan till bildningsnämnden om förläggning av lärares arbetstid Ärendebeskrivning Framställan från lärare på Korrespondensgymnasiet har inlämnats till bildningsnä",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 3
+ },
+ {
   "url": "https://www.torsas.se/wp-content/uploads/binau_protokoll_130320.pdf",
   "titel": "BIN AU Protokoll 130320",
   "typ": "pdf",

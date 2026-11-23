@@ -1,0 +1,248 @@
+[
+ {
+  "id": "vellinge",
+  "kommun": "Vellinge",
+  "lan": "Skåne län",
+  "status": 5,
+  "poang": 19,
+  "skal": [
+   "1 ny(a) budgethandling(ar) för 2027 nämner reformen",
+   "belopp står nära reformorden",
+   "ny budgethandling för 2027 i en kommun som ännu inte gått att bedöma",
+   "titeln anger budget eller plan för 2027",
+   "fullmäktige sammanträdde eller planerade budgetbeslut 2026-11-20"
+  ],
+  "dokument": [
+   "https://vellinge.se/download/18.46606cd71a1c49895f761d4c/1795080264182/F%C3%B6rslag%20till%20budget%202027-2029%20med%20ekonomisk%20plan.pdf",
+   "https://vellinge.se/download/18.46606cd71a1c49895f74ed17/1794931847306/Bilaga%201%20F%C3%B6rslag%20till%20Taxor%20och%20avgifter%20Budget%202027.pdf"
+  ]
+ },
+ {
+  "id": "sigtuna",
+  "kommun": "Sigtuna",
+  "lan": "Stockholms län",
+  "status": 5,
+  "poang": 15,
+  "skal": [
+   "1 ny(a) budgethandling(ar) för 2027 nämner reformen",
+   "belopp står nära reformorden",
+   "ny budgethandling för 2027 i en kommun som ännu inte gått att bedöma"
+  ],
+  "dokument": [
+   "https://docs.netpublicator.com/api/public/r23934199/document/0616ce588a073c13edd4-e3cb-48b5-aa3f-6a77cd3ec36c?hash=2a0ff1fb64f2217-9a76378b0fe91034829-4ac75a7ed2f210259600-8d62d8eceecd10259615",
+   "https://docs.netpublicator.com/api/public/r23934199/document/aed8a167a777fec40b69-7bf2-4f79-a8cd-8eded014b54d?hash=2a0ff1fb64f2217-58b374bb0b891034821-7683bdfc4d6810285088-352a340bcb3d10285115",
+   "https://docs.netpublicator.com/api/public/r23934199/document/aac9a956740bc975bb9c-75ba-4154-822f-463260cee782?hash=2a0ff1fb64f2217-9a76378b0fe91034829-4ac75a7ed2f210259600-8d62d8eceecd10259615",
+   "https://docs.netpublicator.com/api/public/r23934199/document/9c1f547e18a8047372fe-86c9-43b3-a55c-a062faa5eebc?hash=2a0ff1fb64f2217-9a76378b0fe91034829-4ac75a7ed2f210259600-8d62d8eceecd10259615",
+   "https://docs.netpublicator.com/api/public/r23934199/document/4eae729253a3bb35c3c8-fd1d-4711-b58d-3526e5a84d9f?hash=2a0ff1fb64f2217-58b374bb0b891034821-7683bdfc4d6810285088-1c356f4a2aaf10285121",
+   "https://docs.netpublicator.com/api/public/r23934199/document/7d1f1a03d0e3145b3036-fe23-4817-8457-ead0479d6b50?hash=2a0ff1fb64f2217-58b374bb0b891034821-7683bdfc4d6810285088-1c356f4a2aaf10285121",
+   "https://docs.netpublicator.com/api/public/r23934199/document/a3aaea02b2a3744a03f4-789f-4789-b1cd-b0fdb471c221?hash=2a0ff1fb64f2217-58b374bb0b891034821-7683bdfc4d6810285088-1c356f4a2aaf10285121",
+   "https://docs.netpublicator.com/api/public/r23934199/document/9b8d3e7ba736d048a74f-cb49-405c-87e9-73851ee0c8d9?hash=2a0ff1fb64f2217-58b374bb0b891034821-7683bdfc4d6810285088-1c356f4a2aaf10285121",
+   "https://docs.netpublicator.com/api/public/r23934199/document/95b8c60fbc7f460b3acb-9629-498c-8dab-65b3a67d4e01?hash=2a0ff1fb64f2217-58b374bb0b891034821-7683bdfc4d6810285088-1c356f4a2aaf10285121",
+   "https://docs.netpublicator.com/api/public/r23934199/document/f760c16505b9565c6ab3-3728-40a7-aa44-e02438249523?hash=2a0ff1fb64f2217-58b374bb0b891034821-7683bdfc4d6810285088-1c356f4a2aaf10285121",
+   "https://docs.netpublicator.com/api/public/r23934199/document/ece4a893fb25dff6caea-50ab-4961-b30f-2a4720aa1516?hash=2a0ff1fb64f2217-58b374bb0b891034821-7683bdfc4d6810285088-1c356f4a2aaf10285121",
+   "https://docs.netpublicator.com/api/public/r23934199/document/46ed79c15e8fab340094-502b-4356-ae43-6ad41741df41?hash=2a0ff1fb64f2217-9a76378b0fe91034829-55678188b1c39374090-e370c52dd9b89374120",
+   "https://docs.netpublicator.com/api/public/r23934199/document/d691038920efd438b388-3d0e-43b3-b6da-d52d4dcc18f6?hash=2a0ff1fb64f2217-9a76378b0fe91034829-55678188b1c39374090-e370c52dd9b89374120",
+   "https://docs.netpublicator.com/api/public/r23934199/document/d17672f968403d1e43eb-44a4-4eb2-bff8-356a8150bcf1?hash=2a0ff1fb64f2217-58b374bb0b891034821-7683bdfc4d6810285088-352a340bcb3d10285115"
+  ]
+ },
+ {
+  "id": "arjang",
+  "kommun": "Årjäng",
+  "lan": "Värmlands län",
+  "status": 5,
+  "poang": 12,
+  "skal": [
+   "ny budgethandling för 2027 i en kommun som ännu inte gått att bedöma",
+   "titeln anger budget eller plan för 2027 men reformorden saknas: kandidat för status 4 Ej nämnt",
+   "fullmäktige sammanträdde eller planerade budgetbeslut 2026-11-23"
+  ],
+  "dokument": [
+   "https://docs.netpublicator.com/api/public/r95515467/document/58b5a894295d8a80e81e-29f8-4d51-9ca5-6aece48fcdd8?hash=3eb08ee924c5167-bca3d94cf71e7810815-d1845b9b184c10253270-1275bbc667b610253291",
+   "https://docs.netpublicator.com/api/public/r95515467/document/f772208be8d3d678776c-4475-4338-8f50-a5ddb80599ab?hash=3eb08ee924c5167-bca3d94cf71e7810815-d1845b9b184c10253270-1275bbc667b610253291",
+   "https://docs.netpublicator.com/api/public/r95515467/document/605e0a1092eeeea3c1fc-159f-4b5f-b8f6-e1ff2d3d0c58?hash=3eb08ee924c5167-bca3d94cf71e7810815-d1845b9b184c10253270-1275bbc667b610253291",
+   "https://docs.netpublicator.com/api/public/r95515467/document/2fbec40d3bc901e63448-8899-4c4b-b13a-a6a1b015455e?hash=3eb08ee924c5167-bca3d94cf71e7810815-d1845b9b184c10253270-1275bbc667b610253291",
+   "https://docs.netpublicator.com/api/public/r95515467/document/360da1ee165f2db6a31c-79d3-4df3-8aa7-b2eda1123aca?hash=3eb08ee924c5167-bca3d94cf71e7810815-d1845b9b184c10253270-1275bbc667b610253291",
+   "https://docs.netpublicator.com/api/public/r95515467/document/0d2fa49dc3e7a295163a-de90-4770-b35a-84f9429162f2?hash=3eb08ee924c5167-bca3d94cf71e7810815-d1845b9b184c10253270-1275bbc667b610253291",
+   "https://docs.netpublicator.com/api/public/r95515467/document/adbf2f4ae8c1b96c123d-9e93-4215-bcd9-704014771fda?hash=3eb08ee924c5167-bca3d94cf71e7810815-d1845b9b184c10253270-1275bbc667b610253291",
+   "https://docs.netpublicator.com/api/public/r95515467/document/54b7b57f56b606c8213f-a71a-4fd6-aee9-666730994adf?hash=3eb08ee924c5167-fd91833c58ff7810818-2ffc02b599be9727538-d1b076c827c49727595",
+   "https://docs.netpublicator.com/api/public/r95515467/document/69c8d07f1e3d3121c4ea-e9a0-46ba-9d5e-93981c9e1318?hash=3eb08ee924c5167-fd91833c58ff7810818-2ffc02b599be9727538-d1b076c827c49727595",
+   "https://docs.netpublicator.com/api/public/r95515467/document/68a0501634360c7ea6c7-85a9-44dd-acd3-af75a1c3f159?hash=3eb08ee924c5167-fd91833c58ff7810818-2ffc02b599be9727538-d1b076c827c49727595",
+   "https://docs.netpublicator.com/api/public/r95515467/document/7246585e2257da209596-cb4d-4619-aef2-c230cf86dd3d?hash=3eb08ee924c5167-fd91833c58ff7810818-2ffc02b599be9727538-d1b076c827c49727595",
+   "https://docs.netpublicator.com/api/public/r95515467/document/b1b563413e858418d1ce-584c-4773-8683-78b36393ffca?hash=3eb08ee924c5167-bca3d94cf71e7810815-d1845b9b184c10253270-9af0d5696a2c10253294",
+   "https://docs.netpublicator.com/api/public/r95515467/document/52013283eb8e43fcdc2e-044f-4d9a-b170-ed40d0de3977?hash=3eb08ee924c5167-bca3d94cf71e7810815-d1845b9b184c10253270-9af0d5696a2c10253294",
+   "https://docs.netpublicator.com/api/public/r95515467/document/0aee96a96df654ea9f4c-9565-4702-bf51-335ed628233d?hash=3eb08ee924c5167-bca3d94cf71e7810815-d1845b9b184c10253270-9af0d5696a2c10253294",
+   "https://docs.netpublicator.com/api/public/r95515467/document/e210acfff9b553d6480e-9700-4a81-b33d-d287d5adafc1?hash=3eb08ee924c5167-bca3d94cf71e7810815-d1845b9b184c10253270-9af0d5696a2c10253294"
+  ]
+ },
+ {
+  "id": "boras",
+  "kommun": "Borås",
+  "lan": "Västra Götalands län",
+  "status": 5,
+  "poang": 10,
+  "skal": [
+   "ny budgethandling för 2027 i en kommun som ännu inte gått att bedöma",
+   "titeln anger budget eller plan för 2027 men reformorden saknas: kandidat för status 4 Ej nämnt"
+  ],
+  "dokument": [
+   "https://www.boras.se/download/18.550cad941a1c497fdac90d65/1795164973213/Sammantr%C3%A4desprotokoll%20Grundskolen%C3%A4mnden%202026-11-10.pdf",
+   "https://www.boras.se/download/18.550cad941a1c497fdac54dd4/1794818561418/BUDGET%202027%20till%20KS%2016-17%20nov.pdf",
+   "https://www.boras.se/download/18.550cad941a1c497fdac54dd3/1794818561373/Taxor%20o%20avgifter%202027%20KS%2020261116.pdf",
+   "https://www.boras.se/download/18.70f311891a1f8750a1cdc7/1795175166080/Kommunstyrelsen%202026-11-30%20Handlingar.pdf",
+   "https://www.boras.se/download/18.550cad941a1c497fdac84a02/1795093407409/Kommunfullm%C3%A4ktige%202026-11-26%20handlingar.pdf",
+   "https://www.boras.se/download/18.550cad941a1c497fdac65698/1794919404617/V%C3%A5rd-%20och%20%C3%A4ldren%C3%A4mnden%202026-11-23%20Kallelse%20och%20handlingar.pdf",
+   "https://www.boras.se/download/18.4729f8e51a15794f03a1109c/1792582712731/V%C3%A5rd-%20och%20%C3%A4ldren%C3%A4mnden%202026-10-27%20Kallelse%20och%20handlingar.pdf",
+   "https://www.boras.se/download/18.3b14a0691a0423939285149/1787846133385/Protokollsanteckning%20Moderaterna%20och%20Kristdemokraterna%20-%20Budget%202027%20-%20Planeringsunderlag.pdf",
+   "https://www.boras.se/download/18.3b14a0691a042393928514a/1787846165375/Protokollsanteckning%20Sverigedemokraterna%20-%20Budget%202027%20-%20Planeringsunderlag.pdf",
+   "https://www.boras.se/download/18.3b14a0691a042393928514b/1787846183983/Protokollsanteckning%20V%C3%A4nsterpartiet%20-%20Budget%202027%20-%20Planeringsunderlag.pdf",
+   "https://www.boras.se/download/18.550cad941a1c497fdac54276/1794814323844/Alternativt%20f%C3%B6rslag%20Centerpartiet%20S2%20Kommunstyrelsens%20r%C3%A5d%20avslutas.pdf",
+   "https://www.boras.se/download/18.f1d6d9a1a0fb9b5c441571/1790936276619/V%C3%A5rd-%20och%20%C3%A4ldren%C3%A4mnden%20protokoll%202026-09-29.pdf",
+   "https://www.boras.se/download/18.1162236d1a0adc7e4be64b90/1790170026711/V%C3%A5rd-%20och%20%C3%A4ldren%C3%A4mnden%202026-09-29%20Kallelse%20och%20handlingar.pdf",
+   "https://www.boras.se/download/18.591fd7ed1a18c56e0143dd9f/1793710056850/V%C3%A5rd-%20och%20%C3%A4ldren%C3%A4mnden%20protokoll%202026-10-27.pdf"
+  ]
+ },
+ {
+  "id": "haabo",
+  "kommun": "Håbo",
+  "lan": "Uppsala län",
+  "status": 5,
+  "poang": 10,
+  "skal": [
+   "1 nytt/nya dokument nämner reformen",
+   "ny budgethandling för 2027 i en kommun som ännu inte gått att bedöma",
+   "fullmäktige sammanträdde eller planerade budgetbeslut 2026-11-20"
+  ],
+  "dokument": [
+   "https://www.habo.se/download/18.550cad941a1c497fdac7182a/1794986841777/Protokoll%20Barn-%20och%20utbildningsn%C3%A4mnden%2011%20november%202026%20%C2%A7%C2%A7%20174-184,%20186-188,%20190-197.pdf",
+   "https://www.habo.se/download/18.550cad941a1c497fdac5c829/1794865771924/Protokoll%20kommunfullm%C3%A4ktiges%20valberedning%202026-11-16.pdf",
+   "https://www.habo.se/download/18.10a5db19a05228b3fcd960/1762243695278/Kallelse%20med%20handlingar%20KF%202025-11-10.pdf",
+   "https://www.habo.se/download/18.550cad941a1c497fdac63634/1794908145023/Protokoll%20Personal-%20och%20f%C3%B6rhandlingsutskottet%202026-11-12.pdf",
+   "https://www.habo.se/download/18.3576b6b81938b08ec08e49d4/1734536200521/Protokoll%20barn-och%20utbildningsn%C3%A4mnden%2011%20december%202024%20%C2%A7%C2%A7108-129.pdf"
+  ]
+ },
+ {
+  "id": "lidkoping",
+  "kommun": "Lidköping",
+  "lan": "Västra Götalands län",
+  "status": 5,
+  "poang": 9,
+  "skal": [
+   "ny budgethandling för 2027 i en kommun som ännu inte gått att bedöma",
+   "titeln anger budget eller plan för 2027 men reformorden saknas: kandidat för status 4 Ej nämnt"
+  ],
+  "dokument": [
+   "https://docs.netpublicator.com/api/public/r28002453/document/c41def841618c1ef5494-2ed2-4532-91a4-22ca5e83f5d7?hash=1a63a6055ee2350-c5e7e6db229c4389399-7974aae0ae2b10291134-5c1aec6dffe910291275",
+   "https://docs.netpublicator.com/api/public/r28002453/document/ef898f260fdb4c98d383-e745-4e81-a53b-1bb952a74785?hash=1a63a6055ee2350-c5e7e6db229c4389399-7974aae0ae2b10291134-5c1aec6dffe910291275",
+   "https://docs.netpublicator.com/api/public/r28002453/document/8bfafca3d0938c387630-02aa-453a-a622-e592cb094c05?hash=1a63a6055ee2350-c5e7e6db229c4389399-7974aae0ae2b10291134-5c1aec6dffe910291275",
+   "https://docs.netpublicator.com/api/public/r28002453/document/1e757bbfe7072c6af5e8-8642-4f52-91f1-3c0ff7a5a8d8?hash=1a63a6055ee2350-c5e7e6db229c4389399-7974aae0ae2b10291134-5c1aec6dffe910291275",
+   "https://docs.netpublicator.com/api/public/r28002453/document/084b397a188723c2423d-dbcd-4b75-9e9a-fd9475c64e4c?hash=1a63a6055ee2350-655226faf2804389396-605257bcd36210240074-1c60550021b810272482",
+   "https://docs.netpublicator.com/api/public/r28002453/document/79fa5b00264b35cbad0b-e260-478e-a87b-d6935858ff31?hash=1a63a6055ee2350-655226faf2804389396-605257bcd36210240074-1c60550021b810272482",
+   "https://docs.netpublicator.com/api/public/r28002453/document/a323e875aed4403e9243-7e0f-4bbb-8a20-a719756ffe67?hash=1a63a6055ee2350-655226faf2804389396-605257bcd36210240074-1c60550021b810272482",
+   "https://docs.netpublicator.com/api/public/r28002453/document/36adbfef9d7dced406b2-aa72-496e-9ede-abfd2e23f32b?hash=1a63a6055ee2350-655226faf2804389396-605257bcd36210240074-1c60550021b810272482"
+  ]
+ },
+ {
+  "id": "bjurholm",
+  "kommun": "Bjurholm",
+  "lan": "Västerbottens län",
+  "status": 5,
+  "poang": 8,
+  "skal": [
+   "ny budgethandling för 2027 i en kommun som ännu inte gått att bedöma",
+   "fullmäktige sammanträdde eller planerade budgetbeslut 2026-11-11"
+  ],
+  "dokument": [
+   "https://www.bjurholm.se/download/18.5c7772701a1ce684026c3cb/1794989202958/F%C3%B6redragningslista%20261124.pdf",
+   "https://www.bjurholm.se/download/18.54f5ca0e1a16333a360c320/1793182411733/F%C3%B6redragningslista%202026-11-04.pdf",
+   "https://www.bjurholm.se/download/18.3c70674519e635f75181e763/1781084238594/KF%20Protokoll%20260608.pdf",
+   "https://www.bjurholm.se/download/18.513e0f2419ed4655772a532/1782479102181/Protokoll%20KUN-AU%20260625.pdf",
+   "https://www.bjurholm.se/download/18.34f3836519ed431ebc8408/1781691057926/Protokoll%20KUN-AU%20260617.pdf",
+   "https://www.bjurholm.se/download/18.1f34ec7719e639278e119d12/1780925067207/MBN%20protokoll%202026-06-04.pdf",
+   "https://www.bjurholm.se/download/18.1f34ec7719e639278e113934/1780643045345/MBN%20protokoll%202026-06-04,%20direktjustering.pdf"
+  ]
+ },
+ {
+  "id": "laholm",
+  "kommun": "Laholm",
+  "lan": "Hallands län",
+  "status": 5,
+  "poang": 8,
+  "skal": [
+   "ny budgethandling för 2027 i en kommun som ännu inte gått att bedöma",
+   "fullmäktige sammanträdde eller planerade budgetbeslut 2026-11-19"
+  ],
+  "dokument": [
+   "https://laholm.se/download/18.69b53e331a1ce3091302886b/1794901757494/KF%202026-11-24%20kallelse%20webb.pdf",
+   "https://laholm.se/download/18.558542e71a01f386dad17bdf/1787568391099/KFN%202026-08-17%20Protokoll%20webb.pdf",
+   "https://laholm.se/download/18.157b3e9f19ed4689b142cc01/1782217065213/KFN%202026-06-15%20Protokoll%20webb.pdf",
+   "https://laholm.se/download/18.5c4f293019d9a6c77bc3f739/1776933847271/KFN%202026-04-20%20protokoll%20webb.pdf",
+   "https://laholm.se/download/18.54924fc71a1ce52833333f58/1795015597082/Protokoll%20UBN%202026-11-18.pdf",
+   "https://laholm.se/download/18.54924fc71a1ce5283332969b/1794916336657/KFN%202026-11-09%20Protokoll%20webb.pdf",
+   "https://laholm.se/download/18.1192a88e1a1ce41730233270/1795012239868/Socialn%C3%A4mndens%20protokoll%2017%20november.pdf",
+   "https://laholm.se/download/18.54924fc71a1ce5283332981a/1794917329709/SBN%202026-11-11%20Protokoll%20webb.pdf",
+   "https://laholm.se/download/18.6fd3fd8619e4adfe67b20dd6/1779721844747/KFN%20protokoll%2018%20maj%202026.pdf",
+   "https://laholm.se/download/18.2283672519d21ab73c72e65/1774435154331/KFN%202026-03-16%20protokoll%20webb.pdf",
+   "https://laholm.se/download/18.2370018f19c47d26c21648df/1771580450268/KFN%202026-02-16%20protokoll%20webb.pdf",
+   "https://laholm.se/download/18.26bed13f19bb6e7a2e35b75e/1769178829961/KFN%202026-01-19%20Protokoll%20webb.pdf",
+   "https://laholm.se/download/18.26bed13f19bb6e7a2e3494f9/1769007497403/Socialn%C3%A4mndens%20protokoll%2020%20januari.pdf",
+   "https://laholm.se/download/18.2721db5919c4798658844503/1771339485770/Socialn%C3%A4mndens%20protokoll%2017%20februari.pdf",
+   "https://laholm.se/download/18.3bde3ef919d24c1fce25cd/1774440911080/Socialn%C3%A4mndens%20protokoll%2024%20mars.pdf"
+  ]
+ },
+ {
+  "id": "leksand",
+  "kommun": "Leksand",
+  "lan": "Dalarnas län",
+  "status": 5,
+  "poang": 8,
+  "skal": [
+   "ny budgethandling för 2027 i en kommun som ännu inte gått att bedöma",
+   "fullmäktige sammanträdde eller planerade budgetbeslut 2026-11-12"
+  ],
+  "dokument": [
+   "https://docs.netpublicator.com/api/public/r67748107/document/2a7b9f84996c0f7504f0-4776-44cc-bdbd-8f0ab3e3c0cd?hash=2b5ddd99fd11365-78599ec956b84928493-e13f1cc2c8f210295247-da9b7e72236510295268",
+   "https://docs.netpublicator.com/api/public/r67748107/document/fc615139a9795e54ecb0-2204-4914-ba9a-3211b54a445a?hash=2b5ddd99fd11365-78599ec956b84928493-e13f1cc2c8f210295247-8678804f689410295271",
+   "https://docs.netpublicator.com/api/public/r67748107/document/abe004c2a71d6f6d4073-9631-4e58-8983-2c06fdc5ac05?hash=2b5ddd99fd11365-78599ec956b84928493-e13f1cc2c8f210295247",
+   "https://docs.netpublicator.com/api/public/r67748107/document/a0e927c3621dee350def-3948-4cef-9e08-fd4e7ca83d3a?hash=2b5ddd99fd11365-78599ec956b84928493-173b53c1f03f9305639",
+   "https://docs.netpublicator.com/api/public/r67748107/document/abc6e6d108e25fbea718-bf75-4069-985c-f585740606d6?hash=2b5ddd99fd11365-78599ec956b84928493-e13f1cc2c8f210295247-f1ab302c96cb10295265",
+   "https://docs.netpublicator.com/api/public/r67748107/document/1eb4da52ebb666ac7cbd-3783-4b7a-86f2-95a7fedb9152?hash=2b5ddd99fd11365-cfb99c4b0fb94928457-2f6fd0c7f20a10179476-29d92fdda06210179488",
+   "https://docs.netpublicator.com/api/public/r67748107/document/d14d2397f98d83447989-34d1-4f1a-8b34-b5548bcf7b51?hash=2b5ddd99fd11365-cfb99c4b0fb94928457-2f6fd0c7f20a10179476-bc680abb1fc810179500",
+   "https://docs.netpublicator.com/api/public/r67748107/document/ed9370aa1b19f284203d-ffdf-47f5-8fa9-032016b30be2?hash=2b5ddd99fd11365-78599ec956b84928493-e13f1cc2c8f210295247-da9b7e72236510295268",
+   "https://docs.netpublicator.com/api/public/r67748107/document/8229e5728263a946ca40-3801-4c78-97df-85416f872920?hash=2b5ddd99fd11365-78599ec956b84928493-e13f1cc2c8f210295247-da9b7e72236510295268",
+   "https://docs.netpublicator.com/api/public/r67748107/document/304be811c0ad2a9c9f86-5432-4b1f-b384-046d6a6d284a?hash=2b5ddd99fd11365-78599ec956b84928493-e13f1cc2c8f210295247-da9b7e72236510295268",
+   "https://docs.netpublicator.com/api/public/r67748107/document/12b76f203fc005bd9370-703f-4d00-a86c-86a6ea006a7f?hash=2b5ddd99fd11365-78599ec956b84928493-e13f1cc2c8f210295247-8678804f689410295271",
+   "https://docs.netpublicator.com/api/public/r67748107/document/0064cf73d8c2260a1c46-0683-4f95-a89d-a617dc7faae6?hash=2b5ddd99fd11365-78599ec956b84928493-e13f1cc2c8f210295247-8678804f689410295271",
+   "https://docs.netpublicator.com/api/public/r67748107/document/b199c0eccbdb788f2062-e994-4af5-9e1b-e65de8a4a4e7?hash=2b5ddd99fd11365-78599ec956b84928493-e13f1cc2c8f210295247-8678804f689410295271",
+   "https://docs.netpublicator.com/api/public/r67748107/document/1c43c3878603756deca5-d971-473d-92d9-b4ff9a7d5c69?hash=2b5ddd99fd11365-78599ec956b84928493-62e1a89b265a9774647-09c89efd84ae9785420",
+   "https://docs.netpublicator.com/api/public/r67748107/document/3ae69ab7c5dc86cf7213-8221-423e-8f85-25f892f98f21?hash=2b5ddd99fd11365-78599ec956b84928493-62e1a89b265a9774647-09c89efd84ae9785420"
+  ]
+ },
+ {
+  "id": "saffle",
+  "kommun": "Säffle",
+  "lan": "Värmlands län",
+  "status": 5,
+  "poang": 8,
+  "skal": [
+   "ny budgethandling för 2027 i en kommun som ännu inte gått att bedöma",
+   "fullmäktige sammanträdde eller planerade budgetbeslut 2026-11-09"
+  ],
+  "dokument": [
+   "https://saffle.se/download/18.611e571e1a1c9051d596fc26/1794814103801/KS_2026-11-23%20-%20Kallelse%20Kommunstyrelsen%202026-11-23.pdf",
+   "https://saffle.se/download/18.611e571e1a1c9051d596fadc/1794813797503/Kallelse%20V%C3%A4stra%20V%C3%A4rmlands%20och%20Norra%20Dalslands%20Samordningsf%C3%B6rbund%2023%20november%202026.pdf",
+   "https://saffle.se/download/18.e39aa5119e633877491ba9a/1780047261909/Barn-%20och%20utbildningsn%C3%A4mnden%20protokoll%2020%20maj%202026.pdf",
+   "https://saffle.se/download/18.12f9fdbd1a0421999411bbad/1787895462246/Postlista%20kommunstyrelsen%2014%20aug-%2027%20aug%202026.pdf",
+   "https://saffle.se/download/18.611e571e1a1c9051d5986dc6/1794907436354/KF_2026-11-09%20-%20Protokoll%20Kommunfullm%C3%A4ktige%209%20november%202026.pdf",
+   "https://saffle.se/download/18.79d7f5c31a1c92f4299c29c2/1795156963958/Postlista%20kommunstyrelsen%206%20nov-%2019%20nov%202026.pdf",
+   "https://saffle.se/download/18.79d7f5c31a1c92f4299c391c/1795160915952/Socialn%C3%A4mnden%20protokoll%2017%20november%202026.pdf",
+   "https://saffle.se/download/18.329f2dbe19c2729c79eb3155/1770617568451/Kommunfullm%C3%A4ktige%20protokoll%202%20februari%202026.pdf",
+   "https://saffle.se/download/18.76f6df9c19bda6d05356f13f/1769164422387/Kommunstyrelsen%20protokoll%2019%20januari%202026.pdf",
+   "https://saffle.se/download/18.7ed3ab5119ed43d88f641259/1782463434833/Protokoll%20Barn-%20och%20utbildningsn%C3%A4mnd%202026-06-17.pdf",
+   "https://saffle.se/download/18.21b9757119dd79386578215a/1777980466207/Barn-%20och%20utbildningsn%C3%A4mnden%20protokoll%2022%20april%202026.pdf",
+   "https://saffle.se/download/18.3bab853719d24c91ba87ef9d/1774854008823/Barn-%20och%20utbildningsn%C3%A4mnden%20protokoll%2018%20mars%202026.pdf",
+   "https://saffle.se/download/18.af2708519c93442b899474f/1772444928876/Barn-%20och%20utbildningsn%C3%A4mnden%20protokoll%2018%20februari%202026.pdf",
+   "https://saffle.se/download/18.33795d0e19bfceb424b5a55f/1769691099827/Barn-%20och%20utbildningsn%C3%A4mnden%20protokoll%2021%20januari%202026.pdf",
+   "https://saffle.se/download/18.1ec22d3e19ff4f855c1304b3/1786684469655/Postlista%20kommunstyrelsen%2031%20jul-%2013%20aug%202026.pdf"
+  ]
+ }
+]

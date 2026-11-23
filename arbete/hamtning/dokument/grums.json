@@ -1,5 +1,61 @@
 [
  {
+  "url": "https://www.grums.se/download/18.204a4df21a1ce2bfe6216ef9/1794918008183/Protokoll%20KF%202026-11-12.pdf",
+  "titel": "12 november pdf, 5.7 MB, öppnas i nytt fönster.",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "75038f6c7808dbdc28661825d124a5d73684fa00491f0adff8f2e5cb0409aa62",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 63,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.grums.se/download/18.4c651683196f6300a33336e/1748351894379/Protokoll%20KF%2022%20maj.pdf",
+  "titel": "22 maj pdf, 298.1 kB, öppnas i nytt fönster.",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "1295f48681c810fd10cbc138991a7c5ded5b0c16c787ca06814d2263979eba91",
+  "sökning": 3,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 20,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.grums.se/download/18.33c9241b197626b98405da2/1750754709080/Protokoll%20KF%202025-06-17.pdf",
+  "titel": "17 juni pdf, 425.2 kB, öppnas i nytt fönster.",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "dc2082c3b8b1477ae9bcbb10f0f7b16f9b29eb94490120deda5b7c2de4b5ab4a",
+  "sökning": 3,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 43,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 3,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "9 § 33 Dnr GKS/2025:303 11 Tilläggsanslag för statsbidrag i driftbudget 2025 11 § 34 Dnr GKS/2025:355 13",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 1
+ },
+ {
   "url": "https://www.grums.se/download/18.17f2ae711a1a19c73c31d937/1794304334516/Kallelse%20KF%202026-11-12.pdf",
   "titel": "12 november pdf, 175 kB, öppnas i nytt fönster.",
   "typ": "pdf",

@@ -1,7 +1,7 @@
 # Skellefteå (Västerbottens län)
 
 Webbplats: https://www.skelleftea.se/
-Portal: Politikerportal
+Portal: Ciceron, Politikerportal
 Hämtade dokument: 5, hämtfel: 0
 Mötessida: https://skelleftea.se/invanare/startsida/kommun-och-politik/politik-och-demokrati/demokrati-och-dialog/skellefteaforslag/inkomna-forslag?page=1
 KF-möten: 2026-02-17, 2026-05-22, 2026-06-17, 2026-09-13; KS-möten: okända

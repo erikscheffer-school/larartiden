@@ -2,11 +2,71 @@
 
 Webbplats: https://www.emmaboda.se/
 Portal: Public 360 OpenGov
-Hämtade dokument: 54, hämtfel: 0
+Hämtade dokument: 56, hämtfel: 0
 Mötessida: https://www.emmaboda.se/kommun--politik/om-kommunen/politik-och-demokrati/kallelser-och-protokoll.html
-KF-möten: 2026-02-23, 2026-03-30, 2026-04-27, 2026-05-25, 2026-06-22, 2026-08-03, 2026-09-28, 2026-10-26, 2026-11-03, 2026-11-23; KS-möten: 2026-02-10, 2026-03-10, 2026-04-14, 2026-05-12, 2026-06-09, 2026-09-15, 2026-10-13, 2026-10-20, 2026-11-03
+KF-möten: 2026-02-23, 2026-03-30, 2026-04-27, 2026-05-25, 2026-06-22, 2026-08-03, 2026-09-28, 2026-10-26, 2026-11-03, 2026-11-23; KS-möten: 2026-02-10, 2026-03-10, 2026-04-14, 2026-05-12, 2026-06-09, 2026-09-15, 2026-10-13, 2026-10-20, 2026-11-03, 2026-11-24
 Nuvarande sammanfattning: KS beslutade 2026-03-10 (§ 42) att budget 2027 med flerårsplan 2028–2029 ska beslutas i november av nya kommunfullmäktige. Inga budgethandlingar för 2027 hittades. Varken KS-protokollet eller Budget 2026 med plan 2027–2028 nämner reformen.
 Luckor: Ej hittat: budgetförslag 2027, bildningsnämndens budgetunderlag 2027 och KF-protokoll för hösten 2026. Sökningar hittade bara äldre protokoll. Ramtabellerna i Budget 2026/plan 2027 gick inte att läsa ut. Kommunstyrelsen ändrade 2026-10-13 § 141 tidplanen för fastställande av budget 2027.
+
+### Kommunstyrelsen kalleles 2026-11-24.pdf Öppnas i en ny flik
+
+https://www.emmaboda.se/download/18.5bb6286e1a1eab379a73f5/1795075241023/Kommunstyrelsen%20kalleles%202026-11-24.pdf
+
+Sidor: 3. Budget 2027 enligt titeln: oklart.
+
+**Förstasidorna**
+
+```
+Kallelse/Underrättelse 1 (2)
+Kommunstyrelsen 2026-11-12
+Plats och tid Bertil- och Ulricalsaen 2026-11-24 klockan 13:00
+Ärenden
+1 Upprop
+2 Godkännande av dagordning
+3 Val av justerare
+4 Val av justerings tid och plats
+5 Beslut - Medborgarförslag - Gatunamnsförslag till ny gata i Vissefjärda
+6 Kommunledningen informerar - 2026
+7 Ekonomiuppföljning - 2026
+8 Fastställande av budget 2027
+9 Äskande från socialnämnden om tilläggsanslag för att täcka nämndens
+prognostiserade underskott
+10 Partistöd - Granskning för 2025 och beviljande av medel för 2027
+11 Antagande av taxor och avgifter för bildningsnämnden
+12 Antagande av timtaxor för bygg- och miljönämnden
+13 Antagande av taxa för kommunen arbete enligt alkohollagen, lag om tobak och
+tobaksfria nikotinprodukter 2027
+14 Antagande av taxor och avgofter för socialnämndens verksamheter 2027
+15 Antagande av taxor, avgifter och priser för teknik- och fritidsnämndens
+verksamheter
+16 Yttrande över elnätstaxa 2027
+17 Fastställande av VA-taxa 2027
+18 Försäljning av fastighet
+Kallelse/Underrättelse 2 (2)
+Kommunstyrelsen 2026-11-12
+19 Revidering av Emmaboda kommuns grafiska profil
+20 Förvaltning av kommunens skogsinnehav
+21 Information om status av Emmaboda bad- och träningscenter efter kortslutning
+```
+
+**Rader om budget och 2027**
+
+- s. 1: 8 Fastställande av budget 2027
+
+**Beslut och förslag**
+
+- s. 1: 8 Fastställande av budget 2027
+- s. 1: 14 Antagande av taxor och avgofter för socialnämndens verksamheter 2027
+- s. 1: 17 Fastställande av VA-taxa 2027
+- s. 2: 22 Beslut om undantag från regler om dygnsvila för kalenderåret 2027
+
+**Skola och utbildning (rader med belopp)**
+
+- s. 1: 11 Antagande av taxor och avgifter för bildningsnämnden
+
+**Reformorden**
+
+- Inga reformord i hela texten (3 sidor).
 
 ### Kommunala tillgänglighetsrådet kallelse 2026-12-07.pdf
 

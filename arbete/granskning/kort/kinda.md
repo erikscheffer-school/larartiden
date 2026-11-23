@@ -2,7 +2,7 @@
 
 Webbplats: https://www.kinda.se/
 Portal: ingen känd
-Hämtade dokument: 35, hämtfel: 11
+Hämtade dokument: 50, hämtfel: 11
 Mötessida: https://www.kinda.se/kommunochpolitik/sammantraden/sammantradesdagar.4.15d59a7c151bb4254b799df9.html
 KF-möten: 2026-10-22, 2026-10-23; KS-möten: okända
 Nuvarande sammanfattning: Inga handlingar om budget 2027 hittades. Kommunens budgetsida innehöll bara navigering, och KF-sidan gick inte att hämta. Enligt Corren (2026-10-08) väntas ett underskott på cirka 2 mnkr för 2026; budget 2027 nämns inte.

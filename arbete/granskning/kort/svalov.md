@@ -2,7 +2,7 @@
 
 Webbplats: https://www.svalov.se/
 Portal: ingen känd
-Hämtade dokument: 58, hämtfel: 1
+Hämtade dokument: 60, hämtfel: 1
 Mötessida: https://www.svalov.se/kommun--politik/politik/arenden-handlingar--protokoll
 KF-möten: 2026-03-13, 2026-10-20; KS-möten: okända
 Nuvarande sammanfattning: Tre sökningar gav inga handlingar för budget 2027. Det enda granskade dokumentet var KS-protokollet 2026-02-09. Det gäller nämndplaner 2026 och nämner varken budget 2027 eller reformen.

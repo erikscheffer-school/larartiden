@@ -2,7 +2,7 @@
 
 Webbplats: https://www.vaggeryd.se/
 Portal: ingen känd
-Hämtade dokument: 58, hämtfel: 1
+Hämtade dokument: 67, hämtfel: 1
 Mötessida: https://www.vaggeryd.se/kommun-och-politik/moten-kallelser-och-protokoll/kommunstyrelsen.html
 KF-möten: 2026-09-28, 2026-10-05, 2026-10-26, 2026-11-05, 2026-11-11, 2026-11-23, 2026-11-27; KS-möten: 2026-02-13, 2026-10-05, 2026-10-13, 2026-10-21, 2026-10-29, 2026-11-04, 2026-11-05, 2026-11-09, 2026-11-12, 2026-11-20, 2026-11-27, 2026-12-04
 Nuvarande sammanfattning: Sökningarna gav inga budgethandlingar för 2027. KF:s sida för kallelser och protokoll gick att öppna men visade bara menyer, och arkivsidan blockerades (allowlist).

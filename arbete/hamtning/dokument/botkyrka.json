@@ -1,5 +1,29 @@
 [
  {
+  "url": "https://www.botkyrka.se/download/18.143d35fc1a1c905ef3ed0d2/1795017907470/Socialn%C3%A4mnden%202026-11-24%20Kallelse%20och%20handlingar.pdf",
+  "titel": "Socialnämnden 2026-11-24 Kallelse och handlingar.pdf Pdf, 741.1 kB.",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "f27fc83510e0f882d4a2316411ba4d344059b14843997f4dc5d217b36f086bab",
+  "sökning": 7,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 27,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 9,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "kola prognostiserar ett överskott på 1,2 miljoner kronor för 2026. Överskottet beror på att budgeterade tjänster helt eller delvis finansieras med statsbidrag. Nettokostnaderna för perioden januari till oktober är 2,5 miljoner kronor lägre jämfört med motsvarande period 2025. Barn och unga",
+    "belopp_nara": true
+   }
+  ],
+  "antal_träffar": 1
+ },
+ {
   "url": "https://www.botkyrka.se/download/18.275f67a819afccc41b0e17/1794499667813/Sammantr%C3%A4desordning%202026.pdf",
   "titel": "Sammanträdesordning 2026\npdf, 122.7 kB.",
   "typ": "pdf",

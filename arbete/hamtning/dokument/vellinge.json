@@ -1,5 +1,62 @@
 [
  {
+  "url": "https://vellinge.se/download/18.46606cd71a1c49895f74ed17/1794931847306/Bilaga%201%20F%C3%B6rslag%20till%20Taxor%20och%20avgifter%20Budget%202027.pdf",
+  "titel": "Bilaga 1 Förslag till Taxor och avgifter Budget 2027.pdf\nPdf, 2.1 MB.",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "79f40f7b786a302edba738532e4a1b96fc6dbc55a3d8aa17bacde14e6ecb1beb",
+  "sökning": 5,
+  "kommunnamn_i_text": false,
+  "budget2027": true,
+  "sidor": 95,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://vellinge.se/download/18.46606cd71a1c49895f761d4c/1795080264182/F%C3%B6rslag%20till%20budget%202027-2029%20med%20ekonomisk%20plan.pdf",
+  "titel": "Förslag till budget 2027-2029 med ekonomisk plan.pdf\nPdf, 5.7 MB.",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "d11697b8f42d4766dc9a8b644684b1b662dedd440537131bda59058e630792d8",
+  "sökning": 5,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 107,
+  "nämner_reformen": true,
+  "ord": [
+   "planeringstid",
+   "tid för undervisningsuppdraget"
+  ],
+  "belopp_nära_träff": true,
+  "träffar": [
+   {
+    "sida": 3,
+    "ord": "planeringstid",
+    "reform": true,
+    "utdrag": "flera stora nationella förändringar. Utbildningsnämnden tillförs 8 miljoner för den genomgripande förändringen med lagreglering av lärarnas undervisnings- och planeringstid, Tid för undervisning. Till detta kommer ytterligare medel till verksamheterna i form av resursskolan Bärn­ stenen, Future Lab och Ung fritid. Därtill kompense",
+    "belopp_nara": true
+   },
+   {
+    "sida": 59,
+    "ord": "tid för undervisningsuppdraget",
+    "reform": true,
+    "utdrag": "Medborgarservice • Flera reformer håller på att införas. Tid för undervisningsuppdraget och nya kursplaner i grundskolan är två av reformerna som det arbetas intensivt med. • Ett viktigt fokusområde är elevhälsan. Resursskolan Bärnstenen u",
+    "belopp_nara": false
+   },
+   {
+    "sida": 32,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "rör den största justeringen skolpengen föranledd av färre barn och elever 2027. I omsorgsnämnden är de största justeringarna egenavgifter, riktade statsbidrag och lägre kostnader för personlig assistans LSS. Specifikation av ramjusteringarna inför 2026 redovisas på sidan 102. 32 VELLINGE KOMMUN I B",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 3
+ },
+ {
   "url": "https://vellinge.se/download/18.6642acd21a0adb42d599f83c/1790338932141/Granneh%C3%B6rande%20H%C3%B6llviken%206:152.pdf",
   "titel": "Miljö- och byggnadsnämnden 2026-09-25 POST 235 81 Vellinge TELEFON",
   "typ": "pdf",

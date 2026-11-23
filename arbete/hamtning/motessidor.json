@@ -45,14 +45,15 @@
   "kommun": "Älvkarleby",
   "url": "https://www.alvkarleby.se/kommun-och-politik/moten-handlingar-och-protokoll/kommunstyrelsen.html",
   "titel": "Kommunstyrelsen - Älvkarleby.se",
-  "poang": 59,
+  "poang": 58,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-10-22",
    "2026-10-29",
    "2026-11-06",
-   "2026-11-11"
+   "2026-11-11",
+   "2026-11-18"
   ],
   "ks": [
    "2026-10-21",
@@ -60,12 +61,13 @@
    "2026-10-30",
    "2026-11-03",
    "2026-11-10",
-   "2026-11-12"
+   "2026-11-12",
+   "2026-11-20"
   ],
   "nasta_kf": null,
-  "senaste_kf": "2026-11-11",
+  "senaste_kf": "2026-11-18",
   "nasta_ks": null,
-  "aktuella_handlingar": 10,
+  "aktuella_handlingar": 11,
   "portaladresser": []
  },
  "ange": {
@@ -74,7 +76,7 @@
   "titel": "Möte 2026-10-26 | MeetingPlus [sv]",
   "poang": 55,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-10-26",
    "2026-11-30"
@@ -94,7 +96,7 @@
   "titel": "Kommunfullmäktige | Ängelholms kommun",
   "poang": 31,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-07-16",
    "2026-10-21"
@@ -112,7 +114,7 @@
   "titel": "Kommunstyrelsen - Årjäng",
   "poang": 26,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-03-30",
    "2026-04-27",
@@ -123,6 +125,7 @@
    "2026-09-28",
    "2026-10-26",
    "2026-11-06",
+   "2026-11-19",
    "2026-11-23"
   ],
   "ks": [
@@ -135,12 +138,13 @@
    "2026-07-23",
    "2026-09-09",
    "2026-10-06",
-   "2026-11-10"
+   "2026-11-10",
+   "2026-11-19"
   ],
   "nasta_kf": "2026-11-23",
-  "senaste_kf": "2026-11-06",
+  "senaste_kf": "2026-11-19",
   "nasta_ks": null,
-  "aktuella_handlingar": 156,
+  "aktuella_handlingar": 178,
   "portaladresser": [
    "https://www.netpublicator.com/reader/r95515467",
    "https://www.netpublicator.com/reader/r95515467#rot=3eb08ee924c5167"
@@ -150,26 +154,24 @@
   "kommun": "Arvika",
   "url": "https://www.arvika.se/kommunochpolitik/motenhandlingarochprotokoll/kallelserochhandlingar/kallelsekommunfullmaktige.2157.html",
   "titel": "Kallelse Kommunfullmäktige | Arvika kommun",
-  "poang": 51,
+  "poang": 54,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
-   "2026-10-01",
-   "2026-10-02",
-   "2026-10-06",
-   "2026-10-07",
-   "2026-10-08",
-   "2026-10-09",
-   "2026-10-12",
-   "2026-10-13",
-   "2026-10-19",
+   "2026-10-22",
+   "2026-10-27",
    "2026-10-30",
+   "2026-11-02",
    "2026-11-04",
-   "2026-11-09"
+   "2026-11-09",
+   "2026-11-18",
+   "2026-11-19",
+   "2026-11-20",
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-30"
   ],
   "ks": [
-   "2026-08-26",
-   "2026-10-12",
    "2026-10-15",
    "2026-10-19",
    "2026-10-26",
@@ -179,11 +181,13 @@
    "2026-11-10",
    "2026-11-12",
    "2026-11-13",
-   "2026-11-18"
+   "2026-11-18",
+   "2026-11-20",
+   "2026-11-23"
   ],
-  "nasta_kf": null,
-  "senaste_kf": "2026-11-09",
-  "nasta_ks": "2026-11-18",
+  "nasta_kf": "2026-11-23",
+  "senaste_kf": "2026-11-20",
+  "nasta_ks": "2026-11-23",
   "aktuella_handlingar": 0,
   "portaladresser": []
  },
@@ -191,9 +195,9 @@
   "kommun": "Åsele",
   "url": "https://www.asele.se/anslagstavla/",
   "titel": "Anslagstavla | Åsele Kommun",
-  "poang": 33,
+  "poang": 37,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-09-13"
   ],
@@ -210,7 +214,7 @@
   "titel": "Möten och protokoll - Askersunds kommun",
   "poang": 77,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-10-20"
   ],
@@ -271,7 +275,7 @@
   "titel": "Kommunstyrelsen",
   "poang": 80,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-01-15",
    "2026-02-09",
@@ -287,8 +291,6 @@
    "2026-11-12"
   ],
   "ks": [
-   "2026-04-28",
-   "2026-05-11",
    "2026-05-18",
    "2026-06-01",
    "2026-06-22",
@@ -298,12 +300,14 @@
    "2026-09-30",
    "2026-10-05",
    "2026-10-26",
-   "2026-10-28"
+   "2026-10-28",
+   "2026-11-16",
+   "2026-11-20"
   ],
   "nasta_kf": null,
   "senaste_kf": "2026-11-12",
   "nasta_ks": null,
-  "aktuella_handlingar": 15,
+  "aktuella_handlingar": 17,
   "portaladresser": []
  },
  "bastad": {
@@ -312,7 +316,7 @@
   "titel": "Kommunstyrelsen - Båstads kommun",
   "poang": 27,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-08-31",
    "2026-09-24",
@@ -322,7 +326,9 @@
    "2026-10-19",
    "2026-10-22",
    "2026-10-23",
-   "2026-11-02"
+   "2026-11-02",
+   "2026-11-17",
+   "2026-11-23"
   ],
   "ks": [
    "2026-02-12",
@@ -333,11 +339,14 @@
    "2026-10-09",
    "2026-10-13",
    "2026-10-22",
-   "2026-10-23"
+   "2026-10-23",
+   "2026-11-17",
+   "2026-11-19",
+   "2026-11-23"
   ],
-  "nasta_kf": null,
-  "senaste_kf": "2026-11-02",
-  "nasta_ks": null,
+  "nasta_kf": "2026-11-23",
+  "senaste_kf": "2026-11-17",
+  "nasta_ks": "2026-11-23",
   "aktuella_handlingar": 0,
   "portaladresser": []
  },
@@ -347,32 +356,35 @@
   "titel": "Kommunstyrelsen - Bergs kommun",
   "poang": 63,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-02-05",
    "2026-04-15",
    "2026-06-16",
    "2026-09-30",
-   "2026-10-09"
+   "2026-10-09",
+   "2026-11-19",
+   "2026-11-26",
+   "2026-11-28"
   ],
   "ks": [
-   "2026-01-20",
-   "2026-02-12",
-   "2026-03-26",
-   "2026-05-05",
-   "2026-06-02",
    "2026-06-16",
    "2026-09-08",
    "2026-10-07",
    "2026-11-04",
    "2026-11-10",
    "2026-11-15",
-   "2026-12-08"
+   "2026-11-17",
+   "2026-11-18",
+   "2026-11-19",
+   "2026-12-08",
+   "2026-12-10",
+   "2026-12-11"
   ],
-  "nasta_kf": null,
-  "senaste_kf": "2026-10-09",
+  "nasta_kf": "2026-11-26",
+  "senaste_kf": "2026-11-19",
   "nasta_ks": "2026-12-08",
-  "aktuella_handlingar": 30,
+  "aktuella_handlingar": 34,
   "portaladresser": []
  },
  "bjurholm": {
@@ -381,7 +393,7 @@
   "titel": "Protokoll | Bjurholm kommun",
   "poang": 54,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-04-20",
    "2026-06-08",
@@ -398,7 +410,7 @@
   "nasta_kf": null,
   "senaste_kf": "2026-11-11",
   "nasta_ks": null,
-  "aktuella_handlingar": 31,
+  "aktuella_handlingar": 32,
   "portaladresser": []
  },
  "bjuv": {
@@ -407,7 +419,7 @@
   "titel": "Kommunfullmäktige - Bjuvs kommun",
   "poang": 70,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-02-23",
    "2026-03-30",
@@ -423,7 +435,7 @@
   "nasta_kf": null,
   "senaste_kf": "2026-10-26",
   "nasta_ks": null,
-  "aktuella_handlingar": 69,
+  "aktuella_handlingar": 77,
   "portaladresser": []
  },
  "boden": {
@@ -432,7 +444,7 @@
   "titel": "Politikerportal - boden.se",
   "poang": 19,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-09-13"
   ],
@@ -449,7 +461,7 @@
   "titel": "Ärendelista och protokoll - Bygg- och miljönämnden | Bollebygd",
   "poang": 71,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-03-19",
    "2026-05-07",
@@ -478,10 +490,10 @@
    "2027-08-19",
    "2027-08-31"
   ],
-  "nasta_kf": "2026-11-19",
-  "senaste_kf": "2026-10-16",
-  "nasta_ks": "2026-11-28",
-  "aktuella_handlingar": 33,
+  "nasta_kf": "2026-12-10",
+  "senaste_kf": "2026-11-19",
+  "nasta_ks": "2026-11-24",
+  "aktuella_handlingar": 36,
   "portaladresser": []
  },
  "boras": {
@@ -490,7 +502,7 @@
   "titel": "Kommunfullmäktige , sammanträde 2026-09-24 17.00 - Borås Stad",
   "poang": 32,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-12-14",
    "2027-01-21",
@@ -506,8 +518,6 @@
    "2027-12-22"
   ],
   "ks": [
-   "2026-09-22",
-   "2026-09-24",
    "2026-09-29",
    "2026-10-01",
    "2026-10-12",
@@ -517,12 +527,14 @@
    "2026-11-03",
    "2026-11-05",
    "2026-11-09",
-   "2026-11-16"
+   "2026-11-16",
+   "2026-11-20",
+   "2026-11-30"
   ],
   "nasta_kf": "2026-11-26",
-  "senaste_kf": "2026-10-28",
-  "nasta_ks": "2026-11-16",
-  "aktuella_handlingar": 20,
+  "senaste_kf": "2026-11-19",
+  "nasta_ks": "2026-11-30",
+  "aktuella_handlingar": 25,
   "portaladresser": []
  },
  "botkyrka": {
@@ -531,7 +543,7 @@
   "titel": "Möten, handlingar och protokoll - Botkyrka kommun - Botkyrka kommun",
   "poang": 71,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-10-16"
   ],
@@ -539,7 +551,7 @@
   "nasta_kf": null,
   "senaste_kf": "2026-10-16",
   "nasta_ks": null,
-  "aktuella_handlingar": 91,
+  "aktuella_handlingar": 93,
   "portaladresser": [
    "https://opengov.360online.com/Meetings/BOTKYRKAkommun"
   ]
@@ -548,9 +560,9 @@
   "kommun": "Bräcke",
   "url": "https://brackekommun.ondemand.formpipe.com/committees/kommunfullmaktige/kommunfullmaktige-88892",
   "titel": "Kommunfullmäktige | MeetingPlus [sv]",
-  "poang": 30,
+  "poang": 22,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-04-15",
    "2026-05-11",
@@ -568,8 +580,8 @@
   "ks": [
    "2026-04-23"
   ],
-  "nasta_kf": "2026-11-16",
-  "senaste_kf": "2026-11-11",
+  "nasta_kf": "2026-12-09",
+  "senaste_kf": "2026-11-16",
   "nasta_ks": null,
   "aktuella_handlingar": 26,
   "portaladresser": []
@@ -580,7 +592,7 @@
   "titel": "Kommunfullmäktige - Degerfors kommun",
   "poang": 16,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-10-20"
   ],
@@ -595,11 +607,11 @@
  },
  "dorotea": {
   "kommun": "Dorotea",
-  "url": "https://www.dorotea.se/anslagstavla/",
-  "titel": "Anslagstavla | Dorotea Kommun",
-  "poang": 37,
+  "url": "https://www.dorotea.se/kommun-och-politik/moten-handlingar-och-protokoll/kommunfullmaktige/",
+  "titel": "Kommunfullmäktige | Dorotea Kommun",
+  "poang": 30,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-10-19",
    "2026-10-20"
@@ -608,16 +620,16 @@
   "nasta_kf": null,
   "senaste_kf": "2026-10-20",
   "nasta_ks": null,
-  "aktuella_handlingar": 1,
+  "aktuella_handlingar": 0,
   "portaladresser": []
  },
  "ekero": {
   "kommun": "Ekerö",
   "url": "https://www.ekero.se/kommun-politik/moten-handlingar--protokoll/anslagstavla",
   "titel": "Anslagstavla - Ekerö kommun",
-  "poang": 46,
+  "poang": 41,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-10-19",
    "2026-11-03",
@@ -638,10 +650,10 @@
    "2026-11-24",
    "2026-12-02"
   ],
-  "nasta_kf": "2026-11-16",
-  "senaste_kf": "2026-11-03",
+  "nasta_kf": "2026-11-25",
+  "senaste_kf": "2026-11-16",
   "nasta_ks": "2026-11-24",
-  "aktuella_handlingar": 9,
+  "aktuella_handlingar": 5,
   "portaladresser": []
  },
  "emmaboda": {
@@ -650,7 +662,7 @@
   "titel": "Kallelser och protokoll - www.emmaboda.se",
   "poang": 100,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-02-23",
    "2026-03-30",
@@ -672,23 +684,24 @@
    "2026-09-15",
    "2026-10-13",
    "2026-10-20",
-   "2026-11-03"
+   "2026-11-03",
+   "2026-11-24"
   ],
   "nasta_kf": "2026-11-23",
   "senaste_kf": "2026-11-03",
-  "nasta_ks": null,
-  "aktuella_handlingar": 88,
+  "nasta_ks": "2026-11-24",
+  "aktuella_handlingar": 104,
   "portaladresser": [
    "https://opengov.360online.com/Meetings/KALMARKOMMUN"
   ]
  },
  "enkoping": {
   "kommun": "Enköping",
-  "url": "https://politik.enkoping.se/",
-  "titel": "Översikt | MeetingPlus [sv]",
-  "poang": 24,
+  "url": "https://politik.enkoping.se/committees/kommunstyrelsen/kommunstyrelsen-24-november-2026",
+  "titel": "Kommunstyrelsen 24 november 2026 | MeetingPlus [sv]",
+  "poang": 23,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-12-08",
    "2027-02-09",
@@ -714,7 +727,7 @@
   "nasta_kf": "2026-12-08",
   "senaste_kf": null,
   "nasta_ks": "2026-11-24",
-  "aktuella_handlingar": 0,
+  "aktuella_handlingar": 3,
   "portaladresser": []
  },
  "eslov": {
@@ -723,7 +736,7 @@
   "titel": "Fullmäktiges kallelser och protokoll — Eslövs kommun",
   "poang": 45,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-02-23",
    "2026-04-27",
@@ -741,7 +754,7 @@
   "nasta_kf": "2026-11-23",
   "senaste_kf": "2026-10-26",
   "nasta_ks": null,
-  "aktuella_handlingar": 11,
+  "aktuella_handlingar": 12,
   "portaladresser": []
  },
  "essunga": {
@@ -814,9 +827,8 @@
   "titel": "Sammanträden och kallelser 2026 - Filipstads kommun",
   "poang": 70,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
-   "2026-10-16",
    "2026-10-19",
    "2026-10-22",
    "2026-10-23",
@@ -827,15 +839,17 @@
    "2026-11-10",
    "2026-11-12",
    "2026-11-19",
+   "2026-11-20",
    "2026-12-01"
   ],
   "ks": [
-   "2026-10-28"
+   "2026-10-28",
+   "2026-11-16"
   ],
-  "nasta_kf": "2026-11-19",
-  "senaste_kf": "2026-11-12",
+  "nasta_kf": "2026-12-01",
+  "senaste_kf": "2026-11-20",
   "nasta_ks": null,
-  "aktuella_handlingar": 16,
+  "aktuella_handlingar": 17,
   "portaladresser": []
  },
  "finspang": {
@@ -844,7 +858,7 @@
   "titel": "Inspelade möten med kommunfullmäktige - Finspångs kommun",
   "poang": 72,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-01-02",
    "2026-02-11",
@@ -868,7 +882,7 @@
   "titel": "Möten och protokoll | Gällivare kommun",
   "poang": 100,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-02-09",
    "2026-03-23",
@@ -887,12 +901,14 @@
    "2026-04-13",
    "2026-05-25",
    "2026-08-24",
-   "2026-09-07"
+   "2026-09-07",
+   "2026-10-12",
+   "2026-11-16"
   ],
   "nasta_kf": null,
   "senaste_kf": "2026-10-26",
   "nasta_ks": null,
-  "aktuella_handlingar": 20,
+  "aktuella_handlingar": 31,
   "portaladresser": []
  },
  "gavle": {
@@ -901,7 +917,7 @@
   "titel": "Möte 2026-10-27 | MeetingPlus [sv]",
   "poang": 26,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-09-13",
    "2026-09-25",
@@ -914,7 +930,7 @@
   "nasta_kf": null,
   "senaste_kf": "2026-10-23",
   "nasta_ks": "2026-12-01",
-  "aktuella_handlingar": 3188,
+  "aktuella_handlingar": 3196,
   "portaladresser": [
    "https://meetingsplus.gavle.se/",
    "https://meetingsplus.gavle.se/ScriptResource.axd?d=NJmAwtEo3Ipnlaxl6CMhvvUHqPSuOiL0eXa4aBdcq8Gq7MYR_vv3i3_0OK9mkahqkiiGDppEAxJmOeJ--JMHOK-jwKUrhjQVYwKGBcZFafjDFfbflGMarnopz-z335fTf2FCI1Nw6jr-tk7P1VjRR9DzP4M1&t=ffffffffbec1863d",
@@ -932,12 +948,10 @@
   "kommun": "Gislaved",
   "url": "https://www.gislaved.se/kommun-och-politik/anslagstavla-overklaga-beslut-insyn/kommunens-officiella-anslagstavla",
   "titel": "Kommunens officiella anslagstavla | Gislaveds kommun",
-  "poang": 42,
+  "poang": 41,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
-   "2026-09-24",
-   "2026-09-28",
    "2026-10-15",
    "2026-10-16",
    "2026-10-19",
@@ -946,36 +960,38 @@
    "2026-10-29",
    "2026-11-02",
    "2026-11-13",
+   "2026-11-17",
    "2026-11-20",
-   "2026-11-23"
+   "2026-11-23",
+   "2026-12-14"
   ],
   "ks": [
-   "2026-03-30",
-   "2026-05-25",
-   "2026-09-17",
-   "2026-10-15",
    "2026-11-04",
    "2026-11-05",
    "2026-11-11",
    "2026-11-12",
    "2026-11-13",
+   "2026-11-18",
+   "2026-11-19",
+   "2026-11-20",
    "2026-11-26",
    "2026-11-30",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-14"
   ],
-  "nasta_kf": "2026-11-20",
-  "senaste_kf": "2026-11-13",
+  "nasta_kf": "2026-11-23",
+  "senaste_kf": "2026-11-20",
   "nasta_ks": "2026-11-26",
-  "aktuella_handlingar": 7,
+  "aktuella_handlingar": 5,
   "portaladresser": []
  },
  "gnesta": {
   "kommun": "Gnesta",
-  "url": "https://www.gnesta.se/politikdemokrati/moteshandlingarochprotokoll/protokollfrankommunstyrelsen.4.1f5a486516617a6d21f28183.html",
-  "titel": "Protokoll från kommunstyrelsen - Gnesta kommun",
-  "poang": 79,
+  "url": "https://www.gnesta.se/politikdemokrati/moteshandlingarochprotokoll/kallelsertillkommunstyrelsen.4.1f5a486516617a6d21f27b8c.html",
+  "titel": "Kallelser till kommunstyrelsen - Gnesta kommun",
+  "poang": 80,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-06-09",
    "2026-06-16",
@@ -991,8 +1007,6 @@
    "2026-11-13"
   ],
   "ks": [
-   "2026-01-28",
-   "2026-02-03",
    "2026-02-23",
    "2026-03-25",
    "2026-04-13",
@@ -1002,12 +1016,14 @@
    "2026-09-01",
    "2026-10-02",
    "2026-10-20",
-   "2026-11-13"
+   "2026-11-13",
+   "2026-11-18",
+   "2026-11-24"
   ],
   "nasta_kf": null,
   "senaste_kf": "2026-11-13",
-  "nasta_ks": null,
-  "aktuella_handlingar": 28,
+  "nasta_ks": "2026-11-24",
+  "aktuella_handlingar": 35,
   "portaladresser": []
  },
  "goteborg": {
@@ -1016,11 +1032,8 @@
   "titel": "Direktsändning från kommunfullmäktiges sammanträden - Göteborgs Stad",
   "poang": 36,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
-   "2026-02-26",
-   "2026-03-26",
-   "2026-04-23",
    "2026-05-28",
    "2026-06-11",
    "2026-10-15",
@@ -1029,14 +1042,18 @@
    "2026-11-05",
    "2026-11-09",
    "2026-11-12",
+   "2026-11-16",
+   "2026-11-19",
+   "2026-11-26",
    "2026-11-30"
   ],
   "ks": [
    "2026-11-03",
-   "2026-11-09"
+   "2026-11-09",
+   "2026-11-16"
   ],
-  "nasta_kf": "2026-11-30",
-  "senaste_kf": "2026-11-12",
+  "nasta_kf": "2026-11-26",
+  "senaste_kf": "2026-11-19",
   "nasta_ks": null,
   "aktuella_handlingar": 0,
   "portaladresser": []
@@ -1047,7 +1064,7 @@
   "titel": "Revision - Startsida",
   "poang": 32,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-10-22",
    "2026-10-26",
@@ -1056,8 +1073,6 @@
    "2026-11-17"
   ],
   "ks": [
-   "2026-06-11",
-   "2026-06-12",
    "2026-09-13",
    "2026-10-14",
    "2026-10-19",
@@ -1066,12 +1081,15 @@
    "2026-11-11",
    "2026-11-12",
    "2026-11-13",
-   "2026-12-04"
+   "2026-11-17",
+   "2026-11-21",
+   "2026-12-04",
+   "2026-12-14"
   ],
-  "nasta_kf": "2026-11-17",
-  "senaste_kf": "2026-11-10",
+  "nasta_kf": null,
+  "senaste_kf": "2026-11-17",
   "nasta_ks": "2026-12-04",
-  "aktuella_handlingar": 896,
+  "aktuella_handlingar": 949,
   "portaladresser": [
    "https://www.netpublicator.com/reader/r28002453#--chn-1a63a6055ee2350-8179aeb8b1c94389459-1d28626a86534809103",
    "https://www.netpublicator.com/reader/r65557327#rot=7c6f41cf4e17355"
@@ -1083,13 +1101,16 @@
   "titel": "Kommunfullmäktiges protokoll - Grums kommun",
   "poang": 60,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-10-15",
    "2026-10-22",
    "2026-10-29",
    "2026-10-30",
-   "2026-11-20"
+   "2026-11-12",
+   "2026-11-17",
+   "2026-11-20",
+   "2026-12-10"
   ],
   "ks": [
    "2026-02-27",
@@ -1098,10 +1119,10 @@
    "2026-10-29",
    "2026-11-21"
   ],
-  "nasta_kf": "2026-11-20",
-  "senaste_kf": "2026-10-30",
-  "nasta_ks": "2026-11-21",
-  "aktuella_handlingar": 14,
+  "nasta_kf": "2026-12-10",
+  "senaste_kf": "2026-11-20",
+  "nasta_ks": null,
+  "aktuella_handlingar": 15,
   "portaladresser": []
  },
  "haabo": {
@@ -1110,10 +1131,8 @@
   "titel": "Anslagstavla - Håbo",
   "poang": 100,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
-   "2026-05-20",
-   "2026-06-08",
    "2026-06-15",
    "2026-07-10",
    "2026-08-31",
@@ -1122,55 +1141,79 @@
    "2026-10-12",
    "2026-10-15",
    "2026-10-19",
+   "2026-11-16",
+   "2026-11-20",
    "2026-11-23",
    "2026-12-14"
   ],
   "ks": [
+   "2026-04-15",
+   "2026-05-26",
+   "2026-06-15",
+   "2026-06-16",
+   "2026-08-18",
+   "2026-09-16",
    "2026-10-28",
    "2026-11-04",
+   "2026-11-18",
+   "2026-11-23",
+   "2026-11-25",
    "2026-12-04"
   ],
   "nasta_kf": "2026-11-23",
-  "senaste_kf": "2026-10-19",
-  "nasta_ks": "2026-12-04",
-  "aktuella_handlingar": 15,
+  "senaste_kf": "2026-11-20",
+  "nasta_ks": "2026-11-23",
+  "aktuella_handlingar": 27,
   "portaladresser": []
  },
  "habo": {
   "kommun": "Habo",
-  "url": "https://www.habo.se/kommun-och-politik/moten-kallelser-och-protokoll/kommunfullmaktige.html",
-  "titel": "Kommunfullmäktige - Håbo",
-  "poang": 73,
+  "url": "https://www.habo.se/kommun-och-politik/moten-kallelser-och-protokoll/kommunstyrelsen.html",
+  "titel": "Kommunstyrelsen - Håbo",
+  "poang": 82,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
-   "2026-04-06",
-   "2026-04-13",
-   "2026-05-04",
    "2026-05-11",
    "2026-06-08",
+   "2026-08-13",
    "2026-08-31",
    "2026-09-07",
    "2026-10-08",
    "2026-10-12",
    "2026-10-15",
+   "2026-11-16",
+   "2026-11-20",
    "2026-11-23",
    "2026-12-14"
   ],
-  "ks": [],
+  "ks": [
+   "2026-02-10",
+   "2026-03-18",
+   "2026-04-15",
+   "2026-05-26",
+   "2026-06-15",
+   "2026-06-16",
+   "2026-08-18",
+   "2026-09-16",
+   "2026-10-28",
+   "2026-11-18",
+   "2026-11-23",
+   "2026-11-25"
+  ],
   "nasta_kf": "2026-11-23",
-  "senaste_kf": "2026-10-15",
-  "nasta_ks": null,
-  "aktuella_handlingar": 6,
+  "senaste_kf": "2026-11-20",
+  "nasta_ks": "2026-11-23",
+  "aktuella_handlingar": 13,
   "portaladresser": []
  },
  "halmstad": {
   "kommun": "Halmstad",
   "url": "https://www.halmstad.se/kommunochpolitik/politikochdemokrati/utskottunderkommunstyrelsen/kommunstyrelsenssamhallsbyggnadsutskott.n278.html",
   "titel": "Kommun­styrelsens samhälls­byggnads­­utskott - Halmstads kommun",
-  "poang": 34,
+  "poang": 35,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-04-13",
    "2026-04-16",
@@ -1189,7 +1232,7 @@
   "nasta_kf": null,
   "senaste_kf": "2026-11-13",
   "nasta_ks": null,
-  "aktuella_handlingar": 13,
+  "aktuella_handlingar": 12,
   "portaladresser": []
  },
  "haninge": {
@@ -1198,9 +1241,8 @@
   "titel": "Kommunfullmäktige - Haninge kommun",
   "poang": 25,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
-   "2026-03-23",
    "2026-04-24",
    "2026-05-04",
    "2026-05-22",
@@ -1211,6 +1253,7 @@
    "2026-10-12",
    "2026-10-16",
    "2026-11-13",
+   "2026-11-20",
    "2026-11-23"
   ],
   "ks": [
@@ -1219,7 +1262,7 @@
    "2026-11-13"
   ],
   "nasta_kf": "2026-11-23",
-  "senaste_kf": "2026-11-13",
+  "senaste_kf": "2026-11-20",
   "nasta_ks": null,
   "aktuella_handlingar": 2,
   "portaladresser": []
@@ -1230,15 +1273,16 @@
   "titel": "Författningssamling | Haparanda stad",
   "poang": 15,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-02-23",
    "2026-04-20",
    "2026-06-15",
-   "2026-10-19"
+   "2026-10-19",
+   "2026-11-23"
   ],
   "ks": [],
-  "nasta_kf": null,
+  "nasta_kf": "2026-11-23",
   "senaste_kf": "2026-10-19",
   "nasta_ks": null,
   "aktuella_handlingar": 2,
@@ -1250,7 +1294,7 @@
   "titel": "Kommunstyrelsens protokoll - Härjedalens kommun",
   "poang": 71,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-01-13",
    "2026-03-25",
@@ -1266,12 +1310,13 @@
    "2026-10-14",
    "2026-10-21",
    "2026-10-22",
-   "2026-11-12"
+   "2026-11-12",
+   "2026-11-20"
   ],
   "nasta_kf": "2026-11-28",
   "senaste_kf": "2026-11-06",
   "nasta_ks": null,
-  "aktuella_handlingar": 10,
+  "aktuella_handlingar": 13,
   "portaladresser": []
  },
  "hassleholm": {
@@ -1280,7 +1325,7 @@
   "titel": "Kallelser, protokoll och mötestider för kommunstyrelsens arbetsutskott | Hässleholms kommun",
   "poang": 66,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-08-24",
    "2026-10-20"
@@ -1289,7 +1334,8 @@
    "2026-01-30",
    "2026-06-22",
    "2026-06-23",
-   "2026-09-11"
+   "2026-09-11",
+   "2026-11-18"
   ],
   "nasta_kf": null,
   "senaste_kf": "2026-10-20",
@@ -1303,16 +1349,17 @@
   "titel": "Kommun och politik - Herrljunga kommun",
   "poang": 21,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-09-13",
-   "2026-10-30"
+   "2026-10-30",
+   "2026-11-17"
   ],
   "ks": [
    "2026-11-06"
   ],
   "nasta_kf": null,
-  "senaste_kf": "2026-10-30",
+  "senaste_kf": "2026-11-17",
   "nasta_ks": null,
   "aktuella_handlingar": 0,
   "portaladresser": []
@@ -1323,7 +1370,7 @@
   "titel": "Protokoll och kallelser - Hjo kommun",
   "poang": 65,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-10-15",
    "2026-10-16",
@@ -1342,7 +1389,7 @@
   "nasta_kf": null,
   "senaste_kf": "2026-11-12",
   "nasta_ks": "2026-11-23",
-  "aktuella_handlingar": 7,
+  "aktuella_handlingar": 0,
   "portaladresser": []
  },
  "hofors": {
@@ -1431,9 +1478,9 @@
   "kommun": "Hudiksvall",
   "url": "https://hudiksvall.se/Sidor/Kommun-och-politik/Moten-handlingar-och-protokoll/Kallelser/Kallelse-till-kommunfullmaktige.html",
   "titel": "Kallelse till kommunfullmäktige",
-  "poang": 46,
+  "poang": 50,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-02-23",
    "2026-03-30",
@@ -1441,7 +1488,8 @@
    "2026-05-25",
    "2026-06-15",
    "2026-09-28",
-   "2026-10-19"
+   "2026-10-19",
+   "2026-11-23"
   ],
   "ks": [
    "2026-02-10",
@@ -1453,10 +1501,10 @@
    "2026-10-06",
    "2026-11-10"
   ],
-  "nasta_kf": null,
+  "nasta_kf": "2026-11-23",
   "senaste_kf": "2026-10-19",
   "nasta_ks": null,
-  "aktuella_handlingar": 14,
+  "aktuella_handlingar": 10,
   "portaladresser": []
  },
  "hultsfred": {
@@ -1478,18 +1526,20 @@
   "kommun": "Hylte",
   "url": "https://meetings.hylte.se/",
   "titel": "Översikt | MeetingPlus [sv]",
-  "poang": 22,
+  "poang": 19,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
-  "kf": [],
+  "senast": "2026-11-23",
+  "kf": [
+   "2026-11-24"
+  ],
   "ks": [
    "2026-11-10",
    "2026-11-17"
   ],
-  "nasta_kf": null,
+  "nasta_kf": "2026-11-24",
   "senaste_kf": null,
-  "nasta_ks": "2026-11-17",
-  "aktuella_handlingar": 3,
+  "nasta_ks": null,
+  "aktuella_handlingar": 8,
   "portaladresser": []
  },
  "jarfalla": {
@@ -1582,7 +1632,7 @@
   "titel": "Kommunfullmäktiges sammanträde 19 oktober 2026 - Kalmar",
   "poang": 36,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-02-23",
    "2026-02-24",
@@ -1608,7 +1658,7 @@
   "titel": "Sammanträdesdagar - Karlsborg kommun",
   "poang": 78,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-05-06",
    "2026-05-25",
@@ -1625,7 +1675,8 @@
    "2026-05-13",
    "2026-05-25",
    "2026-07-21",
-   "2026-10-27"
+   "2026-10-27",
+   "2026-11-11"
   ],
   "nasta_kf": null,
   "senaste_kf": "2026-10-27",
@@ -1639,10 +1690,8 @@
   "titel": "Kommunfullmäktige | Karlstads kommun",
   "poang": 41,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
-   "2026-03-26",
-   "2026-04-23",
    "2026-05-21",
    "2026-06-16",
    "2026-08-17",
@@ -1652,11 +1701,11 @@
    "2026-11-09",
    "2026-11-13",
    "2026-11-16",
-   "2026-11-19"
+   "2026-11-17",
+   "2026-11-19",
+   "2026-11-23"
   ],
   "ks": [
-   "2026-06-02",
-   "2026-06-15",
    "2026-08-19",
    "2026-08-25",
    "2026-08-26",
@@ -1666,12 +1715,14 @@
    "2026-11-03",
    "2026-11-09",
    "2026-11-11",
-   "2026-11-16"
+   "2026-11-16",
+   "2026-11-23",
+   "2026-11-24"
   ],
-  "nasta_kf": "2026-11-16",
-  "senaste_kf": "2026-11-13",
-  "nasta_ks": "2026-11-16",
-  "aktuella_handlingar": 284,
+  "nasta_kf": "2026-11-23",
+  "senaste_kf": "2026-11-19",
+  "nasta_ks": "2026-11-23",
+  "aktuella_handlingar": 320,
   "portaladresser": [
    "https://www.netpublicator.com/reader/karlstad#rot=f8dd7bc30e0b31"
   ]
@@ -1719,7 +1770,7 @@
   "titel": "Sammanträdesdagar - A different Kinda life - en del av Sjöriket Kinda!",
   "poang": 21,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-10-22",
    "2026-10-23"
@@ -1728,7 +1779,7 @@
   "nasta_kf": null,
   "senaste_kf": "2026-10-23",
   "nasta_ks": null,
-  "aktuella_handlingar": 81,
+  "aktuella_handlingar": 84,
   "portaladresser": [
    "https://www.netpublicator.com/reader/r39459585#rot=d9bd1c3098a2307"
   ]
@@ -1739,7 +1790,7 @@
   "titel": "Äldre kallelser och protokoll - Kiruna kommun",
   "poang": 56,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-05-04",
    "2026-06-11",
@@ -1769,7 +1820,7 @@
   "titel": "Kallelser och protokoll | Klippans kommun",
   "poang": 27,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-10-19"
   ],
@@ -1829,7 +1880,7 @@
   "titel": "Överförmyndarnämndens protokoll | Kramfors kommun",
   "poang": 68,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-10-21",
    "2026-10-22",
@@ -1845,16 +1896,16 @@
   "nasta_kf": null,
   "senaste_kf": "2026-11-05",
   "nasta_ks": null,
-  "aktuella_handlingar": 19,
+  "aktuella_handlingar": 20,
   "portaladresser": []
  },
  "kristianstad": {
   "kommun": "Kristianstad",
   "url": "https://www.kristianstad.se/kommunochpolitik/politikochdemokrati/namnder/kommunstyrelsen.3869.html",
   "titel": "Kommunstyrelsen | Kristianstads kommun",
-  "poang": 81,
+  "poang": 82,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-01-13",
    "2026-02-10",
@@ -1870,7 +1921,6 @@
    "2026-11-10"
   ],
   "ks": [
-   "2026-08-19",
    "2026-08-26",
    "2026-09-07",
    "2026-09-09",
@@ -1881,12 +1931,13 @@
    "2026-11-10",
    "2026-11-11",
    "2026-11-16",
-   "2026-11-18"
+   "2026-11-18",
+   "2026-11-25"
   ],
   "nasta_kf": null,
   "senaste_kf": "2026-11-10",
-  "nasta_ks": "2026-11-16",
-  "aktuella_handlingar": 69,
+  "nasta_ks": "2026-11-25",
+  "aktuella_handlingar": 76,
   "portaladresser": []
  },
  "kristinehamn": {
@@ -1914,7 +1965,7 @@
   "titel": "Kultur- och fritidsnämnden - Kumla kommun",
   "poang": 28,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [],
   "ks": [],
   "nasta_kf": null,
@@ -1929,9 +1980,8 @@
   "titel": "Kommunfullmäktige - Laholms kommun",
   "poang": 72,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
-   "2026-02-24",
    "2026-04-28",
    "2026-05-26",
    "2026-08-25",
@@ -1941,7 +1991,9 @@
    "2026-10-27",
    "2026-10-29",
    "2026-11-02",
-   "2026-11-19"
+   "2026-11-19",
+   "2026-11-24",
+   "2026-12-15"
   ],
   "ks": [
    "2026-04-14",
@@ -1957,30 +2009,33 @@
    "2026-11-12",
    "2026-11-17"
   ],
-  "nasta_kf": "2026-11-19",
-  "senaste_kf": "2026-11-02",
-  "nasta_ks": "2026-11-17",
-  "aktuella_handlingar": 27,
+  "nasta_kf": "2026-11-24",
+  "senaste_kf": "2026-11-19",
+  "nasta_ks": null,
+  "aktuella_handlingar": 26,
   "portaladresser": []
  },
  "landskrona": {
   "kommun": "Landskrona",
-  "url": "https://www.landskrona.se/kommun-och-politik/politik-och-demokrati/",
-  "titel": "Politik och demokrati - Landskrona stad",
-  "poang": 14,
-  "upptackt": "2026-11-16",
-  "senast": "2026-11-16",
+  "url": "https://www.landskrona.se/",
+  "titel": "Landskrona stad",
+  "poang": 19,
+  "upptackt": "2026-11-23",
+  "senast": "2026-11-23",
   "kf": [
    "2026-10-14",
    "2026-11-06",
-   "2026-11-09"
+   "2026-11-09",
+   "2026-11-19"
   ],
   "ks": [
-   "2026-01-12"
+   "2026-01-12",
+   "2026-11-06",
+   "2026-12-01"
   ],
   "nasta_kf": null,
-  "senaste_kf": "2026-11-09",
-  "nasta_ks": null,
+  "senaste_kf": "2026-11-19",
+  "nasta_ks": "2026-12-01",
   "aktuella_handlingar": 64,
   "portaladresser": [
    "https://www.netpublicator.com/reader/r63542030"
@@ -1992,13 +2047,14 @@
   "titel": "Möten och protokoll - Laxå kommun",
   "poang": 47,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-03-11",
    "2026-04-22",
    "2026-06-17",
    "2026-09-23",
-   "2026-10-21"
+   "2026-10-21",
+   "2026-11-18"
   ],
   "ks": [
    "2026-02-24",
@@ -2011,18 +2067,18 @@
    "2026-10-27"
   ],
   "nasta_kf": null,
-  "senaste_kf": "2026-10-21",
+  "senaste_kf": "2026-11-18",
   "nasta_ks": null,
-  "aktuella_handlingar": 6,
+  "aktuella_handlingar": 7,
   "portaladresser": []
  },
  "lekeberg": {
   "kommun": "Lekeberg",
   "url": "https://meetings.lekeberg.se/committees/kommunstyrelsen/mote-2026-11-17",
   "titel": "Möte 2026-11-17 | MeetingPlus [sv]",
-  "poang": 25,
+  "poang": 26,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-10-19",
    "2026-11-30",
@@ -2034,8 +2090,8 @@
   ],
   "nasta_kf": "2026-11-30",
   "senaste_kf": "2026-10-19",
-  "nasta_ks": "2026-11-17",
-  "aktuella_handlingar": 6,
+  "nasta_ks": "2026-12-15",
+  "aktuella_handlingar": 28,
   "portaladresser": []
  },
  "leksand": {
@@ -2044,12 +2100,13 @@
   "titel": "Rådgivande organ - Leksands kommun",
   "poang": 48,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-06-01",
    "2026-09-09",
    "2026-10-20",
    "2026-10-21",
+   "2026-11-09",
    "2026-11-12"
   ],
   "ks": [
@@ -2060,7 +2117,7 @@
   "nasta_kf": null,
   "senaste_kf": "2026-11-12",
   "nasta_ks": null,
-  "aktuella_handlingar": 56,
+  "aktuella_handlingar": 68,
   "portaladresser": [
    "https://www.netpublicator.com/reader/r67748107",
    "https://www.netpublicator.com/reader/r67748107#--chn-2b5ddd99fd11365-78599ec956b84928493",
@@ -2127,22 +2184,24 @@
   "kommun": "Lidköping",
   "url": "https://lidkoping.se/kommun-och-politik/politik-och-demokrati/anslagstavla",
   "titel": "Anslagstavla - Lidköpings kommun",
-  "poang": 39,
+  "poang": 41,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-04-27",
    "2026-10-15",
-   "2026-10-26"
+   "2026-10-26",
+   "2026-11-30"
   ],
   "ks": [
    "2026-10-28",
-   "2026-11-04"
+   "2026-11-04",
+   "2026-11-18"
   ],
-  "nasta_kf": null,
+  "nasta_kf": "2026-11-30",
   "senaste_kf": "2026-10-26",
   "nasta_ks": null,
-  "aktuella_handlingar": 639,
+  "aktuella_handlingar": 692,
   "portaladresser": [
    "https://www.netpublicator.com/reader/r28002453",
    "https://www.netpublicator.com/reader/r28002453#--chn-1a63a6055ee2350",
@@ -2232,7 +2291,7 @@
   "titel": "Kommunfullmäktige 2025-06-17 | MeetingPlus [sv]",
   "poang": 56,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-01-27",
    "2026-02-24",
@@ -2261,7 +2320,7 @@
   ],
   "nasta_kf": "2026-11-24",
   "senaste_kf": "2026-10-20",
-  "nasta_ks": "2026-11-17",
+  "nasta_ks": "2026-11-30",
   "aktuella_handlingar": 0,
   "portaladresser": []
  },
@@ -2270,19 +2329,20 @@
   "url": "https://www.ljungby.se/kommun-och-politik/politik-och-demokrati/kommunfullmaktige/dagordningar-och-protokoll",
   "titel": "Dagordningar och protokoll | Ljungby kommun",
   "poang": 14,
-  "upptackt": "2026-11-16",
-  "senast": "2026-11-16",
+  "upptackt": "2026-11-23",
+  "senast": "2026-11-23",
   "kf": [
    "2026-04-27",
    "2026-10-26",
-   "2026-10-29"
+   "2026-10-29",
+   "2026-11-18"
   ],
   "ks": [
    "2026-04-27",
    "2026-10-07"
   ],
   "nasta_kf": null,
-  "senaste_kf": "2026-10-29",
+  "senaste_kf": "2026-11-18",
   "nasta_ks": null,
   "aktuella_handlingar": 0,
   "portaladresser": []
@@ -2293,7 +2353,7 @@
   "titel": "Protokoll kommunfullmäktige - 2014 - Ljusdals kommun",
   "poang": 61,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-01-26",
    "2026-02-23",
@@ -2356,36 +2416,40 @@
   "kommun": "Lund",
   "url": "https://lund.se/kommun-och-politik/anslagstavla?query=*",
   "titel": "Anslagstavla",
-  "poang": 43,
+  "poang": 45,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
+   "2026-08-31",
    "2026-10-13",
    "2026-10-22",
    "2026-10-23",
    "2026-11-10",
    "2026-11-13",
    "2026-11-16",
+   "2026-11-18",
    "2026-11-25",
+   "2026-11-26",
+   "2026-11-27",
    "2026-12-07"
   ],
   "ks": [
-   "2026-11-05",
-   "2026-11-06",
    "2026-11-09",
    "2026-11-11",
    "2026-11-12",
    "2026-11-18",
+   "2026-11-19",
    "2026-11-24",
    "2026-11-26",
    "2026-11-28",
    "2026-12-01",
    "2026-12-03",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-11"
   ],
-  "nasta_kf": "2026-11-16",
-  "senaste_kf": "2026-11-13",
-  "nasta_ks": "2026-11-18",
+  "nasta_kf": "2026-11-25",
+  "senaste_kf": "2026-11-18",
+  "nasta_ks": "2026-11-24",
   "aktuella_handlingar": 0,
   "portaladresser": []
  },
@@ -2395,7 +2459,7 @@
   "titel": "Möten, handlingar och protokoll - Lysekils kommun",
   "poang": 35,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-02-25",
    "2026-03-25",
@@ -2410,7 +2474,7 @@
   "nasta_kf": null,
   "senaste_kf": "2026-11-05",
   "nasta_ks": null,
-  "aktuella_handlingar": 1,
+  "aktuella_handlingar": 3,
   "portaladresser": []
  },
  "mariestad": {
@@ -2419,7 +2483,7 @@
   "titel": "Kommunstyrelsens protokoll - Mariestad",
   "poang": 86,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-01-26",
    "2026-02-23",
@@ -2433,7 +2497,6 @@
    "2026-10-26"
   ],
   "ks": [
-   "2026-08-24",
    "2026-09-02",
    "2026-09-09",
    "2026-09-16",
@@ -2444,12 +2507,13 @@
    "2026-10-19",
    "2026-10-26",
    "2026-10-28",
-   "2026-11-11"
+   "2026-11-11",
+   "2026-11-18"
   ],
   "nasta_kf": null,
   "senaste_kf": "2026-10-26",
   "nasta_ks": null,
-  "aktuella_handlingar": 16,
+  "aktuella_handlingar": 17,
   "portaladresser": []
  },
  "molndal": {
@@ -2458,7 +2522,7 @@
   "titel": "Kommunfullmäktiges sammanträde 2026-04-22 | Mölndals stad",
   "poang": 17,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-03-16",
    "2026-04-15",
@@ -2488,17 +2552,17 @@
   ],
   "nasta_kf": null,
   "senaste_kf": "2026-11-10",
-  "nasta_ks": "2026-11-18",
+  "nasta_ks": null,
   "aktuella_handlingar": 0,
   "portaladresser": []
  },
  "morbylanga": {
   "kommun": "Mörbylånga",
   "url": "https://www.morbylanga.se/kommun-och-politik/arkiv-och-allmanna-handlingar/moten-och-protokoll/",
-  "titel": "Ett ögonblick bara…",
+  "titel": "Möten och protokoll - Mörbylånga kommun",
   "poang": 56,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-02-23",
    "2026-04-20",
@@ -2506,28 +2570,30 @@
    "2026-09-13",
    "2026-10-15",
    "2026-10-16",
-   "2026-11-07"
+   "2026-10-19",
+   "2026-11-07",
+   "2026-11-13"
   ],
   "ks": [],
   "nasta_kf": null,
-  "senaste_kf": "2026-11-07",
+  "senaste_kf": "2026-11-13",
   "nasta_ks": null,
-  "aktuella_handlingar": 0,
+  "aktuella_handlingar": 1,
   "portaladresser": []
  },
  "motala": {
   "kommun": "Motala",
   "url": "https://www.motala.se/kommun-och-politik/kommunens-organisation/kommunfullmaktige/",
-  "titel": "Ett ögonblick bara…",
+  "titel": "Kommunfullmäktige - Motala kommun",
   "poang": 47,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [],
   "ks": [],
   "nasta_kf": null,
   "senaste_kf": null,
   "nasta_ks": null,
-  "aktuella_handlingar": 0,
+  "aktuella_handlingar": 29,
   "portaladresser": []
  },
  "mullsjo": {
@@ -2536,7 +2602,7 @@
   "titel": "Anslagstavla - Mullsjö",
   "poang": 45,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-04-21",
    "2026-04-22",
@@ -2565,9 +2631,9 @@
    "2026-11-18",
    "2026-12-01"
   ],
-  "nasta_kf": "2026-11-17",
-  "senaste_kf": "2026-11-10",
-  "nasta_ks": "2026-11-18",
+  "nasta_kf": "2026-12-02",
+  "senaste_kf": "2026-11-18",
+  "nasta_ks": "2026-12-01",
   "aktuella_handlingar": 1,
   "portaladresser": []
  },
@@ -2575,32 +2641,35 @@
   "kommun": "Nässjö",
   "url": "https://nassjo.se/kommun-och-politik/politiska-sammantraden/kommunfullmaktiges-sammantraden.html",
   "titel": "Kommunfullmäktiges sammanträden - Nässjö kommun",
-  "poang": 63,
+  "poang": 64,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
+   "2026-09-30",
    "2026-10-29",
    "2026-11-11",
    "2026-11-19",
    "2026-11-20",
+   "2026-11-26",
    "2026-12-02",
    "2026-12-03"
   ],
   "ks": [
-   "2026-10-13",
-   "2026-10-21",
-   "2026-10-28",
    "2026-11-02",
    "2026-11-04",
    "2026-11-05",
+   "2026-11-10",
    "2026-11-12",
    "2026-11-13",
+   "2026-11-18",
    "2026-11-25",
    "2026-11-26",
-   "2026-11-27"
+   "2026-11-27",
+   "2026-12-10",
+   "2026-12-11"
   ],
-  "nasta_kf": "2026-11-19",
-  "senaste_kf": "2026-11-11",
+  "nasta_kf": "2026-11-26",
+  "senaste_kf": "2026-11-20",
   "nasta_ks": "2026-11-25",
   "aktuella_handlingar": 3,
   "portaladresser": []
@@ -2611,7 +2680,7 @@
   "titel": "Protokoll och handlingar - Norbergs kommun",
   "poang": 65,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-02-23",
    "2026-05-11",
@@ -2624,7 +2693,7 @@
   "nasta_kf": null,
   "senaste_kf": "2026-11-09",
   "nasta_ks": null,
-  "aktuella_handlingar": 74,
+  "aktuella_handlingar": 31,
   "portaladresser": [
    "https://opengov.360online.com/Meetings/NORBERG",
    "https://opengov.360online.com/Meetings/norberg"
@@ -2636,20 +2705,22 @@
   "titel": "Kommunstyrelsen KS | Nordanstigs kommun",
   "poang": 71,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-02-23",
    "2026-04-27",
    "2026-05-25",
    "2026-06-22",
    "2026-08-31",
+   "2026-10-14",
+   "2026-10-15",
    "2026-10-26"
   ],
   "ks": [],
   "nasta_kf": null,
   "senaste_kf": "2026-10-26",
   "nasta_ks": null,
-  "aktuella_handlingar": 32,
+  "aktuella_handlingar": 35,
   "portaladresser": []
  },
  "nordmaling": {
@@ -2658,7 +2729,7 @@
   "titel": "Kallelser kommunfullmäktige | Nordmalings kommun",
   "poang": 77,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-02-19",
    "2026-04-20",
@@ -2690,7 +2761,7 @@
   "nasta_kf": null,
   "senaste_kf": "2026-11-10",
   "nasta_ks": null,
-  "aktuella_handlingar": 36,
+  "aktuella_handlingar": 39,
   "portaladresser": []
  },
  "norrtalje": {
@@ -2699,7 +2770,7 @@
   "titel": "Politiska sammanträden | Norrtälje kommun",
   "poang": 31,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-04-27",
    "2026-05-25",
@@ -2731,10 +2802,10 @@
  "nybro": {
   "kommun": "Nybro",
   "url": "https://nybro.se/kommun-politik/politik/anslagstavlan/",
-  "titel": "Ett ögonblick bara…",
-  "poang": 54,
+  "titel": "Nybro kommun » Anslagstavlan | Politik",
+  "poang": 46,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-10-19"
   ],
@@ -2742,7 +2813,7 @@
   "nasta_kf": null,
   "senaste_kf": "2026-10-19",
   "nasta_ks": null,
-  "aktuella_handlingar": 47,
+  "aktuella_handlingar": 63,
   "portaladresser": [
    "https://opengov.360online.com/Meetings/KALMARKOMMUN"
   ]
@@ -2751,12 +2822,10 @@
   "kommun": "Nyköping",
   "url": "https://www.nykoping.se/kommun--politik/politik-och-demokrati/kommunstyrelsen/kommunstyrelsen---tidigare-protokoll-och-kallelser/",
   "titel": "Kommunstyrelsen - tidigare protokoll och kallelser – nykoping.se",
-  "poang": 50,
+  "poang": 51,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
-   "2026-09-25",
-   "2026-10-01",
    "2026-10-05",
    "2026-10-06",
    "2026-10-13",
@@ -2766,12 +2835,11 @@
    "2026-11-04",
    "2026-11-10",
    "2026-11-12",
-   "2026-11-13"
+   "2026-11-13",
+   "2026-11-18",
+   "2026-11-19"
   ],
   "ks": [
-   "2026-09-28",
-   "2026-10-01",
-   "2026-10-05",
    "2026-10-06",
    "2026-10-13",
    "2026-10-19",
@@ -2780,10 +2848,13 @@
    "2026-10-23",
    "2026-11-02",
    "2026-11-12",
-   "2026-11-13"
+   "2026-11-13",
+   "2026-11-16",
+   "2026-11-18",
+   "2026-11-19"
   ],
   "nasta_kf": null,
-  "senaste_kf": "2026-11-13",
+  "senaste_kf": "2026-11-19",
   "nasta_ks": null,
   "aktuella_handlingar": 87,
   "portaladresser": [
@@ -2796,19 +2867,20 @@
   "titel": "Sammanträden - Olofström",
   "poang": 24,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-09-13",
    "2026-10-06"
   ],
   "ks": [
    "2026-01-09",
-   "2026-11-12"
+   "2026-11-12",
+   "2026-11-16"
   ],
   "nasta_kf": null,
   "senaste_kf": "2026-10-06",
   "nasta_ks": null,
-  "aktuella_handlingar": 1,
+  "aktuella_handlingar": 2,
   "portaladresser": []
  },
  "orkelljunga": {
@@ -2900,7 +2972,7 @@
   "titel": "Protokoll | Östra Göinge kommun",
   "poang": 70,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-09-13"
   ],
@@ -2942,9 +3014,9 @@
   "kommun": "Ragunda",
   "url": "https://ragundakommun.ondemand.formpipe.com/committees/kommunstyrelsen/kommunstyrelsen-45883",
   "titel": "Kommunstyrelsen | MeetingPlus [sv]",
-  "poang": 21,
+  "poang": 16,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [],
   "ks": [
    "2026-11-10"
@@ -2959,9 +3031,9 @@
   "kommun": "Rättvik",
   "url": "https://www.rattvik.se/kommun-och-politik/overklaga-beslut-rattssakerhet/anslagstavla-officiell.html",
   "titel": "Anslagstavla, officiell - Rättviks kommun",
-  "poang": 23,
+  "poang": 20,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-03-05",
    "2026-05-07",
@@ -2985,16 +3057,18 @@
   "titel": "Centrala samverkansgruppen - Robertsfors kommun",
   "poang": 66,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-11-05",
-   "2026-11-13"
+   "2026-11-13",
+   "2026-11-19"
   ],
   "ks": [
-   "2026-11-06"
+   "2026-11-06",
+   "2026-11-19"
   ],
   "nasta_kf": null,
-  "senaste_kf": "2026-11-13",
+  "senaste_kf": "2026-11-19",
   "nasta_ks": null,
   "aktuella_handlingar": 2,
   "portaladresser": []
@@ -3005,7 +3079,7 @@
   "titel": "Kallelser, handlingar och protokoll - Säffle kommun",
   "poang": 100,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-02-02",
    "2026-03-16",
@@ -3021,7 +3095,6 @@
    "2026-11-09"
   ],
   "ks": [
-   "2026-03-09",
    "2026-03-30",
    "2026-04-13",
    "2026-05-07",
@@ -3032,12 +3105,13 @@
    "2026-06-11",
    "2026-06-30",
    "2026-08-24",
-   "2026-10-26"
+   "2026-10-26",
+   "2026-11-23"
   ],
   "nasta_kf": null,
   "senaste_kf": "2026-11-09",
-  "nasta_ks": null,
-  "aktuella_handlingar": 34,
+  "nasta_ks": "2026-11-23",
+  "aktuella_handlingar": 36,
   "portaladresser": []
  },
  "sandviken": {
@@ -3046,10 +3120,8 @@
   "titel": "Sök - Sandvikens kommun",
   "poang": 44,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
-   "2026-06-08",
-   "2026-06-11",
    "2026-09-21",
    "2026-09-24",
    "2026-09-28",
@@ -3059,10 +3131,11 @@
    "2026-10-27",
    "2026-11-06",
    "2026-11-09",
-   "2026-11-16"
+   "2026-11-16",
+   "2026-11-19",
+   "2026-11-24"
   ],
   "ks": [
-   "2026-05-19",
    "2026-05-21",
    "2026-06-16",
    "2026-06-18",
@@ -3073,12 +3146,13 @@
    "2026-09-30",
    "2026-10-01",
    "2026-10-27",
-   "2026-10-29"
+   "2026-10-29",
+   "2026-11-24"
   ],
-  "nasta_kf": "2026-11-16",
-  "senaste_kf": "2026-11-09",
-  "nasta_ks": null,
-  "aktuella_handlingar": 9,
+  "nasta_kf": "2026-11-24",
+  "senaste_kf": "2026-11-19",
+  "nasta_ks": "2026-11-24",
+  "aktuella_handlingar": 7,
   "portaladresser": []
  },
  "sigtuna": {
@@ -3087,7 +3161,7 @@
   "titel": "Sammanträdesdagar - Sigtuna kommun",
   "poang": 30,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-10-23"
   ],
@@ -3097,7 +3171,7 @@
   "nasta_kf": null,
   "senaste_kf": "2026-10-23",
   "nasta_ks": null,
-  "aktuella_handlingar": 199,
+  "aktuella_handlingar": 225,
   "portaladresser": [
    "https://www.netpublicator.com/reader/r23934199",
    "https://www.netpublicator.com/reader/r23934199#rot=2a0ff1fb64f2217"
@@ -3109,7 +3183,7 @@
   "titel": "Anslagstavlan - Simrishamns kommun",
   "poang": 100,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-02-23",
    "2026-03-30",
@@ -3129,12 +3203,13 @@
    "2026-08-12",
    "2026-09-15",
    "2026-10-14",
+   "2026-11-11",
    "2027-01-27"
   ],
   "nasta_kf": null,
   "senaste_kf": "2026-11-04",
   "nasta_ks": "2027-01-27",
-  "aktuella_handlingar": 70,
+  "aktuella_handlingar": 75,
   "portaladresser": [
    "https://www.netpublicator.com/reader/r36084898#--chn-a75b9520bead170-0869862066f05342513",
    "https://www.netpublicator.com/reader/r36084898#--chn-a75b9520bead170-2b2eb33f63e44549754",
@@ -3154,12 +3229,15 @@
   "titel": "Samhällsbyggnadsnämnden - Sjöbo kommun",
   "poang": 52,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-10-21",
    "2026-10-22",
    "2026-10-30",
-   "2026-11-23"
+   "2026-11-18",
+   "2026-11-23",
+   "2026-11-25",
+   "2026-11-26"
   ],
   "ks": [
    "2026-02-25",
@@ -3168,9 +3246,9 @@
    "2026-12-03"
   ],
   "nasta_kf": "2026-11-23",
-  "senaste_kf": "2026-10-30",
+  "senaste_kf": "2026-11-18",
   "nasta_ks": "2026-12-03",
-  "aktuella_handlingar": 3,
+  "aktuella_handlingar": 4,
   "portaladresser": []
  },
  "skelleftea": {
@@ -3179,7 +3257,7 @@
   "titel": "Inkomna förslag - Skellefteå kommun",
   "poang": 30,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-02-17",
    "2026-05-22",
@@ -3199,7 +3277,7 @@
   "titel": "Överförmyndarnämnden, protokoll och ärendelistor - Söderhamns kommun",
   "poang": 46,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-05-04",
    "2026-06-09",
@@ -3220,9 +3298,9 @@
   "kommun": "Söderköping",
   "url": "https://www.soderkoping.se/kommun-politik/politik-beslut/protokoll-kallelser2/",
   "titel": "Protokoll och kallelser - Söderköpings kommun",
-  "poang": 27,
+  "poang": 29,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-06-22",
    "2026-09-29",
@@ -3234,8 +3312,8 @@
   "ks": [
    "2026-08-25"
   ],
-  "nasta_kf": "2026-11-16",
-  "senaste_kf": "2026-11-12",
+  "nasta_kf": null,
+  "senaste_kf": "2026-11-16",
   "nasta_ks": null,
   "aktuella_handlingar": 1,
   "portaladresser": []
@@ -3245,8 +3323,8 @@
   "url": null,
   "titel": null,
   "poang": 0,
-  "upptackt": "2026-11-16",
-  "senast": "2026-11-16",
+  "upptackt": "2026-11-23",
+  "senast": "2026-11-23",
   "kf": [],
   "ks": [],
   "nasta_kf": null,
@@ -3261,7 +3339,7 @@
   "titel": "Sammanträden i Sollentuna kommun",
   "poang": 34,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-01-13",
    "2026-03-26",
@@ -3272,7 +3350,8 @@
   "ks": [
    "2026-03-26",
    "2026-10-15",
-   "2026-10-16"
+   "2026-10-16",
+   "2026-11-20"
   ],
   "nasta_kf": "2026-12-10",
   "senaste_kf": "2026-10-23",
@@ -3286,7 +3365,7 @@
   "titel": "Kallelser och protokoll - Storfors Kommun",
   "poang": 100,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-02-10",
    "2026-03-19",
@@ -3312,8 +3391,8 @@
   ],
   "nasta_kf": null,
   "senaste_kf": "2026-11-12",
-  "nasta_ks": "2026-11-16",
-  "aktuella_handlingar": 15,
+  "nasta_ks": null,
+  "aktuella_handlingar": 16,
   "portaladresser": []
  },
  "storuman": {
@@ -3335,9 +3414,9 @@
   "kommun": "Sundbyberg",
   "url": "https://www.sundbyberg.se/kommun-och-politik/politik-och-demokrati/anslagstavla",
   "titel": "Anslagstavla | Sundbybergs stad",
-  "poang": 46,
+  "poang": 38,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-03-23",
    "2026-03-27",
@@ -3360,13 +3439,16 @@
    "2026-10-30",
    "2026-11-03",
    "2026-11-13",
+   "2026-11-16",
    "2026-11-17",
-   "2026-11-20"
+   "2026-11-19",
+   "2026-11-20",
+   "2026-12-10"
   ],
   "nasta_kf": "2026-12-04",
   "senaste_kf": "2026-11-13",
-  "nasta_ks": "2026-11-17",
-  "aktuella_handlingar": 77,
+  "nasta_ks": "2026-12-10",
+  "aktuella_handlingar": 99,
   "portaladresser": [
    "https://opengov.360online.com/Meetings/Sundbyberg"
   ]
@@ -3377,23 +3459,25 @@
   "titel": "Plan- och utvecklingsutskottet (Plu) | Sundsvalls kommun",
   "poang": 73,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-04-27",
    "2026-06-23",
    "2026-10-19",
    "2026-10-26",
-   "2026-11-13"
+   "2026-11-13",
+   "2026-11-30"
   ],
   "ks": [
    "2026-01-16",
    "2026-06-30",
-   "2026-08-12"
+   "2026-08-12",
+   "2026-11-16"
   ],
-  "nasta_kf": null,
+  "nasta_kf": "2026-11-30",
   "senaste_kf": "2026-11-13",
   "nasta_ks": null,
-  "aktuella_handlingar": 20,
+  "aktuella_handlingar": 22,
   "portaladresser": []
  },
  "surahammar": {
@@ -3402,7 +3486,7 @@
   "titel": "Kallelser till kommunfullmäktige - Välkommen till Surahammars kommun",
   "poang": 66,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-09-15",
    "2026-10-15",
@@ -3418,7 +3502,7 @@
   "nasta_kf": "2026-12-07",
   "senaste_kf": "2026-10-27",
   "nasta_ks": null,
-  "aktuella_handlingar": 22,
+  "aktuella_handlingar": 34,
   "portaladresser": []
  },
  "svalov": {
@@ -3427,7 +3511,7 @@
   "titel": "Ärenden, handlingar & protokoll | Svalövs kommun",
   "poang": 71,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-03-13",
    "2026-10-20"
@@ -3436,18 +3520,17 @@
   "nasta_kf": null,
   "senaste_kf": "2026-10-20",
   "nasta_ks": null,
-  "aktuella_handlingar": 20,
+  "aktuella_handlingar": 0,
   "portaladresser": []
  },
  "tierp": {
   "kommun": "Tierp",
   "url": "https://www.tierp.se/tierp.se/kommun-och-politik/politik-och-beslut/moten-handlingar-och-protokoll/kommunfullmaktiges-moten/kallelse-och-handlingar-till-kommunfullmaktige.html",
   "titel": "Kallelse och handlingar till kommunfullmäktige - tierp.se",
-  "poang": 69,
+  "poang": 85,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
-   "2026-09-23",
    "2026-09-29",
    "2026-10-02",
    "2026-10-13",
@@ -3458,7 +3541,8 @@
    "2026-10-30",
    "2026-11-10",
    "2026-11-17",
-   "2026-11-18"
+   "2026-11-18",
+   "2026-11-19"
   ],
   "ks": [
    "2026-09-23",
@@ -3467,10 +3551,10 @@
    "2026-11-10",
    "2026-11-20"
   ],
-  "nasta_kf": "2026-11-17",
-  "senaste_kf": "2026-11-10",
-  "nasta_ks": "2026-11-20",
-  "aktuella_handlingar": 10,
+  "nasta_kf": null,
+  "senaste_kf": "2026-11-19",
+  "nasta_ks": null,
+  "aktuella_handlingar": 11,
   "portaladresser": []
  },
  "tjorn": {
@@ -3479,7 +3563,7 @@
   "titel": "Kallelser och protokoll - Tjörns kommun",
   "poang": 70,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-01-29",
    "2026-02-26",
@@ -3491,10 +3575,10 @@
    "2026-11-19"
   ],
   "ks": [],
-  "nasta_kf": "2026-11-19",
-  "senaste_kf": "2026-10-22",
+  "nasta_kf": null,
+  "senaste_kf": "2026-11-19",
   "nasta_ks": null,
-  "aktuella_handlingar": 63,
+  "aktuella_handlingar": 67,
   "portaladresser": []
  },
  "tomelilla": {
@@ -3533,7 +3617,7 @@
   "titel": "Torsås kommun",
   "poang": 65,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-03-16"
   ],
@@ -3550,10 +3634,8 @@
   "titel": "Kommunfullmäktige - Trelleborgs kommun",
   "poang": 29,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
-   "2026-06-15",
-   "2026-09-28",
    "2026-10-07",
    "2026-10-13",
    "2026-10-16",
@@ -3563,13 +3645,15 @@
    "2026-11-05",
    "2026-11-11",
    "2026-11-13",
+   "2026-11-19",
+   "2026-11-20",
    "2026-11-23"
   ],
   "ks": [
    "2026-11-04"
   ],
   "nasta_kf": "2026-11-23",
-  "senaste_kf": "2026-11-13",
+  "senaste_kf": "2026-11-20",
   "nasta_ks": null,
   "aktuella_handlingar": 0,
   "portaladresser": []
@@ -3580,7 +3664,7 @@
   "titel": "Möten, handlingar och protokoll - Trollhättans stad",
   "poang": 71,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-09-13",
    "2026-10-05",
@@ -3592,7 +3676,7 @@
   "nasta_kf": null,
   "senaste_kf": "2026-11-06",
   "nasta_ks": null,
-  "aktuella_handlingar": 34,
+  "aktuella_handlingar": 37,
   "portaladresser": []
  },
  "trosa": {
@@ -3601,7 +3685,7 @@
   "titel": "Kallelser kommunstyrelsen - Trosa kommun",
   "poang": 65,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-03-11",
    "2026-04-29",
@@ -3616,7 +3700,7 @@
   "nasta_kf": null,
   "senaste_kf": "2026-10-14",
   "nasta_ks": null,
-  "aktuella_handlingar": 26,
+  "aktuella_handlingar": 30,
   "portaladresser": []
  },
  "ulricehamn": {
@@ -3653,7 +3737,7 @@
   "titel": "Möten och protokoll för pensionärsrådet - Upplands-Bro",
   "poang": 75,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-09-26",
    "2026-09-30",
@@ -3666,7 +3750,7 @@
   "nasta_kf": null,
   "senaste_kf": "2026-10-21",
   "nasta_ks": null,
-  "aktuella_handlingar": 17,
+  "aktuella_handlingar": 35,
   "portaladresser": [
    "https://opengov.360online.com/Meetings/upplandsbro"
   ]
@@ -3696,21 +3780,24 @@
   "titel": "Kallelser - Uppvidinge kommun",
   "poang": 36,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-10-15",
    "2026-10-19",
-   "2026-10-29"
+   "2026-10-29",
+   "2026-11-18",
+   "2026-11-24"
   ],
   "ks": [
    "2026-09-29",
    "2026-10-20",
-   "2026-10-29"
+   "2026-10-29",
+   "2026-11-12"
   ],
-  "nasta_kf": null,
-  "senaste_kf": "2026-10-29",
+  "nasta_kf": "2026-11-24",
+  "senaste_kf": "2026-11-18",
   "nasta_ks": null,
-  "aktuella_handlingar": 9,
+  "aktuella_handlingar": 7,
   "portaladresser": []
  },
  "vaggeryd": {
@@ -3719,7 +3806,7 @@
   "titel": "Kommunstyrelsens kallelser, handlingar och protokoll - Välkommen till Vaggeryds kommuns officiella webbplats! Här hittar du allt du behöver som invåna",
   "poang": 71,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-09-28",
    "2026-10-05",
@@ -3745,7 +3832,7 @@
   ],
   "nasta_kf": "2026-11-23",
   "senaste_kf": "2026-11-11",
-  "nasta_ks": "2026-11-20",
+  "nasta_ks": "2026-11-27",
   "aktuella_handlingar": 3,
   "portaladresser": []
  },
@@ -3755,7 +3842,7 @@
   "titel": "Politikerportal - Vansbro kommun",
   "poang": 24,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-02-03"
   ],
@@ -3766,18 +3853,18 @@
   "nasta_kf": null,
   "senaste_kf": "2026-02-03",
   "nasta_ks": null,
-  "aktuella_handlingar": 174,
+  "aktuella_handlingar": 178,
   "portaladresser": [
    "https://www.netpublicator.com/reader/r90521909#--chn-afbcd1f6d4cc345-df007c54ea7c3816243"
   ]
  },
  "vargarda": {
   "kommun": "Vårgårda",
-  "url": "https://www.vargarda.se/kommun-och-demokrati/anslagstavla/anslag-kommunfullmaktige.html",
-  "titel": "Anslag kommunfullmäktige | Vårgårda kommun",
-  "poang": 18,
+  "url": "https://www.vargarda.se/kommun-och-demokrati/moten-handlingar-och-protokoll/moten-och-sammantradestider.html",
+  "titel": "Möten och sammanträdestider | Vårgårda kommun",
+  "poang": 19,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-10-21",
    "2026-10-26",
@@ -3795,7 +3882,7 @@
   "nasta_kf": null,
   "senaste_kf": "2026-11-10",
   "nasta_ks": "2026-11-25",
-  "aktuella_handlingar": 5,
+  "aktuella_handlingar": 4,
   "portaladresser": []
  },
  "varmdo": {
@@ -3804,7 +3891,7 @@
   "titel": "Värmdö kommun - Värmdö kommun",
   "poang": 16,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [],
   "ks": [
    "2026-10-21",
@@ -3814,7 +3901,7 @@
   "nasta_kf": null,
   "senaste_kf": null,
   "nasta_ks": null,
-  "aktuella_handlingar": 66,
+  "aktuella_handlingar": 76,
   "portaladresser": [
    "https://opengov.360online.com/Meetings/varmdo"
   ]
@@ -3825,13 +3912,16 @@
   "titel": "Anslagstavla | Vellinge kommun",
   "poang": 24,
   "upptackt": "2026-11-09",
-  "senast": "2026-11-16",
+  "senast": "2026-11-23",
   "kf": [
    "2026-09-13",
    "2026-09-17",
    "2026-10-19",
    "2026-10-29",
-   "2026-11-20"
+   "2026-11-16",
+   "2026-11-20",
+   "2026-11-23",
+   "2026-11-27"
   ],
   "ks": [
    "2026-10-21",
@@ -3839,13 +3929,16 @@
    "2026-10-26",
    "2026-11-03",
    "2026-11-09",
+   "2026-11-12",
    "2026-11-16",
    "2026-11-17",
-   "2026-12-01"
+   "2026-11-18",
+   "2026-12-01",
+   "2026-12-10"
   ],
-  "nasta_kf": "2026-11-20",
-  "senaste_kf": "2026-10-29",
-  "nasta_ks": "2026-11-16",
+  "nasta_kf": "2026-11-23",
+  "senaste_kf": "2026-11-20",
+  "nasta_ks": "2026-12-01",
   "aktuella_handlingar": 0,
   "portaladresser": []
  },

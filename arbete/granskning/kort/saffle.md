@@ -2,11 +2,69 @@
 
 Webbplats: https://www.saffle.se/
 Portal: ingen känd
-Hämtade dokument: 60, hämtfel: 0
+Hämtade dokument: 75, hämtfel: 0
 Mötessida: https://saffle.se/kommun-och-politik/moten-handlingar-protokoll/kallelser-handlingar-och-protokoll.html
-KF-möten: 2026-02-02, 2026-03-16, 2026-04-27, 2026-06-01, 2026-06-11, 2026-06-15, 2026-09-07, 2026-10-05, 2026-10-26, 2026-10-29, 2026-11-03, 2026-11-09; KS-möten: 2026-03-09, 2026-03-30, 2026-04-13, 2026-05-07, 2026-05-18, 2026-05-20, 2026-05-21, 2026-06-01, 2026-06-11, 2026-06-30, 2026-08-24, 2026-10-26
+KF-möten: 2026-02-02, 2026-03-16, 2026-04-27, 2026-06-01, 2026-06-11, 2026-06-15, 2026-09-07, 2026-10-05, 2026-10-26, 2026-10-29, 2026-11-03, 2026-11-09; KS-möten: 2026-03-30, 2026-04-13, 2026-05-07, 2026-05-18, 2026-05-20, 2026-05-21, 2026-06-01, 2026-06-11, 2026-06-30, 2026-08-24, 2026-10-26, 2026-11-23
 Nuvarande sammanfattning: Tre nya sökningar gav inga budgethandlingar för 2027 eller 2026 från saffle.se. Säffle-Tidningen har skrivit om styrets prioriteringar i nya budgeten, men artikeln blockerades (robots).
 Luckor: Budgetdokument 2027, KF-datum och BUN-underlag har inte hittats. Kommunens webbplats saffle.se dök inte upp i några sökresultat. Artikeln https://www.saffletidningen.se/nyheter/sa-vill-styret-i-saffle-prioritera-i-nya-budgeten kunde inte hämtas (robots). Sökkvoten (3) är förbrukad. Den automatiska hämtningen 2026-11-07 hittade reformorden i budget 2023, men det är ingen budgethandling för 2027 med ramar, belopp eller förslag.
+
+### Västra Värmlands och Norra Dalslands samordningsförbund håller styrelsemöte måndag den 23 november 2026. Tid: klockan 09:00. Plats: Paradisets Spa och Konferens
+
+https://saffle.se/download/18.611e571e1a1c9051d596fadc/1794813797503/Kallelse%20V%C3%A4stra%20V%C3%A4rmlands%20och%20Norra%20Dalslands%20Samordningsf%C3%B6rbund%2023%20november%202026.pdf
+
+Sidor: 4. Budget 2027 enligt titeln: oklart.
+
+**Förstasidorna**
+
+```
+KALLELSE
+Datum
+2026-11-13
+Västra Värmlands och Norra Dalslands samordningsförbund
+Plats och tid Paradisets Spa och Konferens, Dottebol Gränsön 661 94 Säffle
+Måndag den 23 november 2026 klockan 09:00
+Allmänheten har rätt att närvara vid sammanträdet
+i enlighet med Lag (2003:1210) om finansiell samordning av
+rehabiliteringsinsatser §19.
+Förhinder Ordinarie ledamot anmäler förhinder till sekreteraren,
+tfn 0570-816 00 (vx)
+Henrik Axelsson Ida Nilsson
+Ordförande Sekreterare
+Dagordning
+1. Val av justerare
+2. Fastställande av dagordning
+3. Föregående protokoll
+Dnr VVND/2026:2
+Beslutsunderlag
+Västra Värmlands och Norra Dalslands samordningsförbunds mötesprotokoll från den 28 september
+2026
+4. Ansökan från Region Värmland om medel till TRIS (Tidig Rehabilitering i
+Samverkan) Västra Värmland
+Dnr VVND/2026:21
+Beslutsunderlag
+Tjänsteutlåtande, Ansökan från Region Värmland om medel till TRIS (Tidig Rehabilitering i
+Samverkan) Västra Värmland den 9 november 2026
+VVND § 40 Ansökan från Region Värmland om medel till TRIS (Tidig Rehabilitering i Samverkan)
+Västra Värmland den 28 september 2026
+KALLELSE
+```
+
+**Rader om budget och 2027**
+
+- s. 2: 5. Verksamhetsplan och budget 2027 samt budgetprognos 2028-2029
+- s. 2: Tjänsteutlåtande, verksamhetsplan och budget 2027 samt budgetprognos 2028-2029 den 9
+- s. 2: Verksamhetsplan och budget 2027 samt budgetprognos 2028-2029
+
+**Beslut och förslag**
+
+- s. 3: Beslut om medlemstilldelning till samordningsförbundet 2027, Västra Götalandsregionen
+
+**Skola och utbildning (rader med belopp)**
+
+
+**Reformorden**
+
+- Inga reformord i hela texten (4 sidor).
 
 ### Värmlands Läns kalkningsförbund protokoll 13 oktober 2026 pdf, 3.7 MB, öppnas i nytt fönster.
 
@@ -128,82 +186,3 @@ Tobias Nyåker (enhetschef)
 **Reformorden**
 
 - Inga reformord i hela texten (30 sidor).
-
-### Kommunfullmäktige protokoll 15 juni 2026 pdf, 4.6 MB, öppnas i nytt fönster.
-
-https://saffle.se/download/18.47d5dc3419ed45e85d13999d/1782364434385/Kommunfullm%C3%A4ktige%20protokoll%2015%20juni%202026.pdf
-
-Sidor: 27. Budget 2027 enligt titeln: oklart.
-
-**Förstasidorna**
-
-```
-Sida
-SAMMANTRÄDESPROTOKOLL 1(24)
-Sammanträdesdatum
-2026-06-15
-Kommunfullmäktige
-Plats och tid Säfflesalen, 2026-06-15 kl 15:00 – 18:08
-Ajourneringar Kl. 17:23 – 17:45.
-Beslutande Ledamöter
-Se närvarolista på sida 2
-Ersättare
-Se närvarolista på sida 2
-Övriga närvarande Mattias Anglemark, t.f. kommundirektör
-Annica Jansson (M), ej tjänstgörande ersättare
-Michael Utterdahl (SiV), ej tjänstgörande ersättare
-Nikolai Konglevoll (-), ej tjänstgörande ersättare
-Gustav Weingartshofer, kommunsekreterare
-Justerare Thomas Jarlhamre och Thomas Augustsson
-Protokollet har justerats digitalt. De elektroniska
-underskrifterna redovisas på protokollets sista sida
-Justering samt noteras på respektive sida.
-Underskrifter
-Sekreterare Paragrafer §148-§159
-Gustav Weingartshofer
-Ordförande
-Jenny Evestam
-Justerare
-Thomas Jarlhamre och Thomas Augustsson
-ANSLAG/BEVIS
-Protokollet är justerat. Justeringen har tillkännagivits genom anslag.
-Organ Kommunfullmäktige
-```
-
-**Rader om budget och 2027**
-
-- s. 3: Genomgång av förslag till budget 2027-2029......................................6
-- s. 3: Allmänpolitisk debatt med anledning av budget 2027-2029................7
-- s. 3: Budget 2027 samt plan 2028-2029 för Säffle kommun samt
-- s. 6: Genomgång av förslag till budget 2027-2029
-- s. 6: ekonomichef presenterar Styrets budgetförslag 2027-2029.
-- s. 7: Allmänpolitisk debatt med anledning av budget 2027-
-- s. 7: Allmänpolitisk debatt med anledning av budget 2027-2029.
-- s. 9: Budget 2027 samt plan 2028-2029 för Säffle kommun
-- s. 9: KS § 105 Budget 2027 samt plan 2028-2029 för Säffle kommun samt
-- s. 9: Ordförandens skrivelse om förslag till budgeterad ram 2027-2029 för
-- s. 9: Tjänsteyttrande budget 2027 och plan 2028-2029 för Säffle kommun samt
-- s. 10: Styrets förslag till budget 2027, tabellbilaga drift.
-
-**Beslut och förslag**
-
-- s. 3: Genomgång av förslag till budget 2027-2029......................................6
-- s. 6: Genomgång av förslag till budget 2027-2029
-- s. 6: ekonomichef presenterar Styrets budgetförslag 2027-2029.
-- s. 9: beredning och kommunstyrelsens arbetsutskott. För perioden 2027–2029
-- s. 9: Ordförandens skrivelse om förslag till budgeterad ram 2027-2029 för
-- s. 10: Styrets förslag till budget 2027, tabellbilaga drift.
-
-**Skola och utbildning (rader med belopp)**
-
-- s. 11: Förskola 0–5 år 113 010 kr 113 010 kr
-- s. 11: Grundskola 6–15 år 134 621 kr 134 621 kr
-- s. 12: Gymnasieskola 16–18 år 143 495 kr 143 495 kr
-- s. 12: 7. Budgetramen för barn- och utbildningsnämnden ökar med 3 236 tkr
-- s. 14: Barn- och utbildningsnämnden 5 100 0 5 100 0 5 100 0 5 100 0 5 100 0
-- s. 14: Avgiftskollektiv, va-verksamhet 54 300 0 56 300 3 000 56 300 0 46 300 0 46 300 0
-- s. 14: Avgiftskollektiv, renhållning 8 500 0 14 500 0 10 500 0 500 0 500 0
-
-**Reformorden**
-
-- Inga reformord i hela texten (27 sidor).

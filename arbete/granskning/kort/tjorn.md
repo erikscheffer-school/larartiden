@@ -2,7 +2,7 @@
 
 Webbplats: https://www.tjorn.se/
 Portal: Kommunkartan
-Hämtade dokument: 56, hämtfel: 0
+Hämtade dokument: 71, hämtfel: 0
 Mötessida: https://www.tjorn.se/kommun-och-politik/motestider-protokoll-och-anslagstavla/kallelser-och-protokoll
 KF-möten: 2026-01-29, 2026-02-26, 2026-03-26, 2026-04-23, 2026-06-17, 2026-09-24, 2026-10-22, 2026-11-19; KS-möten: okända
 Nuvarande sammanfattning: Budget 2027 (Plan för mål och ekonomi 2027) har inte hittats. KF:s junisammanträde 2026-06-17 behandlade inte budgeten för 2027, till skillnad från tidigare år då majoritetens budgetförslag lades fram i juni. Barn- och utbildningsnämndens protokoll 2026-06-23 nämner inte lärares undervisningstid.

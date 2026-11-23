@@ -1,5 +1,45 @@
 [
  {
+  "url": "https://www.filipstad.se/download/18.28e2b6431a1ce30d4787f49/1795090574907/Handlingar%20f%C3%B6r%20m%C3%B6te%20Kommunfullm%C3%A4ktige%20den%202026-11-19.pdf",
+  "titel": "Handlingar för möte Kommunfullmäktige den 2026-11-19.pdf Öppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "f9f5befe5d5651d9e462a102356094b11443ad9a705dcfe0215271b4d462887c",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 331,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 132,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "erna ligger högre mot budget inom anpassad grundskola med - 202 tkr. Grundskolan prognosticerar sammantaget en budget i balans. Prognosen beräknas på att sökta statsbidrag beviljas. Grundskolan prognosticerar ett överskott med 500 tkr. Personalminskningar med 2.0 tjänst införs hösten 2026. Lägre elevantal har påverkat behovet av",
+    "belopp_nara": true
+   }
+  ],
+  "antal_träffar": 1
+ },
+ {
+  "url": "https://www.filipstad.se/download/18.52b184581a1ce52c8dda1694/1795098567536/Handlingar%20f%C3%B6r%20m%C3%B6te%20Kommunstyrelsen%20den%202026-11-25.pdf",
+  "titel": "Handlingar för möte Kommunstyrelsen den 2026-11-25.pdf Öppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "268bff9645ffa6cf6f945b2e7e839ef2aa0b28cdb508934a62451acab3d7c1df",
+  "sökning": 7,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 158,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://www.filipstad.se/download/18.208610bb1a1ce418b7f16863/1794560885841/Handlingar%20f%C3%B6r%20m%C3%B6te%20Kommunstyrelsens%20teknikutskott%20den%202026-11-16%20(1).pdf",
   "titel": "Handlingar för möte Kommunstyrelsens teknikutskott den 2026-11-16 (1).pdf",
   "typ": "pdf",

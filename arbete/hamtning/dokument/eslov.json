@@ -1,5 +1,21 @@
 [
  {
+  "url": "http://eslov.se/wp-content/uploads/kommunstyrelsens-protokoll-2026-11-03_till-hemsidan.pdf",
+  "titel": "Kommunstyrelsens kallelser och protokoll — Eslövs kommun –",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "2c120ac5dcd87283024235e128ece5b28dda064a34ac8d074ff7a812a5f7f0aa",
+  "sökning": 7,
+  "kommunnamn_i_text": false,
+  "budget2027": true,
+  "sidor": 45,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "http://eslov.se/wp-content/uploads/protokoll-protokoll-utan-sekretess-och-pu-for-anslag.pdf",
   "titel": "Kommunstyrelsens arbetsutskotts protokoll 2026-11-10 — Eslövs kommun – Kommunstyrelsens arbetsutskotts protokoll 2026-11-10 Protokoll Protokoll",
   "typ": "pdf",

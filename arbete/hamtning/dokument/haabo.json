@@ -1,5 +1,156 @@
 [
  {
+  "url": "https://www.habo.se/download/18.550cad941a1c497fdac5c829/1794865771924/Protokoll%20kommunfullm%C3%A4ktiges%20valberedning%202026-11-16.pdf",
+  "titel": "Protokoll kommunfullmäktiges valberedning 2026-11-16\npdf, 26.2 MB, öppnas i nytt fönster.",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "90ee432d5081a08499396a86b6fa9cb86146f6135c9a8e44533f0ecda9e76460",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 79,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0,
+  "ocr": true
+ },
+ {
+  "url": "https://www.habo.se/download/18.550cad941a1c497fdac7182a/1794986841777/Protokoll%20Barn-%20och%20utbildningsn%C3%A4mnden%2011%20november%202026%20%C2%A7%C2%A7%20174-184,%20186-188,%20190-197.pdf",
+  "titel": "Protokoll Barn- och utbildningsnämnden 11 november 2026 §§ 174-184, 186-188, 190-197.pdf\nPdf, 8.3 MB, öppnas i nytt fönster.",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "f26aa2a30741eb0cba8d772dccaee29ba4ec373bf8c8637f18a61fa92576fc99",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 31,
+  "nämner_reformen": true,
+  "ord": [
+   "lärares undervisningstid"
+  ],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 10,
+    "ord": "lärares undervisningstid",
+    "reform": true,
+    "utdrag": "tion inom barn- och utbildningsnämndens verksamhetsområde. Förvaltningschefen informerar om den kommande reformen av förskollärares och lärares undervisningstid. Ett första möte hålls i november. Ambitionen är att arbetet ska ha kommit så långt som möjligt i februari. Förvaltningschefen informerar om at",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 1,
+  "ocr": true
+ },
+ {
+  "url": "https://www.habo.se/download/18.550cad941a1c497fdac63634/1794908145023/Protokoll%20Personal-%20och%20f%C3%B6rhandlingsutskottet%202026-11-12.pdf",
+  "titel": "Protokoll personal- och förhandlingsutskottet 2026-11-12\npdf, 3 MB, öppnas i nytt fönster.",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "508ea30378e16e7953b61006519322ccf2c11d6d861a9f55c78e635547e22642",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 12,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0,
+  "ocr": true
+ },
+ {
+  "url": "https://www.habo.se/download/18.3576b6b81938b08ec08e49d4/1734536200521/Protokoll%20barn-och%20utbildningsn%C3%A4mnden%2011%20december%202024%20%C2%A7%C2%A7108-129.pdf",
+  "titel": "Protokoll barn- och utbildningsnämnden 11 december 2024 §§108-129\npdf, 9.7 MB, öppnas i nytt fönster.",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "da4dc9898b403a2ad2f35ca92cfcca30ef8b3db0d8af734c675cbe83b34770a6",
+  "sökning": 3,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 33,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0,
+  "anmärkning": "Ingen text i PDF:en, troligen inskannad. Behöver OCR (OCRmyPDF -l swe)."
+ },
+ {
+  "url": "https://www.habo.se/download/18.10a5db19a05228b3fcd960/1762243695278/Kallelse%20med%20handlingar%20KF%202025-11-10.pdf",
+  "titel": "Kallelse med handlingar KF 2025-11-10.pdf\nPdf, 28.2 MB, öppnas i nytt fönster.",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "772f3e7c5020e8ed82856511e453d0c8fb1d7113d51a3298abffa2d62776f2d5",
+  "sökning": 3,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 552,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 236,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "skoleplatser och 6 tjänster flyttades till annan förskola. Överskott trots effektiviseringskrav på 10 miljoner för justering mot ram som kan härledas till ökat statsbidrag 2,1 miljoner kronor, minskade personalkostnader med 5,0 miljoner kronor gentemot budget samt 1,2 miljoner kronor tillskottet av alliansen för året 2025. Fritid",
+    "belopp_nara": true
+   },
+   {
+    "sida": 295,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "skoleplatser och 6 tjänster flyttades till annan förskola. Överskott trots effektiviseringskrav på 10 miljoner för justering mot ram som kan härledas till ökat statsbidrag 2,1 miljoner kronor, minskade personalkostnader med 5,0 miljoner kronor gentemot budget samt 1,2 miljoner kronor tillskottet av alliansen för året 2025. Fritid",
+    "belopp_nara": true
+   },
+   {
+    "sida": 64,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "tsbidrag kräver även en egen finansiering och dessa bidrag kan endast sökas som utökade insatser. Risken ökar således för återbetalningskrav vid redovisning av statsbidrag som använts föregående budgetår. Ytterligare risker som identifierats är begränsning av möjlighet att bevilja fortbildning av lärare och förskollärare, med en",
+    "belopp_nara": false
+   },
+   {
+    "sida": 82,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "na Dalenskolan, moduler verksamhetsanpassas (ev påverkan på hyran ej känd) Samverkan TSI och brottsförebyggande arbete: Två tjänster, delfinansiering genom statsbidrag -1 000 -1 000 -1 000 Arbetskläder förskola och fritidshem",
+    "belopp_nara": false
+   },
+   {
+    "sida": 86,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "a att de kräver en egen finansiering, dessa bidrag kan endast sökas för utökade insatser - Risk för återbetalningskrav vid redovisning av statsbidrag som använts föregående budgetår. - Begränsning av möjlighet att bevilja fortbildning av lärare och förskollärare E",
+    "belopp_nara": false
+   },
+   {
+    "sida": 166,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "h sjukvårdens, Kommunens eller Arbetsförmedlingens insatser inte är tillräckliga för att nå individens fulla potential. 7741-Ökad och jämlikt föräldraskapsstöd Statsbidraget har använts till personalförstärkning genom att anställa en medarbetare vars uppdrag är att implementera systemiskt behandlingsarbete och ett nätverksoriente",
+    "belopp_nara": false
+   },
+   {
+    "sida": 238,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "ng sker varje månad på nämndsammanträden. Beslut att utreda status på grundskolorna för att kunna gå vidare i omdaningen av skolstruktur inom grundskolan. 5.3 Statsbidrag Tabellen ska visa för nämnden vilka riktade statsbidrag som förvaltningen har erhållit. Statsbidrag kan erhållas på olika sätt såsom utifrån demografi utan ans",
+    "belopp_nara": false
+   },
+   {
+    "sida": 244,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "rekvireras fullt ut p g a att de kräver en egen finansiering, dessa bidrag kan endast sökas för utökade insatser Risk för återbetalningskrav vid redovisning av statsbidrag som använts föregående budgetår. Begränsning av möjlighet att bevilja fortbildning av lärare och förskollärare På längre sikt när vi har landat i en skolstrukt",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 16
+ },
+ {
   "url": "https://www.habo.se/download/18.550cad941a1c497fdac1f04b/1794493087352/Bygg-%20och%20milj%C3%B6n%C3%A4mndens%20protokoll%2020261109_Bortredigerad.pdf",
   "titel": "Protokollet\npdf, 13.6 MB.",
   "typ": "pdf",

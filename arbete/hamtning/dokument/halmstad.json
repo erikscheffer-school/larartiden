@@ -1,5 +1,70 @@
 [
  {
+  "url": "https://www.halmstad.se/download/18.416c453d1a1ce527151e6708/1795073833750/261126-kf-handlingar-gdpr.pdf",
+  "titel": "261126-kf-handlingar-gdpr.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "8cda2ab8a05d3ca25a35aa55b607b5f4dec02ba03cc3bed4a6b260f844d0ebfd",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 357,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.halmstad.se/download/18.7d6675071a1ce650940c6df5/1794995071697/261124-ks-handlingar-gdpr.pdf",
+  "titel": "261124-ks-handlingar-gdpr.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "adb93c128ab84b62001992c862b129711d5b3532841dcd01ceab46b15daa393d",
+  "sökning": 7,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 282,
+  "nämner_reformen": true,
+  "ord": [
+   "lärares arbetstid"
+  ],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 171,
+    "ord": "lärares arbetstid",
+    "reform": true,
+    "utdrag": "omförande av lagstiftning kring reglering av 10 000 20 000 20 000 20 000 20 000 lärares arbetstid Medel för genomförande av lagstiftning kring tioårig 1 900 1 900 1 900",
+    "belopp_nara": false
+   },
+   {
+    "sida": 102,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "2 000 tkr) Verksamhetsområdet prognostiserar en positiv budgetavvikelse på +27 000 tkr. Avvikelsen beror främst på färre barn i förskolan än budgeterat, högre statsbidrag och lägre kostnader från måltidsservice. 649 Kulturskolan Budgetavvikelse (Förändring jämfört med föregående prognos): +1 000 tkr (+700 tkr)",
+    "belopp_nara": true
+   }
+  ],
+  "antal_träffar": 3
+ },
+ {
+  "url": "https://www.halmstad.se/download/18.18b341921a1c27a1617be0c/1794292964563/261104-vn-protokoll.pdf",
+  "titel": "261104-vn-protokoll Länk till annan webbplats.",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "1e0f58ca2d64640d66d5ccb6d195a9b2c20830870ba1033704012de38e43a868",
+  "sökning": 3,
+  "kommunnamn_i_text": false,
+  "budget2027": true,
+  "sidor": 13,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://www.halmstad.se/download/18.788b0f641a1c28c6c2717a4c/1794322482944/261110-ksu-protokoll-gdpr.pdf",
   "titel": "261110-ksu-protokoll-gdpr.pdf",
   "typ": "pdf",

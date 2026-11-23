@@ -2,11 +2,67 @@
 
 Webbplats: https://www.bjurholm.se/
 Portal: Politikerportal
-Hämtade dokument: 45, hämtfel: 1
+Hämtade dokument: 52, hämtfel: 1
 Mötessida: https://www.bjurholm.se/kommun-och-politik/politik/protokoll
 KF-möten: 2026-04-20, 2026-06-08, 2026-10-14, 2026-10-15, 2026-10-26, 2026-11-05, 2026-11-09, 2026-11-11; KS-möten: 2026-01-05
 Nuvarande sammanfattning: Kommunstyrelsen beslutade 2026-02-03 om utgångspunkter för budget 2027 (invånarantal, skattesats, PO, internränta, PKV och resultatmål), utan ramar eller belopp per nämnd. Budget 2026 (KF 2025-06-09) har plansiffror för 2027 och nämner inte reformen.
 Luckor: Budget 2027 (förslag och KF-beslut) och utbildningsnämndens underlag har inte hittats. KF-protokollet 2026-04-20 innehåller inget budgetärende för 2027. Beslutsdatum för budget 2027 är okänt; budget 2026 beslutades i juni 2025.
+
+### Sammanträdestider 2026 | Bjurholm kommun – KS 3/2 pdf, 128.7 kB. 17/3 pdf, 132.4 kB. 19/5 pdf, 133.4 kB. 6/10 pdf, 113.4 kB. 24/11 pdf, 116.6 kB.
+
+https://www.bjurholm.se/download/18.5c7772701a1ce684026c3cb/1794989202958/F%C3%B6redragningslista%20261124.pdf
+
+Sidor: 3. Budget 2027 enligt titeln: oklart.
+
+**Förstasidorna**
+
+```
+BJURHOLMS KOMMUN KALLELSE/UNDERRÄTTELSE
+Kommunstyrelsen
+Plats och tid för sammanträdet Kommunkontoret, sammanträdesrum:
+SESSIONSSALEN
+Tisdag den 24 november kl. 08.00
+Ärenden Se föredragningslista
+Ordinarie ledamot som är för- Ordinarie ledamöter
+hindrad att närvara, ska Christina Lidström, ordf. M
+underrätta ersättare Gunilla Forsberg, 1:e vice ordf. KD
+Linda Berglund, 2:e vice ordf S
+Christer Jonasson SD
+Martin Berglund S
+Per-Olof Lidestav C
+Bengt Sundling M
+Jesper Vestman S
+Sven-Åke Boström M
+Ersättare
+Örjan Svensson KD
+Karin Gustafsson S
+Monica Sandelin SD
+Ronny Olofsson C
+Bengt-Ove Lindgren M
+Therese Holmgren S
+Ronny Jonsson M
+Per Lindqvist KD
+Barbro Classon S
+Utses att justera
+(även ersättare utses)
+Plats och tid för justering Förslag – onsdag den 25 november kl. 13.00
+Digital justering
+```
+
+**Rader om budget och 2027**
+
+- s. 2: 5. Kommunstyrelsens verksamhetsplan 2027
+
+**Beslut och förslag**
+
+- s. 2: 5. Kommunstyrelsens verksamhetsplan 2027
+
+**Skola och utbildning (rader med belopp)**
+
+
+**Reformorden**
+
+- Inga reformord i hela texten (3 sidor).
 
 ### Sammanträdestider 2026 | Bjurholm kommun – KUN 16/2 pdf, 225.5 kB. 4/5 pdf, 297.1 kB. 14/9 pdf, 98.9 kB. 2/11 pdf, 98.5 kB.
 
@@ -116,64 +172,6 @@ BJURHOLMS KOMMUN KUNGÖRELSE
 
 - s. 1: 12. Arbetsformer för kommunstyrelse och nämnder 2027-01-01 – 2030-12-31
 - s. 1: 17. Sammanträdesdagar för kommunfullmäktige 2027
-
-**Skola och utbildning (rader med belopp)**
-
-
-**Reformorden**
-
-- Inga reformord i hela texten (3 sidor).
-
-### Sammanträdestider 2026 | Bjurholm kommun – KS 3/2 pdf, 128.7 kB. 17/3 pdf, 132.4 kB. 19/5 pdf, 133.4 kB. 6/10 pdf, 113.4 kB. 24/11
-
-https://www.bjurholm.se/download/18.4e4f8d121a0adc620dc194fc/1790756061246/F%C3%B6redragningslista%20261006.pdf
-
-Sidor: 3. Budget 2027 enligt titeln: oklart.
-
-**Förstasidorna**
-
-```
-BJURHOLMS KOMMUN KALLELSE/UNDERRÄTTELSE
-Kommunstyrelsen
-Plats och tid för sammanträdet Kommunkontoret, sammanträdesrum:
-SESSIONSSALEN
-Tisdag den 6 oktober kl. 08.00
-Ärenden Se föredragningslista
-Ordinarie ledamot som är för- Ordinarie ledamöter
-hindrad att närvara, ska Christina Lidström, ordf. M
-underrätta ersättare Gunilla Forsberg, 1:e vice ordf. KD
-Linda Berglund, 2:e vice ordf S
-Christer Jonasson SD
-Martin Berglund S
-Per-Olof Lidestav C
-Bengt Sundling M
-Jesper Vestman S
-Sven-Åke Boström M
-Ersättare
-Örjan Svensson KD
-Karin Gustafsson S
-Monica Sandelin SD
-Ronny Olofsson C
-Bengt-Ove Lindgren M
-Therese Holmgren S
-Ronny Jonsson M
-Per Lindqvist KD
-Barbro Classon S
-Utses att justera
-(även ersättare utses)
-Plats och tid för justering Förslag – torsdag den 8 oktober kl. 10.00 Digital
-justering
-```
-
-**Rader om budget och 2027**
-
-- s. 2: 6. Skattesats 2027
-- s. 2: 7. Budget 2027 - Ramfördelning
-
-**Beslut och förslag**
-
-- s. 2: 14. Arbetsformer för kommunstyrelse och nämnder mandatperioden 2027-01-01 –
-- s. 2: 18. Sammanträdesdagar för kommunstyrelsen 2027
 
 **Skola och utbildning (rader med belopp)**
 

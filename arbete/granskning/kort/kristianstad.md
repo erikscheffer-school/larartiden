@@ -2,9 +2,9 @@
 
 Webbplats: https://www.kristianstad.se/
 Portal: ingen känd
-Hämtade dokument: 62, hämtfel: 1
+Hämtade dokument: 77, hämtfel: 1
 Mötessida: https://www.kristianstad.se/kommunochpolitik/politikochdemokrati/namnder/kommunstyrelsen.3869.html
-KF-möten: 2026-01-13, 2026-02-10, 2026-03-10, 2026-04-21, 2026-05-12, 2026-06-09, 2026-09-10, 2026-09-15, 2026-10-13, 2026-10-21, 2026-11-06, 2026-11-10; KS-möten: 2026-08-19, 2026-08-26, 2026-09-07, 2026-09-09, 2026-09-23, 2026-10-12, 2026-10-13, 2026-10-21, 2026-11-10, 2026-11-11, 2026-11-16, 2026-11-18
+KF-möten: 2026-01-13, 2026-02-10, 2026-03-10, 2026-04-21, 2026-05-12, 2026-06-09, 2026-09-10, 2026-09-15, 2026-10-13, 2026-10-21, 2026-11-06, 2026-11-10; KS-möten: 2026-08-26, 2026-09-07, 2026-09-09, 2026-09-23, 2026-10-12, 2026-10-13, 2026-10-21, 2026-11-10, 2026-11-11, 2026-11-16, 2026-11-18, 2026-11-25
 Nuvarande sammanfattning: Budget 2027 har inte hittats. Kommunens budgetsida listar som senast Budget 2026 (KF 2025-06-17). KF:s junisammanträde 2026-06-09 innehöll inget ärende om budget 2027, så beslutet väntas under hösten 2026.
 Luckor: Budget 2027 hittades inte. KF-protokollet 2026-06-09 (https://www.kristianstad.se/download/18.65d49cd319ed42bb2c41ae4/1781695104931/Kommunfullm%C3%A4ktiges%20protokoll%202026-06-09%20med%20normal%20justering.pdf) innehåller inget ärende om budget 2027, så beslutet ligger troligen hösten 2026 (KF sammanträder 2026-11-10). Kommunens KF-sida listar bara budget 2025 och 2026.
 
@@ -61,3 +61,59 @@ www.kristianstad.se | kommun@kristianstad.se
 **Reformorden**
 
 - Inga reformord i hela texten (2 sidor).
+
+### Kommunstyrelsens kallelse 2026-11-25.pdf Pdf, 210.8 kB.
+
+https://www.kristianstad.se/download/18.54b22b5e1a1ce40733743284/1795177102776/Kommunstyrelsens%20kallelse%202026-11-25.pdf
+
+Sidor: 3. Budget 2027 enligt titeln: oklart.
+
+**Förstasidorna**
+
+```
+KALLELSE MED FÖREDRAGNINGSLISTA 1 (2)
+Nämnd/Styrelse: Kommunstyrelsen
+Sekreterare: Anna Fritzson
+Telefonnummer: 044-136408
+E-post: anna.fritzson@kristianstad.se
+Tid och plats Onsdagen den 25 november 2026 kl.
+09:00 Rådhus Skåne rum 310
+Ärenden
+Nr
+1 Fastställande av dagordning
+2 Val av justerare
+3 Informationer 2026/6
+- Kristianstads Renhållnings AB
+- Citycampus
+- Kommundirektören informerar
+4 Delgivningar 2026/5
+5 Redovisning av delegeringsbeslut 2026/7
+6 Resultatuppföljning 2026/9
+Föredragande: Hannes Olbers, Sofia Cederström
+7 Hammarslundsvallen – igångsättningstillstånd 2021/318
+Föredragande: Christian Björnsson
+8 Igångsättningstillstånd Nya Boulevarden 2026/1052
+9 Återkallande av rivning av fd Baltiska villan i Degeberga 2018/139
+samt försäljning av del av Degeberga
+10 Förvärv av fastigheten Kristianstad Gallstekeln 4 2007/1064
+11 Försäljning av Betongen 1 2025/582
+12 Strategi för digitalisering 2026-2030 2026/320
+Föredragande: Martin Ranstorp
+13 Budgetkompensation Allöskolan 2021/876
+Kristianstads kommun | 291 80 Kristianstad | 044–13 50 00 | Organisationsnummer 212000–0951
+```
+
+**Rader om budget och 2027**
+
+- s. 2: 14 Budget 2027 och flerårsplan 2028-2029 2026/247
+
+**Beslut och förslag**
+
+
+**Skola och utbildning (rader med belopp)**
+
+- s. 1: 13 Budgetkompensation Allöskolan 2021/876
+
+**Reformorden**
+
+- Inga reformord i hela texten (3 sidor).

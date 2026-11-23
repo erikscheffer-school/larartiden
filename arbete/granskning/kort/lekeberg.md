@@ -2,7 +2,7 @@
 
 Webbplats: https://www.lekeberg.se/
 Portal: ingen känd
-Hämtade dokument: 1, hämtfel: 16
+Hämtade dokument: 1, hämtfel: 25
 Mötessida: https://meetings.lekeberg.se/committees/kommunstyrelsen/mote-2026-11-17
 KF-möten: 2026-10-19, 2026-11-30, 2026-12-21; KS-möten: 2026-11-17, 2026-12-15
 Nuvarande sammanfattning: Sökningarna gav bara äldre MER-planer (den senaste: MER-plan 2024 med planåren 2025–2026). Ingen MER-plan 2027 eller underlag inför den hittades.

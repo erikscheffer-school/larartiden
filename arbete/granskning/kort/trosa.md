@@ -2,7 +2,7 @@
 
 Webbplats: https://www.trosa.se/
 Portal: eNämnd
-Hämtade dokument: 2, hämtfel: 55
+Hämtade dokument: 2, hämtfel: 70
 Mötessida: https://www.trosa.se/kommun-och-politik/politik-och-demokrati/kommunstyrelsen/kallelser/
 KF-möten: 2026-03-11, 2026-04-29, 2026-05-29, 2026-10-08, 2026-10-14; KS-möten: 2026-10-21, 2026-11-11
 Nuvarande sammanfattning: Budget 2027 hittades inte. Budget 2026 (vårversion) nämner inte undervisningstid. Humanistiska nämndens handlingar 2025-11-24 (bl.a. läsårsplan 2027/28) nämner inte reformen.

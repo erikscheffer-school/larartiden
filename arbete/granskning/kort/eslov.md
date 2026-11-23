@@ -2,7 +2,7 @@
 
 Webbplats: https://www.eslov.se/
 Portal: ingen känd
-Hämtade dokument: 16, hämtfel: 1
+Hämtade dokument: 17, hämtfel: 1
 Mötessida: https://eslov.se/kommun-politik/kommunens-organisation/kommunfullmaktige/fullmaktiges-sammantraden-och-protokoll/
 KF-möten: 2026-02-23, 2026-04-27, 2026-06-15, 2026-09-28, 2026-10-26, 2026-11-23; KS-möten: 2026-10-06, 2026-10-20, 2026-11-03, 2026-11-10
 Nuvarande sammanfattning: Handlingarna till KS 2026-05-26 innehåller vårprognosen 2026. Där tas regleringen av lärares undervisningstid (SOU 2025:26) upp under rubriken betydande avtal och regelförändringar, men utan belopp. Barn- och familjenämnden behandlade "Budget 2027 och planperiod 2028-2030" den 16 september 2026, men handlingarna gick inte att öppna.

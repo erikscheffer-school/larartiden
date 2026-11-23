@@ -1,5 +1,37 @@
 [
  {
+  "url": "https://hudiksvall.se/rest-api/graph-service/preview?documentId=01BIVRHKBFJT6CMWA3MFFZT6MM5GEDUC2G&currentPageId=4.3622320515aa42f8970602a&name=Kommunstyrelsen%202026-11-10.pdf&fileType=pdf",
+  "titel": "Kommunstyrelsen 2026-11-10.pdf",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "d29c81cb1b8c073d477ec85e5fd498b46d7b66377e25cbc4a2509f0a9d3bdbef",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 37,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://hudiksvall.se/rest-api/graph-service/preview?documentId=01BIVRHKBAJJDVNGNR2NAY3MCZ6RXOBRQJ&currentPageId=4.1fc96f7a15aa40b071a5e70&name=KF%202026-11-23%20Kallelse.pdf&fileType=pdf",
+  "titel": "KF 2026-11-23 Kallelse.pdf",
+  "typ": "pdf",
+  "hämtad": "2026-11-23",
+  "sha256": "53d4cee9c6536efd8f856d2d2ee51f14460631b00671ad779a0a9df550330d88",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 3,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://hudiksvall.se/rest-api/graph-service/preview?documentId=01BIVRHKG2LIZKO5RUSJAJOSTBYIE6CAMN&currentPageId=4.3622320515aa42f8970602a&name=Ks%202026-11-10%20%C2%A7%20155%20omedelbar%20justering.pdf&fileType=pdf",
   "titel": "Ks 2026-11-10 § 155 omedelbar justering.pdf",
   "typ": "pdf",

@@ -6,7 +6,7 @@
   ],
   "sidor": 20,
   "dokumentlänkar": 11,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "ronneby": {
   "kommun": "Ronneby",
@@ -28,8 +28,8 @@
   "kommun": "Avesta",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 153,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 154,
+  "datum": "2026-11-23"
  },
  "hedemora": {
   "kommun": "Hedemora",
@@ -44,8 +44,8 @@
    "Netpublicator"
   ],
   "sidor": 20,
-  "dokumentlänkar": 49,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 61,
+  "datum": "2026-11-23"
  },
  "orsa": {
   "kommun": "Orsa",
@@ -63,7 +63,7 @@
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 1,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "sater": {
   "kommun": "Säter",
@@ -80,8 +80,8 @@
    "Politikerportal"
   ],
   "sidor": 20,
-  "dokumentlänkar": 334,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 338,
+  "datum": "2026-11-23"
  },
  "alvdalen": {
   "kommun": "Älvdalen",
@@ -100,8 +100,8 @@
    "MeetingsPlus"
   ],
   "sidor": 20,
-  "dokumentlänkar": 3164,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 3173,
+  "datum": "2026-11-23"
  },
  "hofors": {
   "kommun": "Hofors",
@@ -116,31 +116,29 @@
    "eNämnd"
   ],
   "sidor": 20,
-  "dokumentlänkar": 145,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 164,
+  "datum": "2026-11-23"
  },
  "ljusdal": {
   "kommun": "Ljusdal",
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 0,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "nordanstig": {
   "kommun": "Nordanstig",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 22,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 777,
+  "datum": "2026-11-23"
  },
  "sandviken": {
   "kommun": "Sandviken",
-  "portaler": [
-   "W3D3"
-  ],
+  "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 126,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 131,
+  "datum": "2026-11-23"
  },
  "soderhamn": {
   "kommun": "Söderhamn",
@@ -149,7 +147,7 @@
   ],
   "sidor": 20,
   "dokumentlänkar": 15,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "halmstad": {
   "kommun": "Halmstad",
@@ -157,22 +155,22 @@
    "eNämnd"
   ],
   "sidor": 20,
-  "dokumentlänkar": 18,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 12,
+  "datum": "2026-11-23"
  },
  "hylte": {
   "kommun": "Hylte",
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 8,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "laholm": {
   "kommun": "Laholm",
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 271,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "varberg": {
   "kommun": "Varberg",
@@ -187,8 +185,8 @@
   "kommun": "Berg",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 354,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 349,
+  "datum": "2026-11-23"
  },
  "bracke": {
   "kommun": "Bräcke",
@@ -196,15 +194,15 @@
    "Formpipe Platina"
   ],
   "sidor": 20,
-  "dokumentlänkar": 9,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 22,
+  "datum": "2026-11-23"
  },
  "harjedalen": {
   "kommun": "Härjedalen",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 187,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 225,
+  "datum": "2026-11-23"
  },
  "ragunda": {
   "kommun": "Ragunda",
@@ -212,8 +210,8 @@
    "Formpipe Platina"
   ],
   "sidor": 20,
-  "dokumentlänkar": 25,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 37,
+  "datum": "2026-11-23"
  },
  "are": {
   "kommun": "Åre",
@@ -226,8 +224,8 @@
   "kommun": "Gislaved",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 5,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 6,
+  "datum": "2026-11-23"
  },
  "gnosjo": {
   "kommun": "Gnosjö",
@@ -243,8 +241,8 @@
    "eNämnd"
   ],
   "sidor": 20,
-  "dokumentlänkar": 44,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 199,
+  "datum": "2026-11-23"
  },
  "jonkoping": {
   "kommun": "Jönköping",
@@ -258,14 +256,16 @@
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 78,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "nassjo": {
   "kommun": "Nässjö",
-  "portaler": [],
+  "portaler": [
+   "eNämnd"
+  ],
   "sidor": 20,
-  "dokumentlänkar": 17,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 0,
+  "datum": "2026-11-23"
  },
  "savsjo": {
   "kommun": "Sävsjö",
@@ -279,7 +279,7 @@
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 169,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "emmaboda": {
   "kommun": "Emmaboda",
@@ -287,8 +287,8 @@
    "Public 360 OpenGov"
   ],
   "sidor": 20,
-  "dokumentlänkar": 123,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 125,
+  "datum": "2026-11-23"
  },
  "hultsfred": {
   "kommun": "Hultsfred",
@@ -309,21 +309,21 @@
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 2,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "morbylanga": {
   "kommun": "Mörbylånga",
   "portaler": [],
-  "sidor": 1,
-  "dokumentlänkar": 0,
-  "datum": "2026-11-16"
+  "sidor": 20,
+  "dokumentlänkar": 58,
+  "datum": "2026-11-23"
  },
  "nybro": {
   "kommun": "Nybro",
   "portaler": [],
-  "sidor": 1,
-  "dokumentlänkar": 0,
-  "datum": "2026-11-16"
+  "sidor": 20,
+  "dokumentlänkar": 19,
+  "datum": "2026-11-23"
  },
  "torsas": {
   "kommun": "Torsås",
@@ -332,21 +332,21 @@
   ],
   "sidor": 20,
   "dokumentlänkar": 202,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "ljungby": {
   "kommun": "Ljungby",
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 0,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "uppvidinge": {
   "kommun": "Uppvidinge",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 11,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 12,
+  "datum": "2026-11-23"
  },
  "vaxjo": {
   "kommun": "Växjö",
@@ -382,7 +382,7 @@
   ],
   "sidor": 20,
   "dokumentlänkar": 16,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "gallivare": {
   "kommun": "Gällivare",
@@ -391,8 +391,8 @@
    "eNämnd"
   ],
   "sidor": 20,
-  "dokumentlänkar": 670,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 681,
+  "datum": "2026-11-23"
  },
  "haparanda": {
   "kommun": "Haparanda",
@@ -401,7 +401,7 @@
   ],
   "sidor": 20,
   "dokumentlänkar": 91,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "jokkmokk": {
   "kommun": "Jokkmokk",
@@ -417,7 +417,7 @@
   ],
   "sidor": 20,
   "dokumentlänkar": 1,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "overkalix": {
   "kommun": "Överkalix",
@@ -436,29 +436,29 @@
    "eNämnd"
   ],
   "sidor": 20,
-  "dokumentlänkar": 1162,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 1170,
+  "datum": "2026-11-23"
  },
  "bastad": {
   "kommun": "Båstad",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 16,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 19,
+  "datum": "2026-11-23"
  },
  "eslov": {
   "kommun": "Eslöv",
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 2,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "hassleholm": {
   "kommun": "Hässleholm",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 680,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 2,
+  "datum": "2026-11-23"
  },
  "hoganas": {
   "kommun": "Höganäs",
@@ -474,15 +474,15 @@
    "Netpublicator"
   ],
   "sidor": 20,
-  "dokumentlänkar": 0,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 24,
+  "datum": "2026-11-23"
  },
  "kristianstad": {
   "kommun": "Kristianstad",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 1016,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 1024,
+  "datum": "2026-11-23"
  },
  "kavlinge": {
   "kommun": "Kävlinge",
@@ -500,7 +500,7 @@
   ],
   "sidor": 20,
   "dokumentlänkar": 66,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "lomma": {
   "kommun": "Lomma",
@@ -512,11 +512,12 @@
  "lund": {
   "kommun": "Lund",
   "portaler": [
-   "Mötesportal"
+   "Mötesportal",
+   "eNämnd"
   ],
   "sidor": 20,
   "dokumentlänkar": 0,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "osby": {
   "kommun": "Osby",
@@ -531,8 +532,8 @@
    "Netpublicator"
   ],
   "sidor": 20,
-  "dokumentlänkar": 916,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 924,
+  "datum": "2026-11-23"
  },
  "sjobo": {
   "kommun": "Sjöbo",
@@ -540,8 +541,8 @@
    "eNämnd"
   ],
   "sidor": 20,
-  "dokumentlänkar": 1043,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 1059,
+  "datum": "2026-11-23"
  },
  "skurup": {
   "kommun": "Skurup",
@@ -563,8 +564,8 @@
   "kommun": "Svalöv",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 626,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 15,
+  "datum": "2026-11-23"
  },
  "tomelilla": {
   "kommun": "Tomelilla",
@@ -580,15 +581,15 @@
    "eNämnd"
   ],
   "sidor": 20,
-  "dokumentlänkar": 61,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 62,
+  "datum": "2026-11-23"
  },
  "vellinge": {
   "kommun": "Vellinge",
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 8,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "ystad": {
   "kommun": "Ystad",
@@ -603,8 +604,8 @@
   "kommun": "Ängelholm",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 2,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 0,
+  "datum": "2026-11-23"
  },
  "astorp": {
   "kommun": "Åstorp",
@@ -627,21 +628,21 @@
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 345,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "botkyrka": {
   "kommun": "Botkyrka",
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 2338,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "ekero": {
   "kommun": "Ekerö",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 9,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 5,
+  "datum": "2026-11-23"
  },
  "haninge": {
   "kommun": "Haninge",
@@ -652,7 +653,7 @@
   ],
   "sidor": 20,
   "dokumentlänkar": 15,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "jarfalla": {
   "kommun": "Järfälla",
@@ -676,8 +677,8 @@
   "kommun": "Norrtälje",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 36,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 32,
+  "datum": "2026-11-23"
  },
  "nynashamn": {
   "kommun": "Nynäshamn",
@@ -692,15 +693,15 @@
   "kommun": "Sigtuna",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 1,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 84,
+  "datum": "2026-11-23"
  },
  "sollentuna": {
   "kommun": "Sollentuna",
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 1,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "sundbyberg": {
   "kommun": "Sundbyberg",
@@ -709,8 +710,8 @@
    "eNämnd"
   ],
   "sidor": 20,
-  "dokumentlänkar": 6,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 3,
+  "datum": "2026-11-23"
  },
  "upplands-vasby": {
   "kommun": "Upplands Väsby",
@@ -726,8 +727,8 @@
    "Public 360 OpenGov"
   ],
   "sidor": 20,
-  "dokumentlänkar": 1840,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 1841,
+  "datum": "2026-11-23"
  },
  "vaxholm": {
   "kommun": "Vaxholm",
@@ -741,7 +742,7 @@
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 3,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "flen": {
   "kommun": "Flen",
@@ -754,8 +755,8 @@
   "kommun": "Gnesta",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 1284,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 1291,
+  "datum": "2026-11-23"
  },
  "katrineholm": {
   "kommun": "Katrineholm",
@@ -771,7 +772,7 @@
   ],
   "sidor": 20,
   "dokumentlänkar": 0,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "trosa": {
   "kommun": "Trosa",
@@ -779,15 +780,15 @@
    "eNämnd"
   ],
   "sidor": 20,
-  "dokumentlänkar": 542,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 544,
+  "datum": "2026-11-23"
  },
  "enkoping": {
   "kommun": "Enköping",
   "portaler": [],
   "sidor": 1,
   "dokumentlänkar": 0,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "haabo": {
   "kommun": "Håbo",
@@ -796,15 +797,15 @@
    "eNämnd"
   ],
   "sidor": 20,
-  "dokumentlänkar": 82,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 113,
+  "datum": "2026-11-23"
  },
  "tierp": {
   "kommun": "Tierp",
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 25,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "alvkarleby": {
   "kommun": "Älvkarleby",
@@ -812,15 +813,15 @@
    "eNämnd"
   ],
   "sidor": 20,
-  "dokumentlänkar": 342,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 343,
+  "datum": "2026-11-23"
  },
  "arvika": {
   "kommun": "Arvika",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 7,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 4,
+  "datum": "2026-11-23"
  },
  "filipstad": {
   "kommun": "Filipstad",
@@ -828,8 +829,8 @@
    "eNämnd"
   ],
   "sidor": 20,
-  "dokumentlänkar": 43,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 44,
+  "datum": "2026-11-23"
  },
  "forshaga": {
   "kommun": "Forshaga",
@@ -844,8 +845,8 @@
    "eNämnd"
   ],
   "sidor": 20,
-  "dokumentlänkar": 229,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 230,
+  "datum": "2026-11-23"
  },
  "hammaro": {
   "kommun": "Hammarö",
@@ -863,7 +864,7 @@
   ],
   "sidor": 20,
   "dokumentlänkar": 0,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "kristinehamn": {
   "kommun": "Kristinehamn",
@@ -887,15 +888,15 @@
   "kommun": "Storfors",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 164,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 155,
+  "datum": "2026-11-23"
  },
  "saffle": {
   "kommun": "Säffle",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 718,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 720,
+  "datum": "2026-11-23"
  },
  "torsby": {
   "kommun": "Torsby",
@@ -912,7 +913,7 @@
   "portaler": [],
   "sidor": 1,
   "dokumentlänkar": 0,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "bjurholm": {
   "kommun": "Bjurholm",
@@ -921,14 +922,14 @@
   ],
   "sidor": 20,
   "dokumentlänkar": 56,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "dorotea": {
   "kommun": "Dorotea",
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 0,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "lycksele": {
   "kommun": "Lycksele",
@@ -943,8 +944,8 @@
    "eNämnd"
   ],
   "sidor": 20,
-  "dokumentlänkar": 721,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 1103,
+  "datum": "2026-11-23"
  },
  "robertsfors": {
   "kommun": "Robertsfors",
@@ -953,16 +954,17 @@
   ],
   "sidor": 20,
   "dokumentlänkar": 530,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "skelleftea": {
   "kommun": "Skellefteå",
   "portaler": [
+   "Ciceron",
    "Politikerportal"
   ],
   "sidor": 20,
   "dokumentlänkar": 0,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "storuman": {
   "kommun": "Storuman",
@@ -992,28 +994,28 @@
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 41,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "kramfors": {
   "kommun": "Kramfors",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 214,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 215,
+  "datum": "2026-11-23"
  },
  "solleftea": {
   "kommun": "Sollefteå",
   "portaler": [],
   "sidor": 1,
   "dokumentlänkar": 0,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "sundsvall": {
   "kommun": "Sundsvall",
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 45,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "ange": {
   "kommun": "Ånge",
@@ -1021,8 +1023,8 @@
    "Mötesportal"
   ],
   "sidor": 20,
-  "dokumentlänkar": 5,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 4,
+  "datum": "2026-11-23"
  },
  "ornskoldsvik": {
   "kommun": "Örnsköldsvik",
@@ -1061,8 +1063,8 @@
    "eNämnd"
   ],
   "sidor": 20,
-  "dokumentlänkar": 504,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 562,
+  "datum": "2026-11-23"
  },
  "surahammar": {
   "kommun": "Surahammar",
@@ -1070,8 +1072,8 @@
    "Netpublicator"
   ],
   "sidor": 20,
-  "dokumentlänkar": 399,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 585,
+  "datum": "2026-11-23"
  },
  "bengtsfors": {
   "kommun": "Bengtsfors",
@@ -1089,8 +1091,8 @@
    "eNämnd"
   ],
   "sidor": 20,
-  "dokumentlänkar": 82,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 83,
+  "datum": "2026-11-23"
  },
  "boras": {
   "kommun": "Borås",
@@ -1098,8 +1100,8 @@
    "eNämnd"
   ],
   "sidor": 20,
-  "dokumentlänkar": 27,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 33,
+  "datum": "2026-11-23"
  },
  "essunga": {
   "kommun": "Essunga",
@@ -1117,31 +1119,33 @@
  },
  "grastorp": {
   "kommun": "Grästorp",
-  "portaler": [],
+  "portaler": [
+   "Netpublicator"
+  ],
   "sidor": 20,
-  "dokumentlänkar": 21,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 696,
+  "datum": "2026-11-23"
  },
  "goteborg": {
   "kommun": "Göteborg",
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 0,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "herrljunga": {
   "kommun": "Herrljunga",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 23,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 22,
+  "datum": "2026-11-23"
  },
  "hjo": {
   "kommun": "Hjo",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 381,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 384,
+  "datum": "2026-11-23"
  },
  "karlsborg": {
   "kommun": "Karlsborg",
@@ -1150,7 +1154,7 @@
   ],
   "sidor": 20,
   "dokumentlänkar": 1734,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "lerum": {
   "kommun": "Lerum",
@@ -1168,7 +1172,7 @@
   ],
   "sidor": 20,
   "dokumentlänkar": 4,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "lilla-edet": {
   "kommun": "Lilla Edet",
@@ -1184,7 +1188,7 @@
   ],
   "sidor": 20,
   "dokumentlänkar": 10,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "mariestad": {
   "kommun": "Mariestad",
@@ -1193,14 +1197,14 @@
   ],
   "sidor": 20,
   "dokumentlänkar": 28,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "molndal": {
   "kommun": "Mölndal",
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 0,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "sotenas": {
   "kommun": "Sotenäs",
@@ -1240,15 +1244,15 @@
    "Kommunkartan"
   ],
   "sidor": 20,
-  "dokumentlänkar": 1152,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 1158,
+  "datum": "2026-11-23"
  },
  "trollhattan": {
   "kommun": "Trollhättan",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 469,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 472,
+  "datum": "2026-11-23"
  },
  "toreboda": {
   "kommun": "Töreboda",
@@ -1272,8 +1276,8 @@
    "eNämnd"
   ],
   "sidor": 20,
-  "dokumentlänkar": 6,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 4,
+  "datum": "2026-11-23"
  },
  "amal": {
   "kommun": "Åmål",
@@ -1297,14 +1301,14 @@
   ],
   "sidor": 20,
   "dokumentlänkar": 881,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "degerfors": {
   "kommun": "Degerfors",
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 12,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "hallsberg": {
   "kommun": "Hallsberg",
@@ -1326,22 +1330,22 @@
    "Politikerportal"
   ],
   "sidor": 20,
-  "dokumentlänkar": 2,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 6,
+  "datum": "2026-11-23"
  },
  "laxa": {
   "kommun": "Laxå",
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 88,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "lekeberg": {
   "kommun": "Lekeberg",
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 4,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "lindesberg": {
   "kommun": "Lindesberg",
@@ -1362,14 +1366,14 @@
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 66,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "kinda": {
   "kommun": "Kinda",
   "portaler": [],
   "sidor": 20,
   "dokumentlänkar": 27,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "linkoping": {
   "kommun": "Linköping",
@@ -1379,21 +1383,24 @@
   ],
   "sidor": 20,
   "dokumentlänkar": 4,
-  "datum": "2026-11-16"
+  "datum": "2026-11-23"
  },
  "motala": {
   "kommun": "Motala",
-  "portaler": [],
-  "sidor": 1,
-  "dokumentlänkar": 0,
-  "datum": "2026-11-16"
+  "portaler": [
+   "Ciceron",
+   "eNämnd"
+  ],
+  "sidor": 20,
+  "dokumentlänkar": 7,
+  "datum": "2026-11-23"
  },
  "soderkoping": {
   "kommun": "Söderköping",
   "portaler": [],
   "sidor": 20,
-  "dokumentlänkar": 8,
-  "datum": "2026-11-16"
+  "dokumentlänkar": 9,
+  "datum": "2026-11-23"
  },
  "ydre": {
   "kommun": "Ydre",

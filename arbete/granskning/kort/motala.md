@@ -1,8 +1,8 @@
 # Motala (Östergötlands län)
 
 Webbplats: https://www.motala.se/
-Portal: ingen känd
-Hämtade dokument: 12, hämtfel: 10
+Portal: Ciceron, eNämnd
+Hämtade dokument: 12, hämtfel: 16
 Mötessida: https://www.motala.se/kommun-och-politik/kommunens-organisation/kommunfullmaktige/
 KF-möten: okända; KS-möten: okända
 Nuvarande sammanfattning: Bara Vänsterpartiets budgetanförande i KF 2026-08-17 hittades. Där nämns skolan och lärarnas belastning, men inte undervisningstid eller statsbidrag. Själva budgetdokumentet har inte granskats.

@@ -2,9 +2,9 @@
 
 Webbplats: https://www.hudiksvall.se/
 Portal: eNämnd
-Hämtade dokument: 27, hämtfel: 0
+Hämtade dokument: 29, hämtfel: 0
 Mötessida: https://hudiksvall.se/Sidor/Kommun-och-politik/Moten-handlingar-och-protokoll/Kallelser/Kallelse-till-kommunfullmaktige.html
-KF-möten: 2026-02-23, 2026-03-30, 2026-04-27, 2026-05-25, 2026-06-15, 2026-09-28, 2026-10-19; KS-möten: 2026-02-10, 2026-03-10, 2026-04-14, 2026-05-12, 2026-06-02, 2026-09-08, 2026-10-06, 2026-11-10
+KF-möten: 2026-02-23, 2026-03-30, 2026-04-27, 2026-05-25, 2026-06-15, 2026-09-28, 2026-10-19, 2026-11-23; KS-möten: 2026-02-10, 2026-03-10, 2026-04-14, 2026-05-12, 2026-06-02, 2026-09-08, 2026-10-06, 2026-11-10
 Nuvarande sammanfattning: Kommunens budgetsida visar bara 'Budget 2026 plan 2027-2029', som inte nämner reformen. Där har Lärandenämnden en planerad nettoram 2027 på -1 112,9 mnkr. Enligt kommunens processbeskrivning beslutar KF budgeten i juni, så budget 2027 beslutades sannolikt i juni 2026, men det är inte verifierat.
 Luckor: Budgetsidan (https://hudiksvall.se/Sidor/Kommun-och-politik/Budget-resultat-och-kvalitet/Budget.html) har fortfarande bara budget 2026 och inget dokument för budget 2027 (plan 2028-2030). Det är osäkert om budgetdokumentet från 2026 är KF:s beslut eller KS förslag. KF-beslutet i juni 2026 är inte verifierat. Varken 3 WebSearch (budget 2027/KF, KF juni 2026/Lärandenämnden, undervisningstid) eller de hämtade sidorna gav några Hudiksvall-träffar för 2027. Lärandenämndens underlag och ev. remissvar på SOU 2025:26 hittades inte. Budget samt skattesats 2027 stod på fullmäktiges dagordning 2026-06-15 och på kommunstyrelsens 2026-11-10; bara dagordningarna har hittats.
 
@@ -74,3 +74,121 @@ Amani Cizungu (KD) §§ 49-57
 **Reformorden**
 
 - Inga reformord i hela texten (16 sidor).
+
+### Kommunstyrelsen 2026-11-10.pdf
+
+https://hudiksvall.se/rest-api/graph-service/preview?documentId=01BIVRHKBFJT6CMWA3MFFZT6MM5GEDUC2G&currentPageId=4.3622320515aa42f8970602a&name=Kommunstyrelsen%202026-11-10.pdf&fileType=pdf
+
+Sidor: 37. Budget 2027 enligt titeln: oklart.
+
+**Förstasidorna**
+
+```
+PROTOKOLL
+Sammanträdesdatum 2026-11-10
+Kommunstyrelsen
+Plats och tid Sal A, Guldsmeden, Hudiksvall, 10 november 2026 kl 09:00-
+12:20
+Ledamöter Mikael Löthstam (S), Ordförande
+Annika Huber (S)
+Henrik Berglund Persson (S)
+Gerd Olsson (S)
+Per Svensson (S)
+Adam Rydstedt (M)
+Peter Lagerqvist (M)
+Jonas Holm (M) § 139–150, 153–162
+Anita Höglund (M) § 151–152, 154
+Margareta Stark (C)
+Erika Söderström (C) §139–150, 152–162
+Linda Östblom (C) § 151
+Jan-Erik Jonsson (C)
+Ulrica Högbergh (V) § 142–149, 151–162
+Olle Jonsson (V) § 139–141, 150
+Gunnar Canslätt (KD)
+Peter Asp-Vilén (SD) § 139–153, 155–162
+Therese Skog (SD) § 154
+Stefan Nordin (SD) § 139–153, 155–162
+Ersättare Lena Hallqvist (S)
+Daniel Fors (S)
+Lina Johnsson (MP)
+Anita Höglund (M)
+Emelie Gustafsson (M)
+Jan-Erik Skoglund (M)
+```
+
+**Rader om budget och 2027**
+
+- s. 3: Budget samt skattesats 2027 samt plan för 2028–2030 .................................................................. 8
+- s. 8: Budget samt skattesats 2027 samt plan för 2028–2030
+- s. 8: att fastställa en oförändrad skattesats till 21:61 för 2027,
+- s. 8: Den 2 juni 2026 § 85 fastställde kommunfullmäktige budget för 2027 och plan för 2028–2030.
+- s. 8: Budget 2027 samt plan för 2028–2030
+
+**Beslut och förslag**
+
+- s. 8: att fastställa en oförändrad skattesats till 21:61 för 2027,
+- s. 8: att fastställa de finansiella målen 2027–2030,
+- s. 8: Den 2 juni 2026 § 85 fastställde kommunfullmäktige budget för 2027 och plan för 2028–2030.
+- s. 10: sprinkleranläggningar för brandbekämpning föreslås höjas med PKV. Avgiften för 2027 blir då
+
+**Skola och utbildning (rader med belopp)**
+
+
+**Reformorden**
+
+- Inga reformord i hela texten (37 sidor).
+
+### KF 2026-11-23 Kallelse.pdf
+
+https://hudiksvall.se/rest-api/graph-service/preview?documentId=01BIVRHKBAJJDVNGNR2NAY3MCZ6RXOBRQJ&currentPageId=4.1fc96f7a15aa40b071a5e70&name=KF%202026-11-23%20Kallelse.pdf&fileType=pdf
+
+Sidor: 3. Budget 2027 enligt titeln: oklart.
+
+**Förstasidorna**
+
+```
+ÄRENDELISTA
+2026-11-17
+Kommunfullmäktige
+sammanträder måndagen den 23 november 2026 kl. 09:30 i Stora salen, Kulturhuset,
+Hudiksvall för att behandla följande ärenden:
+Ärende Tid och Föredragande
+1. Upprop och val av justeringsförrättare
+Föreslagna Erika Söderström (C) och Jonas Holm (M)
+Föreslagen tid för justering: torsdag 26 november 2026, signering
+via mobilt bankid
+2. Allmänhetens frågestund 2026
+3. Ledamöters frågestund 2026
+4. Budget samt skattesats 2027 samt plan för 2028–2030
+5. Rapport om MR-arbetet i kommunen KL 10:00
+Hållbarhetsstrateger Jenny
+Alvolin och Amalia.
+Sjindjapkin Camel
+6. Ändring av VA-taxan för Hudiksvalls kommuns
+allmänna vatten- och avloppsanläggning 2027
+7. Årsredovisning 2025, Stiftelsen Hälsinglands museum
+8. Information om BID-projekten KL 10:45
+Landsbygdsutveckliare
+Stefan Barenfeld
+9. Överlåtelse av del av fibernätet RegNet till Hudiksvalls
+kommun
+10. Val av ersättare i lärandenämnden efter Johanna Löf (S)
+som entledigats.
+11. Meddelande om väckta motioner 2026
+12. Medborgarförslag som fått tillräckligt många röster
+2026
+```
+
+**Rader om budget och 2027**
+
+- s. 1: 4. Budget samt skattesats 2027 samt plan för 2028–2030
+
+**Beslut och förslag**
+
+
+**Skola och utbildning (rader med belopp)**
+
+
+**Reformorden**
+
+- Inga reformord i hela texten (3 sidor).

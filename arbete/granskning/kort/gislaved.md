@@ -2,9 +2,9 @@
 
 Webbplats: https://www.gislaved.se/
 Portal: ingen känd
-Hämtade dokument: 17, hämtfel: 0
+Hämtade dokument: 18, hämtfel: 0
 Mötessida: https://www.gislaved.se/kommun-och-politik/anslagstavla-overklaga-beslut-insyn/kommunens-officiella-anslagstavla
-KF-möten: 2026-09-24, 2026-09-28, 2026-10-15, 2026-10-16, 2026-10-19, 2026-10-20, 2026-10-26, 2026-10-29, 2026-11-02, 2026-11-13, 2026-11-20, 2026-11-23; KS-möten: 2026-03-30, 2026-05-25, 2026-09-17, 2026-10-15, 2026-11-04, 2026-11-05, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-26, 2026-11-30, 2026-12-04
+KF-möten: 2026-10-15, 2026-10-16, 2026-10-19, 2026-10-20, 2026-10-26, 2026-10-29, 2026-11-02, 2026-11-13, 2026-11-17, 2026-11-20, 2026-11-23, 2026-12-14; KS-möten: 2026-11-04, 2026-11-05, 2026-11-11, 2026-11-12, 2026-11-13, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-26, 2026-11-30, 2026-12-04, 2026-12-14
 Nuvarande sammanfattning: Budgetsidan har bara Budget 2026 med plan 2027–2029 (KF 2025-10-23). Den nämner inte reformen (UN:s nettoram 2027 i plan: -811,3 mnkr). Någon budget 2027 från 2026 är inte publicerad. KS-protokollet 2026-02-04 innehåller inget om budget 2027.
 Luckor: Budget 2027 (förslag eller beslut) och utbildningsnämndens underlag hittades inte. Budgetsidan anger bara att KF beslutar i "oktober/november". 2026 års datum är inte verifierat. 2026-11-09: KSAU 2026-11-04 § 168 tog del av information om budget 2027; budget 2027 står på KS dagordning 2026-11-11 (ärende 13). Själva förslaget har inte hittats.
 

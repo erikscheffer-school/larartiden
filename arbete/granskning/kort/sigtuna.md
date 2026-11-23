@@ -2,7 +2,7 @@
 
 Webbplats: https://www.sigtuna.se/
 Portal: ingen känd
-Hämtade dokument: 56, hämtfel: 1
+Hämtade dokument: 70, hämtfel: 1
 Mötessida: https://www.sigtuna.se/kommun-och-politik/sa-styrs-vi/namnder/sammantradesdagar.html
 KF-möten: 2026-10-23; KS-möten: 2026-10-13
 Nuvarande sammanfattning: Remissvar 2025: ersättningen motsvarar inte kostnaderna; kräver full kompensation. Budget 2027 ej hittad.
@@ -123,6 +123,68 @@ Samhällsbyggnadskontoret ta fram, förvalta och modellera en trafikmodell för
 
 **Skola och utbildning (rader med belopp)**
 
+
+**Reformorden**
+
+- Inga reformord i hela texten (4 sidor).
+
+### Kommunstyrelsen 2026-11-23 – 4. Plan för Sigtuna kommunkoncern 2027-2029 – Plan för Sigtuna kommunkoncern 2027-2029
+
+https://docs.netpublicator.com/api/public/r23934199/document/aac9a956740bc975bb9c-75ba-4154-822f-463260cee782?hash=2a0ff1fb64f2217-9a76378b0fe91034829-4ac75a7ed2f210259600-8d62d8eceecd10259615
+
+Sidor: 4. Budget 2027 enligt titeln: oklart.
+
+**Förstasidorna**
+
+```
+Datum
+2026-11-09 1 (3)
+TJÄNSTESKRIVELSE
+Kommunstyrelseförvaltningen
+Tine Widlund
+Kommunstyrelsen
+Plan för Sigtuna kommunkoncern 2027-2029
+Dnr: KS/2026:17
+Förslag till beslut
+Kommunstyrelsen föreslår kommunfullmäktige besluta att:
+1. Skattesatsen för 2027 fastställs till 19,40 kronor.
+2. Kommunens internränta för 2027 fastställs till 2,5 procent.
+3. Den övre ramen för kommunens totala låneskuld 2027 fastställs till 2,2
+miljarder kronor (mdkr). Inom denna ram har kommunstyrelsen rätt att ta
+upp nya lån samt omsätta lån som förfaller.
+4. Aktieutdelningen för AB SigtunaHem fastställs till 7,0 miljoner kronor
+(mnkr) om resultatet så medger.
+5. Anta Avgifter inom vård- och omsorgsnämndens verksamheter 2027.
+6. Anta Taxor och avgifter för kultur- och fritidsnämndens verksamheter 2027.
+7. Anta Taxa och tillsyn för prövning inom miljöbalkens område, taxebilaga 2 och 3.
+8. Anta Taxa för Sigtuna kommuns allmänna vatten- och avloppsanläggning 2027.
+9. Anta Avfallstaxa för Sigtuna kommun 2027.
+10. Anta Avgifter inom förskola, fritidshem och annan pedagogisk omsorg från 1 juli 2026
+samt att uppdra åt utbildningsnämnden att årligen justera beloppen så att de
+följer den nationella maxtaxan enligt förordning (2001:160) om statsbidrag till
+kommuner som tillämpar maxtaxa inom förskolan och fritidshemmet.
+11. Delegera åt kommunstyrelsen att reglera nämndernas ramar för
+2027 med hänsyn till vissa förändringar av teknisk art så som
+bland annat internhyror, kapitalkostnader, löner och index.
+12. Sigtuna kommun ingår såsom för egen skuld borgen för AB
+```
+
+**Rader om budget och 2027**
+
+- s. 1: 1. Skattesatsen för 2027 fastställs till 19,40 kronor.
+- s. 2: förslag till Plan för Sigtuna kommunkoncern 2027-2029 samt skattesats för 2027. Planen
+
+**Beslut och förslag**
+
+- s. 1: 1. Skattesatsen för 2027 fastställs till 19,40 kronor.
+- s. 1: 2. Kommunens internränta för 2027 fastställs till 2,5 procent.
+- s. 1: 3. Den övre ramen för kommunens totala låneskuld 2027 fastställs till 2,2
+- s. 2: Förslaget till Plan för Sigtuna kommunkoncern 2027-2029 har beretts av ekonomi- och
+- s. 2: förslag till Plan för Sigtuna kommunkoncern 2027-2029 samt skattesats för 2027. Planen
+
+**Skola och utbildning (rader med belopp)**
+
+- s. 1: 10. Anta Avgifter inom förskola, fritidshem och annan pedagogisk omsorg från 1 juli 2026
 
 **Reformorden**
 

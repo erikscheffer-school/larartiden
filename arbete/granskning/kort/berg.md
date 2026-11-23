@@ -2,9 +2,9 @@
 
 Webbplats: https://www.berg.se/
 Portal: ingen känd
-Hämtade dokument: 63, hämtfel: 0
+Hämtade dokument: 74, hämtfel: 0
 Mötessida: https://berg.se/kommun-och-politik/politisk-organisation-moten-och-protokoll/kommunstyrelsen
-KF-möten: 2026-02-05, 2026-04-15, 2026-06-16, 2026-09-30, 2026-10-09; KS-möten: 2026-01-20, 2026-02-12, 2026-03-26, 2026-05-05, 2026-06-02, 2026-06-16, 2026-09-08, 2026-10-07, 2026-11-04, 2026-11-10, 2026-11-15, 2026-12-08
+KF-möten: 2026-02-05, 2026-04-15, 2026-06-16, 2026-09-30, 2026-10-09, 2026-11-19, 2026-11-26, 2026-11-28; KS-möten: 2026-06-16, 2026-09-08, 2026-10-07, 2026-11-04, 2026-11-10, 2026-11-15, 2026-11-17, 2026-11-18, 2026-11-19, 2026-12-08, 2026-12-10, 2026-12-11
 Nuvarande sammanfattning: Inga budgethandlingar för 2027 hittades. Två remissvar från Berg på regeringen.se gäller andra frågor, transportinfrastruktur 2022 och kostnadsutjämning 2026, inte SOU 2025:26. KF-protokollet från oktober 2024 visar arbetsgången: preliminära budgetramar beslutas i juni, budgeten tas fram under hösten.
 Luckor: Hittade inga budgethandlingar 2027, inget budgetunderlag från bildningsnämnden och inget KF-datum för budget 2027. Det maximala antalet sökningar (3) är använt. Inget remissvar på SOU 2025:26 hittades. Budget 2027 står på kommunstyrelsens dagordning 2026-11-10; bara dagordningen har hittats.
 
@@ -154,72 +154,62 @@ Inger Wetterstrand
 
 - Inga reformord i hela texten (12 sidor).
 
-### 6 maj 2026-05-06 pdf, 1.2 MB. 2026-05-06 pdf, 189.9 kB, öppnas i nytt fönster.
+### Kommunfullmäktiges kallelse 2026-11-26 pdf, 202.6 kB.
 
-https://berg.se/download/18.43f91d9c19e017c61b14428/1778244088797/Utbildningsn%C3%A4mndens%20protokoll%20den%206%20maj%202026%20f%C3%B6r%20delning.pdf
+https://berg.se/download/18.454fc9601a1ce3177141c1e2/1795111963515/Kallelse%20f%C3%B6rstasida%20kommunfullm%C3%A4ktige%2026%20november%202026.pdf
 
-Sidor: 14. Budget 2027 enligt titeln: oklart.
+Sidor: 6. Budget 2027 enligt titeln: oklart.
 
 **Förstasidorna**
 
 ```
-SAMMANTRÄDESPROTOKOLL
-Sammanträdesdatum
-2026-05-06
-Utbildningsnämnden
-Plats och tid Kommunkontoret i Svenstavik, Bergssalen, onsdagen den 6 maj 2026,
-kl. 09.00-14.50.
-Beslutande Annica Persson (M)
-Annika Hagen (M)
-John Regouw (M)
-Lena Fundin (S)
-Lennart Mattsson (S)
-Maud Peeker (C)
-Monica Hallquist (S), ordförande
-Övriga deltagande Anneli Olofsson, utbildningschef
-Charlotte Helgesson, chef Centrala teamet och verksamhetsutvecklare
-Ingegerd Backlund, kommunsekreterare
-Justeringens plats Elektronisk justering fredag den 8 maj 2026
-och tid
-Sekreterare Ingegerd Backlund
-Ordförande Monica Hallquist (S) Paragrafer 17-23
-Justeringsperson Annika Hagen (M)
-ANSLAG/BEVIS
-Bevis om justerade protokoll anslås på kommunens officiella tillika digitala anslagstavla.
-Besök www.berg.se för att nå anslagstavlan.
-Signature reference: 243c351e-b5ab-4c5f-b93a-99142be5803c
-Protokollet expedierat Utdragsbestyrkande
-Sida 1 av 13
-SAMMANTRÄDESPROTOKOLL
-Sammanträdesdatum
-2026-05-06
+KALLELSE
+2026-11-26
+Kommunfullmäktige
+Plats och tid Samlingssalen i Nya Kumminåkern (nya biblioteket),
+för sammanträde Centrumvägen 12A, Svenstavik, torsdag den 26 november
+2026 kl. 15.00.
+Tänk på att personer i din närhet kan vara överkänsliga/allergiska
+mot dofter. Var försiktig med doseringen av exempelvis parfym,
+rakvatten och hårspray. Röklukt och blomdoft kan också orsaka
+besvär.
+• Kommunfullmäktigesammanträdet är öppet för allmänheten från kl. 14.45.
+• Sammanträdet webbsänds kl. 15.00 på kommunens hemsida: www.berg.se/kf
+• Efter sammanträdet genomförs val av kongressombud till Sveriges kommuner och
+regioner för perioden 2027-2031. Samtliga ledamöter och tjänstgörande ersättare
+ombeds stanna kvar tills valet är förrättat.
+Partigrupperna sammanträder kl. 13.00-14.30. Lokalerna är tillgängliga från kl. 12.00.
+• S och V – Kumminåkern
+• C och M – Kommunkontoret, Storsjön (tidigare Storsjörummet)
+• SD – Kommunkontoret, Ljungan (tidigare Datasalen)
+Informationspunkter
+1 11.00-11.30 Praktisk information som ny i
+kommunfullmäktige - Ingegerd Backlund,
+kommunsekreterare och Elin Ryd, nämndsekreterare
+2 11.30-12.00 Bergs Kommun som arbetsgivare och
+myndighet - Fredrik Åström, HR-chef och Lina
+Östman, operativ strateg
+3 12.00-13.00 Lunchpaus
+KALLELSE
+2026-11-26
+Kommunfullmäktige
 ```
 
 **Rader om budget och 2027**
 
-- s. 2: 3 09.15-09.40 Budgetförutsättningar inför 2027 - Fredrik
+- s. 3: 23 Skattesats 2027 2026/317
+- s. 3: 24 Revisorernas budget 2027 2026/202
+- s. 3: 25 Budget 2027 2026/202
+- s. 3: 27 Kommunal borgen och låneramar 2027 2026/369
 
 **Beslut och förslag**
 
+- s. 5: 44 Sammanträdesplan för kommunfullmäktige 2027 2026/114
 
 **Skola och utbildning (rader med belopp)**
 
-- s. 2: 10.20-10.30 Skolkuratorer i Bergs kommun - Reidar
-- s. 2: 10.30-10.40 Skolsocialt team: stöd för elever som
-- s. 2: 10.45-11.05 Behov av stöd i dagens skola – Tåve Leithe
-- s. 2: 11.05-11.30 Hur Svenstaviks skola jobbar för elever i
-- s. 3: 10 13.10-13.25 Information om planer för skolsäkerhet, 2025/104
-- s. 3: 21 Anställning av obehöriga lärare/förskollärare 2026/71 13
-- s. 5: Utbildningsavdelningens tjänsteutlåtande daterat den 17 mars 2026.
-- s. 5: skola daterad den 6 maj 2026.
-- s. 7: 1. Utbildningsnämnden godkänner uppföljning av internkontroll 2025.
-- s. 7: Utbildningsnämndens självskattning av utfallet för arbetet med intern kontroll 2025.
+- s. 4: 40 Reglemente för utbildningsnämnden mandatperioden 2026/375
 
 **Reformorden**
 
-- s. 12: … Beslut från Skolverket: Statsbidrag för hjälp med läxor eller annan skolarbete utanför ordinarie undervisningstid för 2026. Bergs kommun beviljas 302 000 kronor.  Besl…
-
-**Statsbidrag nära lärare/undervisning**
-
-- s. 12:  Beslut från Skolverket: Statsbidrag för undervisning under skollov
-- s. 12:  Beslut från Skolverket: Statsbidrag för fortbildning av lärare och
+- Inga reformord i hela texten (6 sidor).
