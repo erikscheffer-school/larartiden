@@ -1,5 +1,37 @@
 [
  {
+  "url": "https://www.grums.se/download/18.3f9620471a1f86329a01a1e2/1795691892860/Kallelse%20KS%202026-12-02.pdf",
+  "titel": "2 december pdf, 378.9 kB, öppnas i nytt fönster.",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "72f9599cef9e89ac486692e59e5c203a159f8b148d5817c765824a83429313df",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 5,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.grums.se/download/18.1b12024a1a1f852881e1610a/1795606278688/Samlingshandling%20KS%202026-12-02.pdf",
+  "titel": "Samlingshandling pdf, 4.7 MB, öppnas i nytt fönster.",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "617c18a25e86fb7645e0df364041dd2f9ba5f960711692f349eb5affda038db9",
+  "sökning": 7,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 71,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://www.grums.se/download/18.204a4df21a1ce2bfe6216ef9/1794918008183/Protokoll%20KF%202026-11-12.pdf",
   "titel": "12 november pdf, 5.7 MB, öppnas i nytt fönster.",
   "typ": "pdf",

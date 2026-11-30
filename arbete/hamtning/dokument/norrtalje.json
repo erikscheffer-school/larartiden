@@ -1,5 +1,94 @@
 [
  {
+  "url": "https://www.norrtalje.se/contentassets/042e5d0c63fe4059b7e4d3dec89ab409/bilaga-9-mal-och-budget-2027-2029pdf.pdf",
+  "titel": "Mål & budget 2027–2029 (pdf)",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "9a0b3f18e430036e26a1d2e8bcef556878bcd5b8847023a12ca41e5162eb0e39",
+  "sökning": 5,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 95,
+  "nämner_reformen": true,
+  "ord": [
+   "lärares undervisningstid",
+   "planeringstid",
+   "undervisningstid"
+  ],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 57,
+    "ord": "lärares undervisningstid",
+    "reform": true,
+    "utdrag": "erställa en långsiktigt hållbar verksamhet. via peng: Reglering av lärares -13 100 -13 100 Reglering av lärares undervisningstid undervisningstid För att möta krav på ökad planeringstid och stärka Justering av lokalk",
+    "belopp_nara": false
+   },
+   {
+    "sida": 3,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "i förskola och skola eller äldre personer som behöver stöd. Kommunstyrelsen har genom kommunstyrelsekontoret gjort prognoser på bland annat skatteintäkter och statsbidrag, prisuppräkningar och kapitalkostnader. Prognoserna används för att beräkna kommunens kommande intäkter och kostnader. Med utgångspunkt i prognoser och ekonomi",
+    "belopp_nara": false
+   },
+   {
+    "sida": 15,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "generella statsbidrag. I vissa kommuner kommer anpassningsbehoven att vara betydligt större än så. Samtidigt ökar behoven inom äldreomsorgen med mer än så. De totala anpassningsbeho",
+    "belopp_nara": false
+   },
+   {
+    "sida": 40,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "tyrelsen Självfinansieringsgrad investeringar, andel 3 Kommunstyrelsen Investeringar i procent av skatteintäkter, generella statsbidrag och utjämning. Kommunstyrelsen Andel outhyrd yta av totalt antal kvm, procent. Kommunstyrelsen Kvadratmeter per elev i gymn",
+    "belopp_nara": false
+   },
+   {
+    "sida": 42,
+    "ord": "lärartäthet",
+    "reform": false,
+    "utdrag": "Barn och Skolnämnden (%). Andel heltidstjänster i förskolan med förskollärarlegitimation, kommunala regi. Barn- och skolnämnden Förskollärartäthet, antal barn/lärare med förskollärarlegitimation, kommunal regi. Barn- och skolnämnden Andel lärare (heltidstjänst) med lärarlegitimation och behörighet i g",
+    "belopp_nara": false
+   },
+   {
+    "sida": 60,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "kola eller fritidshem eller omsorg som erbjuds under tid då förskola eller fritidshem inte erbjuds. Kommuner som tillämpar maxtaxa kan enligt bestämmelserna få statsbidrag. Skolverket ska senast den 1 december året före bidragsåret lämna uppgift till varje kommun om högsta avgiftsgrundande inkomst per månad och det högsta avgift",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 10
+ },
+ {
+  "url": "https://www.norrtalje.se/contentassets/042e5d0c63fe4059b7e4d3dec89ab409/tjansteutlatande-strukturplan-2027pdf.pdf",
+  "titel": "Strukturplan 2027 Förslag till beslut (pdf)",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "4738df7ea3121eef3a3822cf012825458d7913787b2732527ace97f4ca691476",
+  "sökning": 3,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 11,
+  "nämner_reformen": true,
+  "ord": [
+   "lärares arbetstid"
+  ],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 8,
+    "ord": "lärares arbetstid",
+    "reform": true,
+    "utdrag": "let och förändringar i verksamhetens uppdrag och förutsättningar. Hänsyn behöver bland annat tas till kommande förändringar i regleringen av lärares och förskollärares arbetstid och andra reformer som påverkar bemanning och organisation. Strukturförändringarna kan även påverka medarbetarnas arbetsmiljö och arbetsförutsättningar. Event",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 1
+ },
+ {
   "url": "https://www.norrtalje.se/globalassets/dokument/dokument-kommun--politik/dokument-ekonomi/dokument-mal-och-budget/mal-och-budget-2024-2026.pdf",
   "titel": "Mål och budget 2024-2026 (pdf)",
   "typ": "pdf",

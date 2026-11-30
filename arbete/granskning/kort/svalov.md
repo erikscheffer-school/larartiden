@@ -2,11 +2,93 @@
 
 Webbplats: https://www.svalov.se/
 Portal: ingen känd
-Hämtade dokument: 60, hämtfel: 1
+Hämtade dokument: 62, hämtfel: 1
 Mötessida: https://www.svalov.se/kommun--politik/politik/arenden-handlingar--protokoll
-KF-möten: 2026-03-13, 2026-10-20; KS-möten: okända
+KF-möten: 2026-03-13, 2026-10-20, 2026-11-27; KS-möten: okända
 Nuvarande sammanfattning: Tre sökningar gav inga handlingar för budget 2027. Det enda granskade dokumentet var KS-protokollet 2026-02-09. Det gäller nämndplaner 2026 och nämner varken budget 2027 eller reformen.
 Luckor: Budgetförslaget och budgetbeslutet för 2027, KF-datum och nämndernas underlag hittades inte, varken i sökresultaten eller via sökmotorn. Svalövs mötesportal kunde inte nås, eftersom bara URL:er som syns i sökresultaten får hämtas.
+
+### KS 261116.signerad.pub.pdf Öppnas i en ny flik
+
+https://www.svalov.se/download/18.c76e3c91a208865f69dc772/1795679252538/KS%20261116.signerad.pub.pdf
+
+Sidor: 44. Budget 2027 enligt titeln: oklart.
+
+**Förstasidorna**
+
+```
+Sida
+Kommunstyrelsen SAMMANTRÄDESPROTOKOLL 1(41)
+Sammanträdesdatum
+2026-11-16
+Plats och tid Kommunhuset, Svalöv, kl. 13.30 – 16:16
+Mötet ajournerades kl. 15:22 – 15:34
+Beslutande Teddy Nilsson (SD), ordf., §§ 229 - 232
+Mats Hannander (SD), tjg ersättare för Teddy Nilsson (SD), §§ 233 -
+250
+Anna Berg von Linde (M), förste vice ordf.
+Jan Zielinski (S), andre vice ordf.
+Annelie Johnsson (C)
+Aase Jönsson (KD)
+Wioletta Kopanska (SD)
+Mikael Persson (S), tjg ersättare för Émilie Lundgren (S)
+Anders Malmros (V)
+Stefan Pettersson (M)
+Kim Hellström (SD)
+Torbjörn Ekelund (L)
+Hanna Hagbom (MP)
+Ingrid Ekström (SD)
+Ej tjänstgörande Sten Wendel (M)
+ersättare Anneli Persson (S)
+Marie Irbladh (C)
+Marie Dahlström (KD)
+Mats Hannander (SD), dock ej § 233 - 250
+Evie Soli (V)
+Håkan Andersson (M)
+Ann Sarner (MP)
+Övriga deltagare Åsa Simonsson, kommundirektör
+```
+
+**Rader om budget och 2027**
+
+- s. 3: § 233 Mål och budget 2027, plan 2028 - 2029 ................................................... 7
+- s. 7: § 233 Mål och budget 2027, plan 2028 - 2029
+- s. 7: 1. Mål och budget 2027 med plan 2028 – 2029 för Svalövs kommun antas.
+- s. 7: 2. Tidigare beslutad Investeringsbudget för 2027 med plan 2028 - 2031
+- s. 8: resursfördelning mellan nämnderna. För budget 2027 ska fokus riktas mot att
+- s. 8: Budget 2027 ska:
+- s. 9: budget 2027 blir ett verktyg för styrning. Fokus ska ligga på hållbar ekonomi,
+- s. 9: Förslag till Budget 2027 med plan 2028 – 2029
+- s. 9: Socialdemokraternas förslag till budget 2027 med plan 2028 - 2029
+- s. 9: Investeringsbudget för 2027, med plan 2028 – 2031
+- s. 9: kommunfullmäktige: 1. Mål och budget 2027 med plan 2028 – 2029 för Svalövs
+- s. 9: kommun antas. 2. Tidigare beslutad Investeringsbudget för 2027 med plan
+
+**Beslut och förslag**
+
+- s. 7: 2. Tidigare beslutad Investeringsbudget för 2027 med plan 2028 - 2031
+- s. 7: 3. 2027 års borgensavgift för kommunens helägda bolag fastställs till 0,5
+- s. 9: Förslag till Budget 2027 med plan 2028 – 2029
+- s. 9: Socialdemokraternas förslag till budget 2027 med plan 2028 - 2029
+- s. 9: kommunfullmäktige: 1. Mål och budget 2027 med plan 2028 – 2029 för Svalövs
+- s. 9: kommun antas. 2. Tidigare beslutad Investeringsbudget för 2027 med plan
+
+**Skola och utbildning (rader med belopp)**
+
+- s. 3: § 245 Uppföljning av det pågående arbetet med att stärka barn och ungas
+- s. 3: § 246 Regler och avgifter för kommunala förskolor och fritidshem i Svalövs
+- s. 8: • Bildningsnämnden tillförs 6 mnkr 2027, 9 mnkr 2028 och 11 mnkr 2029.
+- s. 9: förskola, fritidshem, grundskola och gymnasieskola för verksamhetsåret 2027 i
+- s. 31: samband med ärendet för Mål och budget 2025, att ge bildningsnämnden i
+- s. 31: Bildningsnämnden fattade 29 september 2026, § 105, följande beslut: 1.
+- s. 31: Bildningsnämndens protokoll, 2026-09-29, § 105
+- s. 33: § 246 Regler och avgifter för kommunala förskolor och
+- s. 33: borttagande av varianten ”förskola 15 timmar eller mindre” (se turkos
+- s. 33: välja mellan allmän förskola eller avgiftsfri förskola 15 timmar eller mindre,
+
+**Reformorden**
+
+- s. 8: …• Under finansen föreslås ett reservanslag på 5 mnkr för nämndernas behov 2027 och 2028. Anslagets fördelning per år ska framgå av budgetbilagan. IT och förändrad undervisningstid är exempel på användning. För eventuella varaktiga satsningar ska finansieringen efter 2028 redovisas. Investeringsplanen prioriterar i ordning: 1) Lantlyckan, 2…
 
 ### Ärenden, handlingar & protokoll | Svalövs kommun – SBN 260923 - pdf.pdfÖppnas i en ny flik
 
@@ -129,67 +211,3 @@ Protokollet är justerat med digital signering
 **Reformorden**
 
 - Inga reformord i hela texten (19 sidor).
-
-### Ärenden, handlingar & protokoll | Svalövs kommun – SBN 260819 pdf..pdfÖppnas i en ny flik
-
-https://www.svalov.se/download/18.3b9d50541a07ed627cb69788/1788943727410/SBN%20260819%20pdf..pdf
-
-Sidor: 27. Budget 2027 enligt titeln: oklart.
-
-**Förstasidorna**
-
-```
-Sida
-Samhällsbyggnadsnämnden SAMMANTRÄDESPROTOKOLL 1(26)
-Sammanträdesdatum
-2026-08-19
-Plats och tid Kommunhuset, Svalöv, kl. 09.00-11.54
-Mötet ajournerades kl. 10.06-10.20
-Mötet ajournerades kl. 11.21-11.24
-Beslutande Sten Schmidt (SD) tjg ersättare för Mats Hannander (SD)
-Lorena Persson (S) tjg ersättare för Niklas Bohn (S)
-A Jörgen Persson (SD)
-Marie Irbladh (C)
-Stefan Pettersson (M), ordförande
-Lars Kristensson (KD)
-Mikael Persson (S)
-Ej tjänstgörande Conny Rundqvist (SD)
-ersättare Agneta Sörensson (M)
-Olof Lindgren (M)
-Katja Wennerlund (C)
-Insynsplatser
-Insynsplatser, Torbjörn Ekelund (L)
-ersättare
-Övriga deltagare Dennis Mårtensson, tf. samhällsbyggnadschef
-Sofia Tjernström, plan- och exploateringschef
-Ulrika Lassing, stabschef
-Matilda Mosvold, nämndsekreterare
-Joanna Ferenz, ekonom §§ 94–109
-Linda Bäcklin, trafikplanerare §§ 94–96
-Clara Ek, planarkitekt §§ 94–96
-Nellie Stenvall Stille, översiktsplanerare §§ 94–96
-Tobias Varga, planarkitekt §§ 94–96
-```
-
-**Rader om budget och 2027**
-
-- s. 3: § 109 Yttrande över remiss av Budget 2027 med plan 2028–2029 ................. 24
-- s. 3: § 109 Yttrande över remiss av Budget 2027 med plan 2028–2029
-- s. 24: § 109 Yttrande över remiss av Budget 2027 med plan
-- s. 24: 1. Yttrande över remiss av Budget 2027 med plan 2028–2029, daterat
-- s. 24: Kommunstyrelsen har skickat Budget 2027 med plan 2028–2029 på remiss till
-- s. 24: Yttrande över remiss av Budget 2027 med plan 2028–2029, daterat 2026-07-30
-- s. 24: Remissunderlag Budget 2027 med plan 2028–2029, daterat 2026-05-24
-- s. 24: KS 2026-06-01 § 139 Investeringsbudget 2027, med plan för 2028–2031
-- s. 24: Stefan Petterson (M): 1) Yttrande över remiss av Budget 2027 med plan 2028–
-
-**Beslut och förslag**
-
-- s. 24: Kommunstyrelsen har skickat Budget 2027 med plan 2028–2029 på remiss till
-
-**Skola och utbildning (rader med belopp)**
-
-
-**Reformorden**
-
-- Inga reformord i hela texten (27 sidor).

@@ -1,5 +1,32 @@
 [
  {
+  "url": "https://nassjo.se/download/18.56bbf3ad1a1c46b53b11a0d0/1795788207505/KS%202026.1501_Bilaga%201%20Verksamhetsplan%202027%20%20budget%202027%20%20plan%202028%20och%20ram%202029.pdf",
+  "titel": "KS 2026.1501_Bilaga 1 Verksamhetsplan 2027 budget 2027 plan 2028 och ram 2029.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "894c3278d89257adb260c8bd3a19995f4fedca03a195cc78e95722fddbcb66d1",
+  "sökning": 5,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 37,
+  "nämner_reformen": true,
+  "ord": [
+   "lärares undervisningstid"
+  ],
+  "belopp_nära_träff": true,
+  "träffar": [
+   {
+    "sida": 30,
+    "ord": "lärares undervisningstid",
+    "reform": true,
+    "utdrag": "kronor lagts till för 2029. Nämnden får ett tillskott på 3,8 miljoner kronor 2027 och ytterligare 3,8 miljoner kronor 2028 för reglering av lärares undervisningstid, generellt statsbidrag. Kultur-och fritidsnämndens verksamhetsplan Kultur- och fritidsnämndens utvecklingsmål och kvalitetsfaktorer godkänns.",
+    "belopp_nara": true
+   }
+  ],
+  "antal_träffar": 2,
+  "ocr": true
+ },
+ {
   "url": "https://nassjo.se/download/18.713cbbd21a1c456210dc5a/1794328464778/Protokoll%20kommunfullm%C3%A4ktige%20den%2029%20oktober%202026%20106-108%20%20111%20%20116-128.pdf",
   "titel": "Protokoll kommunfullmäktige den 29 oktober 2026 106-108  111  116-128.pdf",
   "typ": "pdf",

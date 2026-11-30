@@ -1,5 +1,86 @@
 [
  {
+  "url": "https://www.tierp.se/download/18.2f4155261a1f8a6e2a23de0/1795498874379/Protokoll%20kommunfullm%C3%A4ktige%202026-11-17.pdf",
+  "titel": "Protokoll kommunfullmäktige 2026-11-17\npdf, 952 kB, öppnas i nytt fönster.",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "4be2d986cbd2ee8203dfcbf6cc45c8de39a17519581839316eb28d0d17fde428",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 87,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.tierp.se/download/18.796efce31a217e8bbd6121a/1795788638154/Protokoll%20kommunstyrelsen%202026-11-27.pdf",
+  "titel": "Protokoll kommunstyrelsen 2026-11-27\npdf, 1 MB.",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "23eef5f6374358f4a980236b845eb89671ce58e48e0635ef056047eb718ef3c7",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 34,
+  "nämner_reformen": true,
+  "ord": [
+   "undervisningstid"
+  ],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 24,
+    "ord": "undervisningstid",
+    "reform": true,
+    "utdrag": "pedagoger, i både förskola och skola så att alla barn blir sedda och får en god arbetsmiljö samt för att möta reformförslaget kring lärarnas undervisningstid • Behålla personalen när antalet barn går ner för att minska antal barn per vuxen i förskolan • Förskolan ska främja alla barns utveckli",
+    "belopp_nara": false
+   },
+   {
+    "sida": 32,
+    "ord": "undervisningstid",
+    "reform": true,
+    "utdrag": "200 Satsningar på ”Läsa äger” och skolbibliotek 3 000 Reformförslag lärarnas undervisningstid, delårseffekt 2027. 6 208 Ramjustering för att bibehålla 2026 års prioriteringar.",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 2
+ },
+ {
+  "url": "https://www.tierp.se/download/18.2f4155261a1f8a6e2a23e19/1795499463227/Protokoll%20l%C3%B6nen%C3%A4mnden%202026-11-20.pdf",
+  "titel": "Protokoll lönenämnden 2026-11-20\npdf, 242 kB, öppnas i nytt fönster.",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "9ea3faa300f3cdfefb74dc833bdf323a6d0533fe4c6cc5219b93aba100a8b7e1",
+  "sökning": 3,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 16,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.tierp.se/download/18.2f4155261a1f8a6e2a23e17/1795499373260/Protokoll%20IT-n%C3%A4mnden%202026-11-20.pdf",
+  "titel": "Protokoll IT-nämnden 2026-11-20\npdf, 235 kB, öppnas i nytt fönster.",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "355713c53791a80245c1ca64858d12684e4fabdae7217acf5669b90313bb5831",
+  "sökning": 3,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 19,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://www.tierp.se/download/18.33a103ac1a1a18af7a08616/1794391484149/Protokoll%20utskottet%20samh%C3%A4llsbyggnad%202026-11-10%20webb.pdf",
   "titel": "Protokoll utskottet samhällsbyggnad 2026-11-10\npdf, 285 kB, öppnas i nytt fönster.",
   "typ": "pdf",

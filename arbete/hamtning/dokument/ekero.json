@@ -1,5 +1,38 @@
 [
  {
+  "url": "https://www.ekero.se/download/18.260f6a601a207ee1869c38b/1795593016294/Anslagsbevis%20KF%202026-11-16.pdf",
+  "titel": "Länk till anslagsbevis:\npdf, 163.8 kB.",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "5df82bb1d12ef9bff19b3b21b64226045ed74b46100a8710e737f1f1eb95cebb",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 2,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0,
+  "ocr": true
+ },
+ {
+  "url": "https://www.ekero.se/download/18.bca02491a1c4a9b76d2f04c/1794917269419/Protokoll%20KS%202026-11-16.pdf",
+  "titel": "Sammanträdesdag: 2026-11-16 Protokollet omfattar: §§ 95-99 Datum för tillkännagivandet: 2026-11-17 Överklagas senast: 2026-12-09 Anslag pdf, 202.6 kB.",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "84957784678ac4436d65ed780e16aa353181629b57a3048dfe53ac2ece969dbc",
+  "sökning": 7,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 2,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://www.ekero.se/download/18.345c39c61a1c47532ef2902b/1794841790391/Anslag%20SNiu%202026-11-16.pdf",
   "titel": "Sammanträdesdag: 2026-11-16 Protokollet omfattar: §§ 162-174 Datum för tillkännagivandet: 2026-11-16 Överklagas senast: 2026-12-07 Anslag pdf, 41.6 kB",
   "typ": "pdf",

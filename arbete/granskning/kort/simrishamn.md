@@ -2,11 +2,67 @@
 
 Webbplats: https://www.simrishamn.se/
 Portal: Netpublicator
-Hämtade dokument: 63, hämtfel: 2
+Hämtade dokument: 78, hämtfel: 2
 Mötessida: https://www.simrishamn.se/politik-och-paverkan/anslagstavlan
 KF-möten: 2026-02-23, 2026-03-30, 2026-04-27, 2026-05-25, 2026-06-15, 2026-08-31, 2026-09-28, 2026-11-04; KS-möten: 2026-01-14, 2026-03-11, 2026-04-15, 2026-05-13, 2026-06-03, 2026-08-12, 2026-09-15, 2026-10-14, 2026-11-11, 2027-01-27
 Nuvarande sammanfattning: Simrishamn har en flerårig 'Budget 2026–2030'. BUN:s kallelse 2026-06-16 har ärendet 'Budget 2027 - Resultatbudget', men handlingen gick inte att granska. Reformen nämns inte i de granskade kallelserna.
 Luckor: Själva budgetdokumentet 'Budget 2026-2030' och underlaget till BUN:s ärende 'Budget 2027 - Resultatbudget' hittades inte. Det är oklart om KF ska fatta ett separat beslut om budget 2027 hösten 2026.
+
+### Protokoll 2026-09-09 pdf, 187.1 kB, öppnas i nytt fönster.
+
+https://www.simrishamn.se/download/18.5a88b9661a0fb5d655c24cb3/1791289870773/Protokoll%20ungdomsra%CC%8Adet%209%20september%20-26.pdf
+
+Sidor: 3. Budget 2027 enligt titeln: oklart.
+
+**Förstasidorna**
+
+```
+www.simrishamn.se
+Protokoll, Ungdomsrådet
+Datum och tid: 9 september 2026, kl 14.00 - 15.30
+Plats: kommunhuset, stora salen i Simrishamn.
+Närvarande:
+Skola Elevrepresentanter Årskurs
+Sigge Ottersten, Ines Konstantinidi, Tuve
+Korsavad Krantz 7, 8, 9
+Felicia Barnell, Novalie Thysell, Maja
+Fredsdal Nord, Iana Abdulsada, 6
+Hammenhög
+Nils Holgersson 9, 7
+Sophia
+Holger Hofsöe, Wilhelm Bertilsson, Livar
+St:Olof Aldén, Nora Berg Sonesson 6, 5
+Thelma Söderström, Alicia Jönsson,
+Gärsnäs Wilja Ramberg 6, 5
+Borrby Linnéa Nordahl, Rut Blomhé 6
+Hamnabro
+Nova Mohamad Edris, Saga Ågren 3, 1 gymn.
+Ordförande: Saga Ågren
+Sekreterare: Holger Hofsöe, Anna Kesar
+Övriga närvarande: Jeanette Lindroth, Jeanette Ovesson, Andreas Sjögren, Jaennine
+Olesen, Nina Lassen Törn, Therése Berggren, Matilda Arvidsson, Josefin Axelsson
+§ 1. Inledning
+Saga Ågren hälsade alla välkomna och ledde en presentationsrunda.
+§ 2. Dagordning
+Förslag till dagordning presenterades på en projektorduk.
+§ 3. Föregående mötesprotokoll
+En sammanfattning av vad som behandlades under förra verksamhetsåret.
+```
+
+**Rader om budget och 2027**
+
+- s. 1: skateparken har börjat byggas och att budgetarbetet inför 2027 pågår just nu.
+
+**Beslut och förslag**
+
+
+**Skola och utbildning (rader med belopp)**
+
+- s. 2: Jeaninne berättar också att kommunens grundskolors utemiljö ska prioriteras 2028.
+
+**Reformorden**
+
+- Inga reformord i hela texten (3 sidor).
 
 ### Kallelse 2026-09-24 pdf, 197.8 kB, öppnas i nytt fönster.
 
@@ -134,59 +190,3 @@ Monica Engebo (M)
 **Reformorden**
 
 - Inga reformord i hela texten (47 sidor).
-
-### Kallelse 2026-11-11 pdf, 233.9 kB, öppnas i nytt fönster.
-
-https://www.simrishamn.se/download/18.284b66311a1a183d5eb12f38/1793890944177/Kallelse%20KS%20261111.pdf
-
-Sidor: 4. Budget 2027 enligt titeln: oklart.
-
-**Förstasidorna**
-
-```
-Kommunstyrelseförvaltningen Kallelse 1 (3)
-Sammanträde Kommunstyrelsen
-Tid och plats onsdagen den 11 november 2026
-kl 12.30
-Rådhuset, stora salen
-Kallade
-Ledamöter: Ersättare: (för kännedom)
-Jeanette Ovesson (M) Ingela Bröndel (M)
-Anders Johnsson (M) Sofi Jonasson (M)
-Jaennine Olesen (M) Roland Thord (M)
-Henrik Mårtensson (C) Monica Jakobsson Höckert (C)
-Åke Andrén Sandberg(L)
-Paul Frogner Kockum (KD)
-Andreas Sjögren (S) Christl Bengtsson (S)
-Pia Ingvarsson (S) Christer Grankvist (S)
-Lars Johansson (S)
-Berit Olsson (S)
-Caroline Hellström (MP) Håkan Skaneland (V)
-Tomas Assarsson (SD) Fredrik Ramberg (SD)
-Bengt-Åke Lindell (SD) Alf Persson (SD)
-Alf Olle Olsson - insynsplats
-Gudrun Schyman (KIS) – insynsplats
-Ärenden
-1 Val av justerare samt fastställande av 2026/1
-justeringssammanträde
-2 Fastställande av ärendelista 2026/2
-3 Information från kommundirektören 2026/3
-4 MEDDELANDEN
-5 Beslut SPN 2026-10-22 Hyresavtal Västra parkskolan 2026/434
-(konstskolan Sara)
-```
-
-**Rader om budget och 2027**
-
-- s. 2: 20 Budget 2027-2031 2025/366
-
-**Beslut och förslag**
-
-
-**Skola och utbildning (rader med belopp)**
-
-- s. 1: 5 Beslut SPN 2026-10-22 Hyresavtal Västra parkskolan 2026/434
-
-**Reformorden**
-
-- Inga reformord i hela texten (4 sidor).

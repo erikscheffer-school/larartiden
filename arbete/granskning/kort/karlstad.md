@@ -2,9 +2,9 @@
 
 Webbplats: https://www.karlstad.se/
 Portal: eNämnd
-Hämtade dokument: 45, hämtfel: 0
+Hämtade dokument: 60, hämtfel: 0
 Mötessida: https://karlstad.se/kommun-och-politik/kommunens-organisation/kommunfullmaktige
-KF-möten: 2026-05-21, 2026-06-16, 2026-08-17, 2026-08-20, 2026-09-24, 2026-10-22, 2026-11-09, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-19, 2026-11-23; KS-möten: 2026-08-19, 2026-08-25, 2026-08-26, 2026-09-22, 2026-10-05, 2026-10-20, 2026-11-03, 2026-11-09, 2026-11-11, 2026-11-16, 2026-11-23, 2026-11-24
+KF-möten: 2026-05-21, 2026-06-16, 2026-08-17, 2026-08-20, 2026-09-24, 2026-10-22, 2026-11-09, 2026-11-13, 2026-11-16, 2026-11-17, 2026-11-19, 2026-11-23; KS-möten: 2026-08-25, 2026-08-26, 2026-09-22, 2026-10-05, 2026-10-20, 2026-11-03, 2026-11-09, 2026-11-11, 2026-11-16, 2026-11-23, 2026-11-24, 2026-11-30
 Nuvarande sammanfattning: Ingen strategisk plan eller budget 2027 hittades; träffarna gällde äldre år. Karlstads remissvar på regeringen.se gäller SOU 2025:44 (Förbättrat stöd i skolan), inte SOU 2025:26.
 Luckor: Hittade varken strategisk plan 2027–2029, KF-datum, underlag från BUN/gymnasienämnden eller remissvar på SOU 2025:26 (3 sökningar gjorda). Pressmeddelandena i kommunens nyhetsrum ("Kommunstyrelsen i korthet") som kom upp i sökningen gällde äldre år.
 
@@ -131,3 +131,60 @@ KARLSTADS KOMMUN | Nämndernas yttrande strategisk plan och budget 2027-2029 2
 **Reformorden**
 
 - Inga reformord i hela texten (13 sidor).
+
+### Kommunstyrelsen 2026-11-24 – 1. Strategisk plan och budget 2027-2029 – Protokoll Koncerngemensam samverkansgrupp 2026-11-18 (justerat)
+
+https://docs.netpublicator.com/api/public/karlstad/document/42afb0ebeeca870a7c8c-b22f-4d6d-92d7-841bab555f4e?hash=f8dd7bc30e0b31-99a587db35678872-e657b941a8cc10230632-ad54585c8d1010230635
+
+Sidor: 4. Budget 2027 enligt titeln: ja.
+
+**Förstasidorna**
+
+```
+Sid 1(2)
+KOMMUNLEDNINGSKONTORET
+Protokoll, 2026-11-18
+Madeleine Moberg, 054-540 27 69
+madeleine.moberg@karlstad.se
+Koncerncentral samverkansgrupp
+KS/2025:693, Koncerncentrala Samverkansgruppen 2026
+Protokoll
+Datum 2026-11-18
+Plats Digitalt möte
+Deltagare För arbetsgivaren Niklas Larsson
+Jonas Nilsson
+Martin Westerlind
+Madeleine Moberg
+För
+Akademikerförbundet SSR Marielle Johansson
+Kommunal Conny Åhs
+Sveriges ingenjörer Patrik Blomquist
+Sveriges lärare Cecilia Ericzon
+Pontus Larsson
+Vision Marcus Rundkvist
+Vårdförbundet Fatou Ceesay Bengtsson
+Webbplats E-post Organisationsnr
+Karlstads kommun karlstad.se karlstadskommun@karlstad.se 212000-1850
+Postadress Besöksadress Telefon Fax Bankgiro
+Karlstads kommun Kontaktcenter 054-540 00 00 054-18 34 10 405-2213
+651 84 Karlstad Västra Torggatan 26
+Comfact Signature Referensnummer: 395670SE
+Sid 2(2)
+Dagordningen godkänns (med ev. ändringar)
+```
+
+**Rader om budget och 2027**
+
+- s. 2: Strategisk plan och budget 2027
+- s. 2: styrets förslag till Strategisk plan och budget 2027-2029. Budgeten kommer
+
+**Beslut och förslag**
+
+- s. 2: styrets förslag till Strategisk plan och budget 2027-2029. Budgeten kommer
+
+**Skola och utbildning (rader med belopp)**
+
+
+**Reformorden**
+
+- Inga reformord i hela texten (4 sidor).

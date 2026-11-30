@@ -1,5 +1,53 @@
 [
  {
+  "url": "https://www.laxa.se/download/18.5c0b4fd41a217e961956a03/1795770821060/Kallelse%20KS%202026-12-01.pdf",
+  "titel": "Kallelse KS 2026-12-01.pdf\nPdf, 7.5 MB, öppnas i nytt fönster.",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "46270804cc69f18af1831b21d757b60566945115da8f7a72bc46b562d6b675f3",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 26,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0,
+  "ocr": true
+ },
+ {
+  "url": "https://www.laxa.se/download/18.1f65a5ee1a1f867ce25286bf/1795583492384/Kallelse%20BUN%202026-11-30.pdf",
+  "titel": "Kallelse BUN 2026-11-30.pdf\nPdf, 294.1 kB, öppnas i nytt fönster.",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "7527562ea5c93896ca8933ed33887e5216d7f1454d19555798e45d3b8ed4e51d",
+  "sökning": 3,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 21,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 8,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "skattades avvikelsen uppgå till - 7 640 tkr mot budget. Förändringen beror bland annat på lägre personalkostnader, lägre kostnader för skolskjuts, tillkommande statsbidrag samt budgetkompensation från kvarvarande lönepott på finansen. Beslutsunderlag • Tjänsteskrivelse - Ekonomisk uppföljning oktober 2026 daterad 23 novemb",
+    "belopp_nara": true
+   },
+   {
+    "sida": 12,
+    "ord": "undervisningstid",
+    "reform": false,
+    "utdrag": "12(20) 11 - Återrapport av åtgärder efter Föredragande Katarina Holmsten uppföljning av garanterad undervisningstid efter läsåret 2025/2026 BUN 2026-27 Ärendebeskrivning Vid barn- och utbildningsnämndens sammanträde 24 augusti 2026 gjordes uppföljning av den garanterade un",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 5
+ },
+ {
   "url": "https://www.laxa.se/download/18.4b04814f1a1c915a4fe489b8/1795086811894/Protokoll%20KF%202026-11-18.pdf",
   "titel": "Protokoll KF 2026-11-18.pdf\nPdf, 1.1 MB, öppnas i nytt fönster.",
   "typ": "pdf",

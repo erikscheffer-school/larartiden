@@ -1,5 +1,386 @@
 [
  {
+  "url": "https://www.boras.se/download/18.9e17b7b1a1f852557c4d32b/1795601761999/Fullm%C3%A4ktigeskrivelse%20Budget%202027.pdf",
+  "titel": "Fullmäktigeskrivelse Budget 2027.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "25e0eb9d134955d2c4e32109319d22bedc7653ae6b4861335659af4db4cfa182",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 5,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 2,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "uppgående till högst 7 000 000 kr till särskilda lönesatsningar.  att bemyndiga Kommunstyrelsen att besluta om fördelning av statsbidrag avseende maxtaxa inom barnomsorgen till Förskolenämnden och Grundskolenämnden.  att flytta ansvaret för de öppna mötesplatser",
+    "belopp_nara": true
+   }
+  ],
+  "antal_träffar": 1
+ },
+ {
+  "url": "https://www.boras.se/download/18.9e17b7b1a1f852557c4d32a/1795601761839/BUDGET%202027%20till%20KS%2030%20nov.pdf",
+  "titel": "BUDGET 2027 till KS 30 nov.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "56eaf29f0ca4fb45929280b46700e72c45a44f7d04d1dfc41af8f0a47b77aaf2",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 79,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 58,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "ilket innebär att nämndens ram minskas med motsvarande 1 %, 9,7 mnkr för att hanteras i en central buffert. Förskolenämnden erhåller ett flertal olika riktade statsbidrag som inte ingår i nämndens tilldelade kommunbidrag. Investeringar Övriga inventarier Förskolor inventarier 1,0 mnkr Ospecificerade inventarier årligt anslag",
+    "belopp_nara": true
+   },
+   {
+    "sida": 60,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "et innebär att nämndens ram minskas med motsvarande 1 %, 20,6 mnkr för att hanteras i en central buffert. Grundskolenämnden erhåller ett flertal olika riktade statsbidrag som inte ingår i nämndens tilldelade kommunbidrag. Investeringar Tummarpskolan, om- och tillbyggnad Projektet innefattar en om- och tillbyggnation för total",
+    "belopp_nara": true
+   },
+   {
+    "sida": 76,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "ing av avsatta medel uppgående till högst 7 000 000 kr till särskilda lönesatsningar. • att bemyndiga Kommunstyrelsen att besluta om fördelning av statsbidrag avseende maxtaxa inom barnomsorgen till Förskolenämnden och Grundskolenämnden. • att flytta ansvaret för de öppna mötesplatserna samt tillhörande",
+    "belopp_nara": true
+   }
+  ],
+  "antal_träffar": 3
+ },
+ {
+  "url": "https://www.boras.se/download/18.9e17b7b1a1f852557c4d329/1795601761813/Beslutsf%C3%B6rslag%20Budget%202027%20Bor%C3%A5s%20Stad.pdf",
+  "titel": "Beslutsförslag Budget 2027 Borås Stad.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "5a06babe988ed7697a4a3d9906b3acec000e8f3225106d276816584653dc5978",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 4,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 2,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "ördelning av avsatta medel uppgående till högst 7 000 000 kr till särskilda lönesatsningar.  att bemyndiga Kommunstyrelsen att besluta om fördelning av statsbidrag avseende maxtaxa inom barnomsorgen till Förskolenämnden och Grundskolenämnden.  att flytta ansvaret för de öppna mötesplatserna samt tillhörande budget",
+    "belopp_nara": true
+   }
+  ],
+  "antal_träffar": 1
+ },
+ {
+  "url": "https://www.boras.se/download/18.632bc0131a217e5ea16af10/1795763938638/E3%20Socialdemokraternas%20alternativa%20budgetf%C3%B6rslag%202027.pdf",
+  "titel": "E3 Socialdemokraternas alternativa budgetförslag 2027.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "ca50fe0e50df14867c138bbbb2004743f83d3e9b511cb1c3ceb9467b00b30def",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 79,
+  "nämner_reformen": true,
+  "ord": [
+   "tid för undervisningsuppdraget"
+  ],
+  "belopp_nära_träff": true,
+  "träffar": [
+   {
+    "sida": 61,
+    "ord": "tid för undervisningsuppdraget",
+    "reform": true,
+    "utdrag": "karna samt 19,0 mnkr i volymtilldelning för merkostnad ny hyra Erikslundskolan och Tummarpskolan. Nämnden erhåller 17 mnkr för införandet av reformen \"Lärares tid för undervisningsuppdraget\". Förändrade principer för interndebitering av Koncerninköp, badavgifter, facklig tid och digitalisering samt ändrat PO pålägg är kostnadsneutralt för nämnden",
+    "belopp_nara": true
+   },
+   {
+    "sida": 59,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "uppräkningen av övriga kostnader i budget i enlighet med reglerna för internhyra. Förskolenämnden erhåller ett flertal olika riktade statsbidrag som inte ingår i nämndens tilldelade kommunbidrag. Investeringar Övriga inventarier Förskolor inventarier 1,0 mnkr Ospecificerade inventarier årligt anslag",
+    "belopp_nara": true
+   },
+   {
+    "sida": 77,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "ing av avsatta medel uppgående till högst 7 000 000 kr till särskilda lönesatsningar. • att bemyndiga Kommunstyrelsen att besluta om fördelning av statsbidrag avseende maxtaxa inom barnomsorgen till Förskolenämnden och Grundskolenämnden. • att flytta ansvaret för de öppna mötesplatserna samt tillhörande",
+    "belopp_nara": true
+   }
+  ],
+  "antal_träffar": 4
+ },
+ {
+  "url": "https://www.boras.se/download/18.632bc0131a217e5ea16bcff/1795768835161/Centerpartiet%20Bor%C3%A5s%20budget%202027%20PDF.pdf",
+  "titel": "Centerpartiet Borås budget 2027 PDF.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "3ececebf6c91f2aa38768a8f78aca3d34302b3baa137abae13baad329590cd22",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 40,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 11,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "od ekonomisk framförhållning. Prognos för 2027 Budgeten för 2027 visar ett resultat på 136 mnkr, vilket motsvarar 1,5 procent av skatteintäkter och generella statsbidrag. Resultatet ligger därmed under det finansiella målet på 2–3 procent. Budgeten innehåller prioriteringar inom förskola, grundskola och gymnasie- och vuxenutbil",
+    "belopp_nara": true
+   }
+  ],
+  "antal_träffar": 2
+ },
+ {
+  "url": "https://www.boras.se/download/18.70f311891a1f8750a1cdc7/1795601579934/Kommunstyrelsen%202026-11-30%20Handlingar.pdf",
+  "titel": "Kommunstyrelsen 2026-11-30 Handlingar.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "68fd35574dab5f6a6356727badf515054c630261a504ee5b5ec8e7ec3227de32",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 986,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 297,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "unden, efter- som det i dag är en frivillig skolform. Utredningen förordar i stället 27 Lagen trädde i kraft den 1 juli 2025. 28 Förordning (2024:158) om statsbidrag till kommuner för insatser som avser barn som löper risk att begå brott i miljöer kopplade till organiserad brottslighet. År 2024 fördelades totalt 76 miljoner",
+    "belopp_nara": true
+   },
+   {
+    "sida": 603,
+    "ord": "lärartäthet",
+    "reform": false,
+    "utdrag": ":53 Sammantagen bedömning av orsaker, konsekvenser, förekomst och omfattning av skolmiljön till exempel i termer av bland annat behöriga lärare och lärartäthet. Språklig integration I likhet med delmålet om utbildning handlar delmålet om språklig in- tegration om att utrikes födda, samt flickor och pojkar med utlän",
+    "belopp_nara": false
+   },
+   {
+    "sida": 654,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "skäl (Skolinspektionen 2026a). När det gäller uppsökande arbete inom vuxenutbildningen har det bland annat framkommit önske- mål om statsbidrag för rekryterande insatser, något som tidigare funnits, samt någon form av nationell marknadsföring (Skolverket 2024b).",
+    "belopp_nara": false
+   },
+   {
+    "sida": 670,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "till och med 2028. En uppföljning visar att 228 av de 290 kommunala skolhuvudmännen, men endast en enskild huvudman, tog del av statsbidraget under minst ett år under perioden 2023–2025 (Skol- verket och Socialstyrelsen 2025). Uppföljningen visar också att det sällan förek",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 5
+ },
+ {
+  "url": "https://www.boras.se/download/18.9e17b7b1a1f852557c4d32e/1795601762153/Taxor%20o%20avgifter%202027%20KS%2020261116.pdf",
+  "titel": "Taxor o avgifter 2027 KS 20261116.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "9c56579a0ed7236ec548c282f23de4601e71454bef3880e221e959508f377c2e",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 47,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.boras.se/download/18.632bc0131a217e5ea16ba81/1795767894071/Kommunstyrelsen%202026-12-07%20Handlingar.pdf",
+  "titel": "Kommunstyrelsen 2026-12-07 Handlingar.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "d6876e46b089e6ffbe9929df91d573b63e1521b0faedfdb958f1e7142d9d35b2",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 2185,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 56,
+    "ord": "undervisningstid",
+    "reform": false,
+    "utdrag": "tet och uppföljningen har utvecklats. Trots positiv utveckling kvarstår brister när det gäller likvärdig- heten i skolornas arbetssätt och förutsättningar. Undervisningstid, frånvarohantering och ämnesutbud skiljer sig åt mellan skolorna. Här spelar tillgången till ändamålsenliga lokaler en central roll. Det finns också en skillna",
+    "belopp_nara": false
+   },
+   {
+    "sida": 213,
+    "ord": "undervisningstid",
+    "reform": false,
+    "utdrag": "ska, med utgångspunkt i Skolinspektionens gransk- ning Skola inom statlig tvångsvård2 analysera och föreslå åtgärder för att stärka likvärdigheten, säkerställa undervisningstiden, ytter- ligare höja utbildningens kvalitet och skapa kontinuitet i elevernas skolgång. Utredningen ska analysera och föreslå åtgärder för att säkerställa en",
+    "belopp_nara": false
+   },
+   {
+    "sida": 389,
+    "ord": "undervisningstid",
+    "reform": false,
+    "utdrag": "gare inspektio- ner 2015 och 2016. Satsningar på skolan hade gjorts och utbildningen hade utvecklats. Flera områden som rör skolverksamhetens status, elevernas undervisningstid och frånvaro bedömdes dock vara områ- den som behövde fortsatt prioritet.95 Skolinspektionens sammanfattning av granskningen visade att: – Förbättringar ha",
+    "belopp_nara": false
+   },
+   {
+    "sida": 390,
+    "ord": "undervisningstid",
+    "reform": false,
+    "utdrag": "tatliga barn- och ungdomsvården SOU 2026:52 – Varierande förväntningar på elevernas förmåga till utbildning. Undervisningstiden varierade för eleverna. Det fanns också varia- tioner i hur undervisningstid beräknas, det vill säga hur lång en undervisningst",
+    "belopp_nara": false
+   },
+   {
+    "sida": 762,
+    "ord": "undervisningstid",
+    "reform": false,
+    "utdrag": "ska, med utgångspunkt i Skolinspektionens granskning Skola inom statlig tvångsvård, analysera och föreslå åtgärder för att stärka lik- värdigheten, säkerställa undervisningstiden, ytterligare höja utbild- ningens kvalitet och skapa kontinuitet i elevernas skolgång. Vi ska även analysera och föreslå åtgärder för att säkerställa en defi",
+    "belopp_nara": false
+   },
+   {
+    "sida": 770,
+    "ord": "undervisningstid",
+    "reform": false,
+    "utdrag": "särskilda ungdomshem hade förbättrats sedan tidigare inspektioner men att allvarliga brister kvarstod. 11 Skolorna inom SiS var inte likvärdiga när det gällde undervisningstid, grad av frånvaro eller ämnesutbud. Flickor hade särskilt hög frånvaro. Samverkan mellan skola och av- delningar var bristande inom många institutioner och rut",
+    "belopp_nara": false
+   },
+   {
+    "sida": 773,
+    "ord": "undervisningstid",
+    "reform": false,
+    "utdrag": "ndervisning i modersmål och studiehandledning som inte kan ordnas på annat sätt bedrivs på samtliga särskilda ungdomshem. Undervisningstid Enligt SiS är samtliga skolpliktiga barn som är placerade i särskilda ungdomshem inskrivna i skolan. För barn och unga som inte omfat-",
+    "belopp_nara": false
+   },
+   {
+    "sida": 774,
+    "ord": "undervisningstid",
+    "reform": false,
+    "utdrag": "llan flickor och pojkar har minskat de senaste åren. På gymnasienivå skiljer också en timme (13 timmar respektive med 14 timmar). Generellt har den schemalagda undervisningstiden för flickor ökat under de senaste fyra läsåren.21 För att säkerställa en obruten skolgång ska en elev, utifrån indi- viduella behov, under terminstid int",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 21
+ },
+ {
+  "url": "https://www.boras.se/download/18.632bc0131a217e5ea16899/1795701682013/KF%20Avs%202026-11-26.pdf",
+  "titel": "KF Avs 2026-11-26.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "10b3178113f4910ade4386804f4ac0748e0e8ed49ba326065eba0566dd9b82bc",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 3,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.boras.se/download/18.9e17b7b1a1f852557c3b8ce/1795513993109/Kommunstyrelsen%202026-11-16%20Protokoll.pdf",
+  "titel": "Kommunstyrelsen 2026-11-16 Protokoll.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "6c1e7fd2a24539a37b712856b48ab62075f288ce65af97f14716afb5617cb198",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 29,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.boras.se/download/18.9e17b7b1a1f852557c3b8cf/1795514010239/Kommunstyrelsen%202026-11-16%20Bilagor.pdf",
+  "titel": "Kommunstyrelsen 2026-11-16 Bilagor.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "355ecbc45224dd99358695fe2a837f8c5558e9a1792eae18fa2c0092c9bd2da8",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 10,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.boras.se/download/18.9e17b7b1a1f852557c4d32f/1795601762199/Utredning%20ansvar%20f%C3%B6r%20V%C3%A5rd-%20och%20%C3%A4ldren%C3%A4mndens%20%C3%B6ppna%20m%C3%B6tesplatser.pdf",
+  "titel": "Utredning ansvar för Vård- och äldrenämndens öppna mötesplatser.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "deb93f49306a73204d141a80efce4e4136c5bab6cf0ef89602f975fb1f4fa439",
+  "sökning": 7,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 84,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0,
+  "anmärkning": "Ingen text i PDF:en, troligen inskannad. Behöver OCR (OCRmyPDF -l swe)."
+ },
+ {
+  "url": "https://www.boras.se/download/18.63b6aab119fbaff7c1d96bd8/1786524224806/Servicen%C3%A4mndens%20sammantr%C3%A4de%20%202026-08-18%20Kallelse%20samt%20handlingar.pdf",
+  "titel": "Servicenämndens sammanträde 2026-08-18 Kallelse samt handlingar.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "0c9167af9fd92e94c606f21ce9b7252bf12d15d07a29778325444fa14fd8891c",
+  "sökning": 3,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 193,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.boras.se/download/18.3c85f62e1948a628fd32b8ae/1737732363373/Servicen%C3%A4mnden%202025-01-21%20Protokoll.pdf",
+  "titel": "Servicenämnden 2025-01-21 Protokoll.pdf\nPdf, 254.9 kB.",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "4be050655441d56363e7aa66cd0f3fdcd8f1b897d187397cb6315f270d5174af",
+  "sökning": 3,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 13,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://www.boras.se/download/18.550cad941a1c497fdac54dd4/1794818561418/BUDGET%202027%20till%20KS%2016-17%20nov.pdf",
   "titel": "BUDGET 2027 till KS 16-17 nov.pdf\nÖppnas i en ny flik",
   "typ": "pdf",

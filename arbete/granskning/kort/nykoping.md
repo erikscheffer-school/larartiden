@@ -2,9 +2,9 @@
 
 Webbplats: https://www.nykoping.se/
 Portal: eNämnd
-Hämtade dokument: 49, hämtfel: 0
+Hämtade dokument: 64, hämtfel: 0
 Mötessida: https://www.nykoping.se/kommun--politik/politik-och-demokrati/kommunstyrelsen/kommunstyrelsen---tidigare-protokoll-och-kallelser/
-KF-möten: 2026-10-05, 2026-10-06, 2026-10-13, 2026-10-15, 2026-10-20, 2026-10-21, 2026-11-04, 2026-11-10, 2026-11-12, 2026-11-13, 2026-11-18, 2026-11-19; KS-möten: 2026-10-06, 2026-10-13, 2026-10-19, 2026-10-20, 2026-10-21, 2026-10-23, 2026-11-02, 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-18, 2026-11-19
+KF-möten: 2026-10-15, 2026-10-20, 2026-10-21, 2026-11-04, 2026-11-10, 2026-11-12, 2026-11-13, 2026-11-18, 2026-11-19, 2026-11-24, 2026-11-25, 2026-11-26; KS-möten: 2026-10-20, 2026-10-21, 2026-10-23, 2026-11-02, 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-18, 2026-11-19, 2026-11-24, 2026-11-25, 2026-11-26
 Nuvarande sammanfattning: Budget 2027 hittades inte. Varken Budget 2026 med flerårsplan 2027–2028 (KF 2025-10-14) eller BUN:s mål och budget 2026 (BUN 2026-06-03) nämner reglerad undervisningstid.
 Luckor: OMKÖRNING R02: 3 webbsökningar gjordes. Budget 2027 hittades inte. Nyköping beslutar normalt i oktober (2025-10-14, 2024-10-08), men datumet 2026 är inte verifierat. BUN:s underlag för 2027 hittades inte.
 
@@ -128,64 +128,67 @@ Samordningsförbundet Sörmland
 
 - Inga reformord i hela texten (2 sidor).
 
-### Kommunstyrelsen 2026 2026-08-24 – KF 2. Hemställan om budget för Samordningsförbundet Sörmland 2027 – Tjänsteskrivelse Hemställan om budget för Samordningsförbu
+### Kommunstyrelsen 2026 2026-11-30 – KF 1. Budget 2027 med flerårsplan för 2028 - 2029 – Budget 2027 med flerårsplan för 2028 - 2029
 
-https://docs.netpublicator.com/api/public/r25731201/document/cdeb37cd9b77b205f812-acef-4f2e-8b56-7f521521d73a?hash=f3e23853c6e6363-033bd19559fa4501239-335d2c9cff3a8811260-c81432f017609127130-d952c0e1c31f9127199
+https://docs.netpublicator.com/api/public/r25731201/document/f127eebabe3a614f6a0e-8b81-4fb7-b9ec-dfc6979c9f7a?hash=f3e23853c6e6363-033bd19559fa4501239-335d2c9cff3a8811260-338e78f03bcb8811413-4fa6c9fa5e049127352
 
-Sidor: 3. Budget 2027 enligt titeln: oklart.
+Sidor: 4. Budget 2027 enligt titeln: ja.
 
 **Förstasidorna**
 
 ```
-Politisk beredning och samordning Tjänsteskrivelse Dnr KK26/174
-2026-08-07
+Ekonomi Tjänsteskrivelse Dnr KK26/458
+2026-11-12
 Kommunfullmäktige
-Hemställan om budget för Samordningsförbundet
-Sörmland 2027
+Budget 2027 med flerårsplan för 2028 – 2029
 Bakgrund
-Samordningsförbundet RAR i Sörmland är inrättat med stöd av lagen
-(2003:1210) om finansiell samordning av rehabiliteringsinsatser. Förbundet
-består av Arbetsförmedlingen, Försäkringskassan, Region Sörmland samt
-kommunerna Eskilstuna, Flen, Gnesta, Katrineholm, Nyköping, Oxelösund,
-Strängnäs, Trosa och Vingåker. Förbundets uppdrag är att utveckla och stödja
-samverkan mellan medlemmarna samt finansiera samordnade
-rehabiliteringsinsatser med individens arbetsförmåga i fokus.
-Den 26 mars 2026 hölls ett medlemsmöte där förbundets verksamhet, ekonomi
-och framtida inriktning presenterades och diskuterades. Därefter har hemställan
-om budget skickats till respektive medlem. Förbundsstyrelsen fastställer
-budgeten för nästkommande kalenderår senast den 30 november.
+Förslag till budget 2027 och flerårsplan 2028–2029 anger fördelning av ramar till
+kommunens verksamheter. I budgetförslaget finns medräknade kompensationer
+för löneökningar och inflation, enligt gällande prognoser. Förslag till budget 2027
+och plan för 2027 – 2028 lämnas som bilaga till tjänsteskrivelse.
+Den totala budgetramen för 2027 uppgår till 4 836,3 miljoner kronor och årets
+budgeterat resultat beräknas uppgå till 97,1 miljoner kronor vilket motsvarar två
+procent av skatter och generella statsbidrag. Den totala förändringen i ramarna
+från 2026 till 2027 uppgår till 188,5 miljoner kronor. Uppföljning av budget görs
+löpande under året som en del av planering -och uppföljningsprocess.
 Prövning av barnets bästa enligt barnkonventionen
 Ärendet berör eller påverkar inte barn direkt eller indirekt så att det i enlighet med
-barnkonventionen inte funnits skäl att genomföra en prövning av barnets bästa.
-Förslag
-Samordningsförbundet har tilldelats 10,2 mkr från staten vilket skulle resultera i
-en budget på 20,4 mkr. Region Sörmland och länets kommuner har de senaste
-11 åren valt att inte matcha statens fulla tilldelning. Därför föreslår
-samordningsförbundet att budgeten för 2027 ska uppgå till 16 mkr och hemställer
-att respektive fullmäktige eller motsvarande fastställer budget 2027.
-Budgeten för 2027 ligger på samma nivå som 2024, 2025 och 2026. Nyköpings
-kommuns del av budgeten för 2027 uppgår till 765 407 kr. Hemställan om budget
-2027 för Samordningsförbundet Sörmland lämnas som bilaga till
-tjänsteskrivelsen.
+barnkonventionen funnits skäl att genomföra en prövning av barnets bästa.
+Förslag till beslut
+Kommunfullmäktige beslutar
+1) att skattesatsen är oförändrad 21,42 procent, enligt tidigare beslut KK26/338,
+2) att godkänna förslaget till budget 2027 med flerårsplan 2028–2029, enligt
+bilaga till tjänsteskrivelse,
+3) att resultatet före exploateringsresultatet i kommunen ska vara minst 2,0
+procent av skatter och generella statsbidrag för år 2027 samt 3,2 procent per
+år för åren 2028–2029,
+4) att verksamhetens totala nettokostnader årligen inte ökar mer än
+skatteintäkter, generella statsbidrag och bidraget från utjämningssystemet
+under perioden 2027–2029,
+5) att självfinansieringsgraden av investeringar för skattekollektivet ska vara
+minst 86 procent under perioden 2027–2031,
 ```
 
 **Rader om budget och 2027**
 
-- s. 1: samordningsförbundet att budgeten för 2027 ska uppgå till 16 mkr och hemställer
-- s. 1: att respektive fullmäktige eller motsvarande fastställer budget 2027.
-- s. 1: Budgeten för 2027 ligger på samma nivå som 2024, 2025 och 2026. Nyköpings
-- s. 1: kommuns del av budgeten för 2027 uppgår till 765 407 kr. Hemställan om budget
-- s. 2: 1) att godkänna budget 2027 för Samordningsförbundets RAR i Sörmland,
-- s. 2: kommande budgetprocess för 2027, samt
+- s. 1: Budget 2027 med flerårsplan för 2028 – 2029
+- s. 1: Förslag till budget 2027 och flerårsplan 2028–2029 anger fördelning av ramar till
+- s. 1: för löneökningar och inflation, enligt gällande prognoser. Förslag till budget 2027
+- s. 1: Den totala budgetramen för 2027 uppgår till 4 836,3 miljoner kronor och årets
+- s. 1: från 2026 till 2027 uppgår till 188,5 miljoner kronor. Uppföljning av budget görs
+- s. 1: 2) att godkänna förslaget till budget 2027 med flerårsplan 2028–2029, enligt
 
 **Beslut och förslag**
 
-- s. 1: att respektive fullmäktige eller motsvarande fastställer budget 2027.
-- s. 2: 1) att godkänna budget 2027 för Samordningsförbundets RAR i Sörmland,
+- s. 1: Förslag till budget 2027 och flerårsplan 2028–2029 anger fördelning av ramar till
+- s. 1: för löneökningar och inflation, enligt gällande prognoser. Förslag till budget 2027
+- s. 1: 2) att godkänna förslaget till budget 2027 med flerårsplan 2028–2029, enligt
+- s. 2: 9) att besluta om investeringsram för åren 2027–2031,
+- s. 2: 13) att kommunstyrelsen under år 2027 har rätt att omsätta lån som förfaller till
 
 **Skola och utbildning (rader med belopp)**
 
 
 **Reformorden**
 
-- Inga reformord i hela texten (3 sidor).
+- Inga reformord i hela texten (4 sidor).

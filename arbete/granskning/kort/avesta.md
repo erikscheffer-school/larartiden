@@ -2,7 +2,7 @@
 
 Webbplats: https://www.avesta.se/
 Portal: ingen känd
-Hämtade dokument: 74, hämtfel: 2
+Hämtade dokument: 86, hämtfel: 3
 Mötessida: https://www.avesta.se/kommun-demokrati/handlingar-protokoll/protokoll/KS/
 KF-möten: 2026-01-15, 2026-02-09, 2026-03-23, 2026-04-27, 2026-05-25, 2026-06-15, 2026-09-21, 2026-10-19, 2026-10-21, 2026-10-23, 2026-11-09, 2026-11-12; KS-möten: 2026-05-18, 2026-06-01, 2026-06-22, 2026-08-24, 2026-09-07, 2026-09-22, 2026-09-30, 2026-10-05, 2026-10-26, 2026-10-28, 2026-11-16, 2026-11-20
 Nuvarande sammanfattning: Kommunstyrelsen behandlade S+C:s förslag till Budget 2027 med plan 2028–2029 den 2026-06-01 (§ 105) och föreslog att KF bifaller det. M, KD och SD deltog inte i beslutet. Protokollet nämner inte undervisningstid, och själva budgetdokumentet för 2027 hittades inte.
@@ -142,66 +142,69 @@ Sida
 
 - Inga reformord i hela texten (274 sidor).
 
-### 2026-01-12 2026-02-23 2026-03-30
+### Kallelse med handlingar Tid 13:15 Plats: S-rum bildning
 
-https://www.avesta.se/globalassets/for-alla-sidor/kommun-och-demokrati/moten-handlingar-och-protokoll/protokoll/ks-au/2026/kommunstyrelsens-arbetsutskott-2026-02-23.pdf
+https://www.avesta.se/globalassets/for-alla-sidor/kommun-och-demokrati/moten-handlingar-och-protokoll/kallelser-och-handlingar/bsau/handlingar-bsau-2026-11-25.pdf
 
-Sidor: 25. Budget 2027 enligt titeln: oklart.
+Sidor: 42. Budget 2027 enligt titeln: oklart.
 
 **Förstasidorna**
 
 ```
 Sida
-Kommunstyrelsens arbetsutskott SAMMANTRÄDESPROTOKOLL 1(24)
-Sammanträdesdatum
-2026-02-23
-Plats och tid Stadshuset Visenten, måndagen den 23 februari 2026 kl. 13:15 -16:04
-Beslutande Blerta Krenzi (S), Ordförande
-Patrik Sundin (S), Vice ordförande
-Gunilla Berglund (C)
-Johan Thomasson (M)
-Johannes Kotschy (M)
-Övriga närvarande Björn Hansson, tf. kommundirektör
-Beatriz Nyberg, kommunsekreterare
-Daniel Vikström, ekonomichef
-Marika Lyman, administrativ chef § 17
-Jessica Eriksson, HR chef §17
-Erica Hallgren, Kommunikationsstrateg § 17
-Justerare Johannes Kotschy (M) ersättare Gunilla Berglund (C)
-Justeringens plats och tid Digital justering, torsdagen den 26 februari kl. 12:00
-Protokollet justeras med digital signering och saknar därför namnunderskrifter
-Sekreterare Beatriz Nyberg Paragrafer § 17-33
-Ordförande Blerta Krenzi
-Justerare Johannes Kotschy
-ANSLAG
-Sammanträde Kommunstyrelsens arbetsutskott
-Datum 2026-02-23
-Anslag sätts upp 2026-02-27 Anslag tas ner 2026-03-21
-Protokollets förvaring
-Digital förvaring
-Elektronisk signatur Utdragsbestyragande
+KALLELSE/FÖREDRAGNINGSLISTA 1(2)
+Datum
+2026-11-19
+Styrelse: Bildningsstyrelsens arbetsutskott
+Plats: S-rum bildning
+Tid: onsdagen den 25 november 2026 kl.13:15
+Val av justerare samt plats och tid för justering
+Johannes Kotschy (M) med Katarina Andersson (M) som ersättare
+Digital justering fredag 27 november kl 12:00 senast
+Ärende
+1. Synpunkt - Medborgarförslag om att handikappanpassa hundvallen i Avesta
+2. Beslut - Kenth Lindströms medborgarförslag om att möjliggöra etablering för fryshuset
+3. Beslut - Alice Anderssons medborgarförslag om fler bussar till och från Åvestadalsskolan
+4. Beslut - Ellinor Mosebys medborgarförslag om nyttjande av kompostpåsar istället för plastpåsar för
+smutsiga kläder m m som skickas hem från förskolor
+5. Beslut - Jessica Gustavssons medborgarförslag om Musik på Holmen
+6. Minskade öppettider Avesta Bibliotek
+7. Styrelseplan
 Sida
+2(2)
+Ärende
+8. Ramflytt
+9. Budgetanpassning 2027
+10. Övrigt
+Mikael Westberg Anna Kastberg
+ordförande nämndsekreterare
 ```
 
 **Rader om budget och 2027**
 
-- s. 3: Vidare lämnas en redovisning av löneanalysen inför budget 2027. Analysen ger
+- s. 2: 9. Budgetanpassning 2027
+- s. 29: BS går in i budgetåret 2027 med budget i balans. Det finns dock vissa osäkerhetsfaktorer som kan
+- s. 38: Budget 2027 Budget 2028 Budget 2029
+- s. 38: Budget 2027 Budget 2028 Budget 2029
 
 **Beslut och förslag**
 
-- s. 22: - Kommunstyrelsens arbetsutskott 27 oktober 2027, § 131.
+- s. 31: inneburit att förskolan släpper två lokaler under 2027, modulen Äventyret, efter tidigare beslut,
+- s. 41: - Godkänna bildningschefens förslag till ny ”Styrelseplan för 2027 med utblick 2028-2029”.
 
 **Skola och utbildning (rader med belopp)**
 
-- s. 22: - Bildningsstyrelsens arbetsutskott 26 november 2025, § 65.
-- s. 22: - Yttrande bildningsstyrelsen inkom 17 december 2025
-- s. 23: - Bildningsstyrelsens arbetsutskott den 21 januari 2026
-- s. 23: - Yttrande bildningsstyrelsen inkom 24 januari 2026
+- s. 18: traditionella plastpåsar. För en större förskole- - Plastpåse: 15 öre styck
+- s. 30: Projektet 100% källsortering pågår på pilotskolan i Horndal och ett par förskolor. Projektet syftar
+- s. 30: till att bildningsstyrelsens samtliga verksamheter ska sortera avfallet till 100% efter projekttidens
+- s. 31: inneburit att förskolan släpper två lokaler under 2027, modulen Äventyret, efter tidigare beslut,
+- s. 31: Från läsåret 2025/2026 inledde grundskolan en omfattande lässatsning som inbegriper dels en
+- s. 31: Skolsociala teamet startade upp under läsåret 25/26 och utökas under 2027 med ytterligare två
+- s. 31: Under 2027 kommer grundskolan arbeta för att Kulturskolan ska vara en aktiv aktör i skolan och
+- s. 31: Grundskolan kommer under 2027 att genomföra en genomlysning under av grundskolans
+- s. 32: Sedan hösten 2026 är den nya Corneliusskolan igång och numer genomför vuxenutbildningen
+- s. 38: Utbildning 2 000 tkr 1 200 tkr
 
 **Reformorden**
 
-- s. 2: …ssons medborgarförslag om att kommunen ska bygga två "dirt jump" mountainbikebanor ........................................................ 22 § 32 Granskning av kompetensförsörjning och garanterad undervisningstid .............................................................................23 § 33 Extra ärenden - Landsbygdsprogram ............................................. 24 Elektronisk sig…
-- s. 23: …L 23(24) Sammanträdesdatum 2026-02-23 § 32 Granskning av kompetensförsörjning och garanterad undervisningstid Dnr 2025-000420007 Sammanfattning Rapporten har på Avesta kommuns revisorers begäran utförts av Azets och redovisades till kommunfullmäktige i december 2025. Kommunfullmäktige har begärt ett yttrande från bildningsstyr…
-- s. 23: …kilt ämneslärartjänster i några ämnen på högstadiet. Förvaltningen har ingen annan uppfattning än att det är av godo med en större andel lärare med legitimation på gymnasieskolans yrkesprogram. Uppföljning av garanterad undervisningstid kan redovisas i kvalitetsuppföljningssystemet Stratsys. Grundskolan behöver se över om rapporteringen till SCB görs på rätt sätt. Förslag till beslut Kommunstyrelsen föreslår kommunfullmäktige att anta bildningsstyrel…
-- s. 23: …rteringen till SCB görs på rätt sätt. Förslag till beslut Kommunstyrelsen föreslår kommunfullmäktige att anta bildningsstyrelsens yttrande. Beredning/behandling - Granskning av kompetensförsörjning och garanterad undervisningstid inkom 18 november 2025. - Missiv - Granskning av kompetensförsörjning och garanterad undervisningstid inkom 18 november 2025. - Bildningsstyrelsens arbetsutskott den 21 januari 2026…
-- s. 23: …ens yttrande. Beredning/behandling - Granskning av kompetensförsörjning och garanterad undervisningstid inkom 18 november 2025. - Missiv - Granskning av kompetensförsörjning och garanterad undervisningstid inkom 18 november 2025. - Bildningsstyrelsens arbetsutskott den 21 januari 2026 - Yttrande bildningsstyrelsen inkom 24 januari 2026 - Tjänsteskrivelse – kommunkansliet 17 februari 2026 Kommunsty…
+- s. 36: …ättal 15%, 30%, 50% Gymnasieelever med examen inom 4 år, ska öka Analysparameter 2026 2027 2028 Andel i procent Förskollärartäthet, antal barn/lärare med förskollärarlegitimation, kommunal regi. Ska minska Analysparameter 2026 2027 2028 Andel i procent…

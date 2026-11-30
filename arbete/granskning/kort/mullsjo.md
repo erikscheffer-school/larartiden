@@ -4,7 +4,7 @@ Webbplats: https://www.mullsjo.se/
 Portal: ingen känd
 Hämtade dokument: 10, hämtfel: 0
 Mötessida: https://www.mullsjo.se/arkiv/anslagstavla?start=20260101-00000000-AM&end=20261231-235959999-PM
-KF-möten: 2026-04-21, 2026-04-22, 2026-04-28, 2026-05-06, 2026-05-21, 2026-06-16, 2026-10-20, 2026-10-27, 2026-11-10, 2026-11-17, 2026-11-18, 2026-12-02; KS-möten: 2026-09-09, 2026-09-15, 2026-09-23, 2026-09-29, 2026-10-07, 2026-10-21, 2026-10-22, 2026-10-27, 2026-11-04, 2026-11-09, 2026-11-18, 2026-12-01
+KF-möten: 2026-04-28, 2026-05-06, 2026-05-21, 2026-06-16, 2026-10-20, 2026-10-27, 2026-11-10, 2026-11-17, 2026-11-18, 2026-11-24, 2026-12-02, 2026-12-16; KS-möten: 2026-09-29, 2026-10-07, 2026-10-21, 2026-10-22, 2026-10-27, 2026-11-04, 2026-11-09, 2026-11-17, 2026-11-18, 2026-11-23, 2026-12-01, 2026-12-15
 Nuvarande sammanfattning: Bara Strategisk plan 2026–2029 med budget 2026 granskades. Den nämner inte reformen. BUN:s planram för 2027 är -256,4 mnkr, och fler medel ska fördelas i "budgetprocessen 2027-2029". Inga budgethandlingar för 2027 från 2026 hittades.
 Luckor: Strategisk plan 2027–2030, KF:s beslutsdatum för budget 2027 och BUN:s underlag hittades inte på tre sökningar. Kommunens budgetsida och mötesportal dök inte upp i sökresultaten, så de är inte granskade. Strategisk plan 2026–2029 anger inget beslutsdatum.
 

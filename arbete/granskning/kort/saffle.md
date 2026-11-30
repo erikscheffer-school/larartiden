@@ -2,9 +2,9 @@
 
 Webbplats: https://www.saffle.se/
 Portal: ingen känd
-Hämtade dokument: 75, hämtfel: 0
+Hämtade dokument: 80, hämtfel: 0
 Mötessida: https://saffle.se/kommun-och-politik/moten-handlingar-protokoll/kallelser-handlingar-och-protokoll.html
-KF-möten: 2026-02-02, 2026-03-16, 2026-04-27, 2026-06-01, 2026-06-11, 2026-06-15, 2026-09-07, 2026-10-05, 2026-10-26, 2026-10-29, 2026-11-03, 2026-11-09; KS-möten: 2026-03-30, 2026-04-13, 2026-05-07, 2026-05-18, 2026-05-20, 2026-05-21, 2026-06-01, 2026-06-11, 2026-06-30, 2026-08-24, 2026-10-26, 2026-11-23
+KF-möten: 2026-03-16, 2026-04-27, 2026-06-01, 2026-06-11, 2026-06-15, 2026-09-07, 2026-10-05, 2026-10-26, 2026-10-29, 2026-11-03, 2026-11-09, 2026-11-30; KS-möten: 2026-03-30, 2026-04-13, 2026-05-07, 2026-05-18, 2026-05-20, 2026-05-21, 2026-06-01, 2026-06-11, 2026-06-30, 2026-08-24, 2026-10-26, 2026-11-23
 Nuvarande sammanfattning: Tre nya sökningar gav inga budgethandlingar för 2027 eller 2026 från saffle.se. Säffle-Tidningen har skrivit om styrets prioriteringar i nya budgeten, men artikeln blockerades (robots).
 Luckor: Budgetdokument 2027, KF-datum och BUN-underlag har inte hittats. Kommunens webbplats saffle.se dök inte upp i några sökresultat. Artikeln https://www.saffletidningen.se/nyheter/sa-vill-styret-i-saffle-prioritera-i-nya-budgeten kunde inte hämtas (robots). Sökkvoten (3) är förbrukad. Den automatiska hämtningen 2026-11-07 hittade reformorden i budget 2023, men det är ingen budgethandling för 2027 med ramar, belopp eller förslag.
 

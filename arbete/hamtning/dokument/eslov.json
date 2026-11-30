@@ -1,5 +1,37 @@
 [
  {
+  "url": "http://eslov.se/wp-content/uploads/kallelse-till-kommunstyrelsens-sammantrade-2026-11-30_till-hemsidan.pdf",
+  "titel": "Kommunstyrelsens kallelser och protokoll — Eslövs kommun –",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "56dd438d33953663aabf0283aece4dca1f9e3cf3ff36e1d12d13d0e018a1b92c",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 310,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "http://eslov.se/wp-content/uploads/ksaus-protokoll-for-anslag-2026-11-24.pdf",
+  "titel": "Kommunstyrelsens arbetsutskotts protokoll 2026-11-24 — Eslövs kommun – Kommunstyrelsens arbetsutskotts protokoll 2026-11-24 Protokoll Protokoll",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "e071ec9eef63fdef8fd8c9894340479491376c819d73c41c4c94c8b618140cf0",
+  "sökning": 7,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 18,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "http://eslov.se/wp-content/uploads/kommunstyrelsens-protokoll-2026-11-03_till-hemsidan.pdf",
   "titel": "Kommunstyrelsens kallelser och protokoll — Eslövs kommun –",
   "typ": "pdf",

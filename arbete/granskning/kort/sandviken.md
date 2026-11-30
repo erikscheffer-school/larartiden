@@ -1,10 +1,10 @@
 # Sandviken (Gävleborgs län)
 
 Webbplats: https://www.sandviken.se/
-Portal: ingen känd
-Hämtade dokument: 31, hämtfel: 0
+Portal: W3D3
+Hämtade dokument: 32, hämtfel: 0
 Mötessida: https://sandviken.se/sok.15204.html?sv.url=12.1a6d682118b37d5f43817c3e&query=kallelse+kommunfullm%C3%A4ktige&100.471b0fd01574b5d924163693=Kommun+%26+politik&100.5101f02a193debe059013772=Kommunstyrelsen
-KF-möten: 2026-09-21, 2026-09-24, 2026-09-28, 2026-10-15, 2026-10-19, 2026-10-23, 2026-10-27, 2026-11-06, 2026-11-09, 2026-11-16, 2026-11-19, 2026-11-24; KS-möten: 2026-05-21, 2026-06-16, 2026-06-18, 2026-08-25, 2026-08-28, 2026-09-24, 2026-09-29, 2026-09-30, 2026-10-01, 2026-10-27, 2026-10-29, 2026-11-24
+KF-möten: 2026-09-24, 2026-09-28, 2026-10-15, 2026-10-19, 2026-10-23, 2026-10-27, 2026-11-06, 2026-11-09, 2026-11-16, 2026-11-19, 2026-11-24, 2026-11-26; KS-möten: 2026-06-16, 2026-06-18, 2026-08-25, 2026-08-28, 2026-09-24, 2026-09-29, 2026-09-30, 2026-10-01, 2026-10-27, 2026-10-29, 2026-11-24, 2026-11-26
 Nuvarande sammanfattning: Ingen kommunplan 2027 hittades. Kommunplan 2026 (rev. 2025-11-20) har plan 2027 med 1 175,1 mnkr till kunskapsnämnden, men nämner inte undervisningstid eller statsbidrag för lärare. KF-protokollet 2026-09-21 innehåller inget budgetärende för 2027.
 Luckor: Omkörningen gjorde 2 WebSearch ('kommunplan 2027', planeringsstrategi 2027). Bara kommunplan 2026 och äldre dokument hittades. Planeringsstrategi 2024 gäller översiktsplanen enligt PBL och är irrelevant. Revideringen 2025-11-20 tyder på att KF beslutar i november, så kommunplan 2027 beslutas troligen i nov 2026 (ej verifierat, inget datum hittat). Kunskapsnämndens underlag 2027 hittades inte. Remissvaret på regeringen.se gäller SOU 2021:75 och är irrelevant; inget remissvar på SOU 2025:26 hittades.
 

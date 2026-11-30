@@ -2,7 +2,7 @@
 
 Webbplats: https://www.botkyrka.se/
 Portal: ingen känd
-Hämtade dokument: 44, hämtfel: 33
+Hämtade dokument: 44, hämtfel: 48
 Mötessida: https://www.botkyrka.se/kommun-och-politik/politik-och-organisation/moten-handlingar-och-protokoll
 KF-möten: 2026-10-16; KS-möten: okända
 Nuvarande sammanfattning: Nämndernas yttranden över Mål och budget 2027–2030 gick inte att öppna. Budget 2026 nämner inte reformen.

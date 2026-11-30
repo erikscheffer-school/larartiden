@@ -2,9 +2,9 @@
 
 Webbplats: https://www.vargarda.se/
 Portal: eNämnd
-Hämtade dokument: 9, hämtfel: 0
+Hämtade dokument: 10, hämtfel: 0
 Mötessida: https://www.vargarda.se/kommun-och-demokrati/moten-handlingar-och-protokoll/moten-och-sammantradestider.html
-KF-möten: 2026-10-21, 2026-10-26, 2026-10-27, 2026-11-04, 2026-11-10; KS-möten: 2026-10-21, 2026-10-27, 2026-11-13, 2026-11-25, 2026-11-26
+KF-möten: 2026-10-21, 2026-10-26, 2026-10-27, 2026-11-04, 2026-11-09, 2026-11-10; KS-möten: 2026-10-21, 2026-10-27, 2026-11-13, 2026-11-25, 2026-11-26
 Nuvarande sammanfattning: KF hade "Budget och verksamhetsplan 2027–2029" på dagordningen 2026-11-04. Själva budgetdokumentet och nämndunderlagen hittades inte.
 Luckor: Hittade inte själva dokumentet Budget och verksamhetsplan 2027–2029, KF-protokollet eller nämndernas underlag. Det går därför inte att avgöra om reformen nämns. Hittade inget remissvar på SOU 2025:26 (regeringen.se-träffen gällde transportplan 2017).
 

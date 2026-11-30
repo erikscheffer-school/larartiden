@@ -1,8 +1,8 @@
 # Lidköping (Västra Götalands län)
 
 Webbplats: https://www.lidkoping.se/
-Portal: eNämnd
-Hämtade dokument: 30, hämtfel: 0
+Portal: Netpublicator, eNämnd
+Hämtade dokument: 45, hämtfel: 0
 Mötessida: https://lidkoping.se/kommun-och-politik/politik-och-demokrati/anslagstavla
 KF-möten: 2026-04-27, 2026-10-15, 2026-10-26, 2026-11-30; KS-möten: 2026-10-28, 2026-11-04, 2026-11-18
 Nuvarande sammanfattning: Strategisk plan och budget 2026–2028, där 2027 är planår, nämner inte reglerad undervisningstid. Den enda träffen gäller den tidigare reformen om utökad undervisningstid i lågstadiet. Strategisk plan och budget 2027–2029 hittades inte. Regeringens remissvar från Lidköping gäller SOU 2024:94 (förstärkningsundervisning), inte SOU 2025:26.
@@ -132,3 +132,59 @@ kommunikationsverksamheten, utveckling av kvalitet och effektivitet, ansvar och 
 **Reformorden**
 
 - Inga reformord i hela texten (4 sidor).
+
+### Kommunstyrelsens arbetsutskott 2026-12-02 – 24. Ansökan om driftbidrag för Formakademin i Lidköping AB 2027-2030 – 24.1 Tjänsteskrivelse Ansökan om driftbidrag 
+
+https://docs.netpublicator.com/api/public/r28002453/document/64e3c42ce8b12c9fa58d-d3ac-4f98-8de6-d91203c06a7a?hash=1a63a6055ee2350-229aa02b6a694389387-fa6ada0e169610313040-bce3915ac8fd10313103
+
+Sidor: 3. Budget 2027 enligt titeln: oklart.
+
+**Förstasidorna**
+
+```
+TJÄNSTESKRIVELSE
+2026-11-17
+Kommunstyrelsen
+Diarienummer KS 2026/789
+Ansökan om driftbidrag för Formakademin i Lidköping AB 2027-2030
+Förslag till beslut
+1. Kommunstyrelsen beslutar att bevilja Formakademin i Lidköping AB driftbidrag för åren
+2027–2030 med 1 miljon kronor för åren 2027-2030. Bidraget räknas upp med den
+indexuppräkning som kommunstyrelsen tilldelas i sin budget under tidsperioden.
+Medel anvisas inom ramen för det driftbidrag till Formakademin som finns avsatt i budgeten
+(700 tusen kronor). Medel utöver budgeterad nivå anvisas ur kommunstyrelsens ordinarie
+budget.
+2. Kommunstyrelsen beslutar att Formakademin i Lidköping AB ska informera
+kommunstyrelsen om väsentliga förändringar av verksamhetens omfattning eller andra
+omständigheter som påverkar de ekonomiska förutsättningarna att bedriva
+utbildningsverksamhet i enlighet med ansökan.
+Sammanfattning
+Formakademin i Lidköping AB ansöker om ett årligt driftbidrag på 1 miljon kronor för åren
+2027–2030, med den indexuppräkning som kommunen tillämpar i sin budget. Kommunstyrelsen
+beviljade för åren 2025–2026 ett bidrag på 700 tusen kronor per år.
+Formakademin är en av de verksamheter som förvaltar Lidköpings kulturarv som porslinsstad
+och är av stor betydelse för kommunens identitet och platsvarumärke. Styrelsen föreslår att
+ansökan beviljas i sin helhet, vilket innebär ett bidrag på 1 miljon kronor år 2027 med en årlig
+indexuppräkning som motsvarar den uppräkning Kommunstyrelsen får till och med år 2030. Det
+är en utökning med 300 tusen kronor per år plus indexuppräkning jämfört med nuvarande nivå.
+Ekonomiska konsekvenser
+Bidraget ryms inom ordinarie budget.
+Beslutsunderlag
+Tjänsteskrivelse Ansökan om driftbidrag för Formakademin i Lidköping AB 2027–2030
+Ansökan om driftbidrag för Formakademin i Lidköping AB 2027–2030
+```
+
+**Rader om budget och 2027**
+
+- s. 1: 2027–2030, med den indexuppräkning som kommunen tillämpar i sin budget. Kommunstyrelsen
+
+**Beslut och förslag**
+
+- s. 1: 2027–2030, med den indexuppräkning som kommunen tillämpar i sin budget. Kommunstyrelsen
+
+**Skola och utbildning (rader med belopp)**
+
+
+**Reformorden**
+
+- Inga reformord i hela texten (3 sidor).

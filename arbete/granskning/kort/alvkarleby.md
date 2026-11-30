@@ -2,9 +2,9 @@
 
 Webbplats: https://www.alvkarleby.se/
 Portal: eNämnd
-Hämtade dokument: 66, hämtfel: 0
+Hämtade dokument: 67, hämtfel: 0
 Mötessida: https://www.alvkarleby.se/kommun-och-politik/moten-handlingar-och-protokoll/kommunstyrelsen.html
-KF-möten: 2026-10-22, 2026-10-29, 2026-11-06, 2026-11-11, 2026-11-18; KS-möten: 2026-10-21, 2026-10-22, 2026-10-30, 2026-11-03, 2026-11-10, 2026-11-12, 2026-11-20
+KF-möten: 2026-10-22, 2026-10-29, 2026-11-06, 2026-11-11, 2026-11-18; KS-möten: 2026-10-21, 2026-10-22, 2026-10-30, 2026-11-03, 2026-11-10, 2026-11-12, 2026-11-20, 2026-11-23
 Nuvarande sammanfattning: Tre sökningar, varav en utökad, gav inga handlingar för budget 2027 från Älvkarleby kommun och inget KF-datum.
 Luckor: Kommunens budgetsida och mötesportal syntes inte i sökresultaten. Inga budgetdokument, nämndunderlag eller KF-datum kunde granskas.
 

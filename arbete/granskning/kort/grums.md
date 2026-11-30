@@ -2,7 +2,7 @@
 
 Webbplats: https://www.grums.se/
 Portal: eNämnd
-Hämtade dokument: 65, hämtfel: 0
+Hämtade dokument: 67, hämtfel: 0
 Mötessida: https://www.grums.se/kommunpolitik/demokratiochpolitik/beslutochprotokoll/kommunfullmaktigesprotokoll.4675.html
 KF-möten: 2026-10-15, 2026-10-22, 2026-10-29, 2026-10-30, 2026-11-12, 2026-11-17, 2026-11-20, 2026-12-10; KS-möten: 2026-02-27, 2026-10-21, 2026-10-28, 2026-10-29, 2026-11-21
 Nuvarande sammanfattning: Sökningarna gav inga relevanta handlingar från Grums kommun.

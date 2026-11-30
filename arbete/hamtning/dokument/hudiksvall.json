@@ -1,5 +1,21 @@
 [
  {
+  "url": "https://hudiksvall.se/rest-api/graph-service/preview?documentId=01BIVRHKAPY6EEWLMSQ5DKGJHJEYK5NW6H&currentPageId=4.3622320515aa42f89705fbb&name=Kf%202026-11-23.pdf&fileType=pdf",
+  "titel": "Kommunfullmäktiges protokoll – Kf 2026-11-23.pdf",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "1d454f98dfa34343f9c0f25d4017530330786f3482ed8bc0d655df1147445360",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 21,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://hudiksvall.se/rest-api/graph-service/preview?documentId=01BIVRHKBFJT6CMWA3MFFZT6MM5GEDUC2G&currentPageId=4.3622320515aa42f8970602a&name=Kommunstyrelsen%202026-11-10.pdf&fileType=pdf",
   "titel": "Kommunstyrelsen 2026-11-10.pdf",
   "typ": "pdf",

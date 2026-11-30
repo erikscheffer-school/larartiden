@@ -1,5 +1,52 @@
 [
  {
+  "url": "https://www.habo.se/download/18.118aff561a1f86515b632712/1795465024525/Protokoll%20KF%202026-11-23%20%C2%A7%C2%A7%20200-202,%20omedelbart%20justerade.pdf",
+  "titel": "Protokoll KF 2026-11-23 §§ 200-202, omedelbart justerade.pdf Öppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "c6b7fb299c27fdb6d50195ef4bbda6f41f9019b4f2c26f3bec06dd6589bb39f3",
+  "sökning": 7,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 11,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.habo.se/download/18.70f311891a1f8750a1c2afc2/1795420348235/Handlingar%20inf%C3%B6r%20kommunfullm%C3%A4ktige%202026-11-23.pdf",
+  "titel": "Handlingar inför kommunfullmäktige 2026-11-23.pdf Öppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "cacc54918716e147cc203618de9bcf13cfa73530aaeb79ecad0192d07d63f46b",
+  "sökning": 7,
+  "kommunnamn_i_text": false,
+  "budget2027": true,
+  "sidor": 275,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 36,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "ör de köpta platserna. Anpassad gymnasieskola Periodens utfall visar ett underskott på 0,7 miljoner kronor. Avvikelsen beror främst på samt rättningar gentemot statsbidrag som inte är genomförda samt justering av nivå bedömningar hos elever som kan bidra till lägre intäkter. Dessutom saknas det intäkter på 0,5 miljoner kronor frå",
+    "belopp_nara": true
+   },
+   {
+    "sida": 43,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "tt huvudmannen ger rätt förutsättningar till verksamheterna i det stundande förändringsarbetet. Notera att de kommande reformerna inte är helt finansierade med statsbidrag. I januari 2027 kommer slutredovisningen presenteras för det nationella hälsoprogrammet vilket kommer påverka och öka arbetsuppgifter för skolsköterskor med fl",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 3
+ },
+ {
   "url": "https://www.habo.se/download/18.550cad941a1c497fdac5cc89/1794867395643/Kallelse%20Kommunfullm%C3%A4ktige%202026-11-23.pdf",
   "titel": "Kallelse till kommunfullmäktiges sammanträde den 23 november 2026\npdf, 310.3 kB, öppnas i nytt fönster.",
   "typ": "pdf",

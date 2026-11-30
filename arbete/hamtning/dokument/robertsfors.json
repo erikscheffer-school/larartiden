@@ -1,5 +1,29 @@
 [
  {
+  "url": "https://www.robertsfors.se/download/18.60298fb71a1f86ca0701a34e/1795436030733/CSG%20protokoll%202026-11-04%20signerat.pdf",
+  "titel": "CSG protokoll 2026-11-04 signerat.pdf Pdf, 264.5 kB.",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "090d36558bac19f5148b36eb66cb9c5babcd0b91f4f0a2f02197d60c4bc0251f",
+  "sökning": 7,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 6,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 2,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "ser och prioriteringar. Arbetstagarorganisationerna lyfter behovet av långsiktig planering för verksamheter som finansieras genom statsbidrag. Arbetsgivaren tar frågan vidare till kommunledningsgruppen och återkommer. §109 Arbetstagarorganisationerna informerar (information)",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 1
+ },
+ {
   "url": "https://www.robertsfors.se/download/18.4e2db08418fa42e69bf1d383/1716792181570/Kommunfullm%C3%A4ktigesammantr%C3%A4de%202022-10-31%20%C2%A787-109.pdf",
   "titel": "Kommunfullmäktigesammanträde 2022-10-31 §87-109.pdf Pdf, 1.1 MB.",
   "typ": "pdf",

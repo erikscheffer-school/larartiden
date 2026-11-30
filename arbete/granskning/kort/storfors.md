@@ -2,9 +2,9 @@
 
 Webbplats: https://www.storfors.se/
 Portal: ingen känd
-Hämtade dokument: 36, hämtfel: 7
+Hämtade dokument: 45, hämtfel: 7
 Mötessida: https://www.storfors.se/kommunochpolitik/motenkallelserochprotokoll/kallelserochprotokoll.4.e4d2db016037ff584e1032.html
-KF-möten: 2026-02-10, 2026-03-19, 2026-04-09, 2026-06-09, 2026-09-17, 2026-10-28, 2026-11-12; KS-möten: 2026-05-25, 2026-06-02, 2026-06-15, 2026-07-03, 2026-08-17, 2026-08-28, 2026-09-17, 2026-09-28, 2026-10-19, 2026-10-26, 2026-11-16, 2026-11-19
+KF-möten: 2026-02-10, 2026-03-19, 2026-04-09, 2026-06-09, 2026-09-17, 2026-10-28, 2026-11-12; KS-möten: 2026-06-02, 2026-06-15, 2026-07-03, 2026-08-17, 2026-08-28, 2026-09-17, 2026-09-28, 2026-10-19, 2026-10-26, 2026-11-16, 2026-11-19, 2026-11-30
 Nuvarande sammanfattning: Budget 2027 hittades varken i KF 2026-06-09, KS 2026-10-19 eller kallelsen till KF 2026-10-28. Skolan arbetar med 'effektiviseringar och neddragningar', och i februari 2026 hölls ett extra KS om 'Budget i balans skola och förskola 2026'. Reformen nämns inte.
 Luckor: Datum för KF-beslutet om budget 2027 har inte hittats och beslutet tas troligen nov–dec 2026. Kallelsen till KF 2026-09-17 gick inte att öppna (tidigare körning). Inga budgetförslag eller förvaltningsunderlag 2027 har hittats. Sökkvoten (3) är förbrukad. Den automatiska hämtningen 2026-11-07 hittade reformorden i fullmäktiges kallelse 2026-04-09 (årsredovisning), men det är ingen budgethandling för 2027 med ramar, belopp eller förslag.
 

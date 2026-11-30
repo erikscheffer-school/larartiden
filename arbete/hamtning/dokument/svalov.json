@@ -1,5 +1,45 @@
 [
  {
+  "url": "https://www.svalov.se/download/18.c76e3c91a208865f69dc772/1795679252538/KS%20261116.signerad.pub.pdf",
+  "titel": "KS 261116.signerad.pub.pdf Öppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "7e1dd11ed993bc8ce6878ca91181ffd547c9b8609efe58d27f4113a6c2a61782",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 44,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 8,
+    "ord": "undervisningstid",
+    "reform": false,
+    "utdrag": "mnkr för nämndernas behov 2027 och 2028. Anslagets fördelning per år ska framgå av budgetbilagan. IT och förändrad undervisningstid är exempel på användning. För eventuella varaktiga satsningar ska finansieringen efter 2028 redovisas.",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 1
+ },
+ {
+  "url": "https://www.svalov.se/download/18.6417e9a31a1f8792180e12f2/1795417447721/KSAU%20261117.signerad.pub.pdf",
+  "titel": "KSAU 261117.signerad.pub.pdf Öppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-11-30",
+  "sha256": "9d40c84a5c685b54bad0c34d4526c4629acba9ff52f0dd6924582c8c6243a3c6",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 20,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://www.svalov.se/download/18.418c5a1318529c2ffbc4f29d/1675259867987/Personuppgiftsbehandling%20i%20bildningsn%C3%A4mnden.pdf",
   "titel": "Personuppgiftsbehandling i bildningsnämnden.pdf Pdf, 289.9 kB, öppnas i nytt fönster.",
   "typ": "pdf",

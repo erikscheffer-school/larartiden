@@ -1,10 +1,10 @@
 # Tierp (Uppsala län)
 
 Webbplats: https://www.tierp.se/
-Portal: ingen känd
-Hämtade dokument: 22, hämtfel: 9
+Portal: eNämnd
+Hämtade dokument: 26, hämtfel: 13
 Mötessida: https://www.tierp.se/tierp.se/kommun-och-politik/politik-och-beslut/moten-handlingar-och-protokoll/kommunfullmaktiges-moten/kallelse-och-handlingar-till-kommunfullmaktige.html
-KF-möten: 2026-09-29, 2026-10-02, 2026-10-13, 2026-10-20, 2026-10-22, 2026-10-27, 2026-10-28, 2026-10-30, 2026-11-10, 2026-11-17, 2026-11-18, 2026-11-19; KS-möten: 2026-09-23, 2026-10-27, 2026-10-29, 2026-11-10, 2026-11-20
+KF-möten: 2026-10-20, 2026-10-22, 2026-10-27, 2026-10-28, 2026-10-30, 2026-11-10, 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-24, 2026-11-26, 2026-12-16; KS-möten: 2026-09-23, 2026-10-27, 2026-10-29, 2026-11-10, 2026-11-20, 2026-11-27, 2026-12-21
 Nuvarande sammanfattning: Inga handlingar för budget 2027 hittades (Tierps budgetdokument heter 'Plan för Tierps kommuns ekonomi och verksamhet'). Planen för 2024–2026 beslutades av KF 2023-11-07, så budgetbeslutet tas troligen i november och bör komma i november 2026.
 Luckor: Tre sökningar gav inga handlingar för budget 2027 eller planen för 2027–2029: varken KS-förslag, nämndunderlag eller KF-kallelse för hösten 2026. Datumet är inte verifierat.
 
@@ -146,75 +146,82 @@ prognos per sista september
 
 - Inga reformord i hela texten (549 sidor).
 
-### Handlingar KF 2026-02-24.pdf
+### Protokoll kommunstyrelsen 2026-11-27 pdf, 1 MB.
 
-https://www.tierp.se/download/18.5c0a235619c47af31615d4f/1771842544496/Handlingar%20KF%202026-02-24.pdf
+https://www.tierp.se/download/18.796efce31a217e8bbd6121a/1795788638154/Protokoll%20kommunstyrelsen%202026-11-27.pdf
 
-Sidor: 513. Budget 2027 enligt titeln: oklart.
+Sidor: 34. Budget 2027 enligt titeln: oklart.
 
 **Förstasidorna**
 
 ```
-1 (3)
-KALLELSE
-Till ledamöter och ersättare
-Kommunfullmäktige kallas till sammanträde
-Tid: tisdag 24 februari 2026 kl. 17:00
-Plats: Humlesalen, kulturhuset Möbeln
-Justering: måndag 2 mars kl. 15:00 i rådrummet, kommunhuset
-FÖREDRAGNINGSLISTA
-1 Upprop
-2 Justering
-3 Godkännande av föredragningslistan
-4 Aktuellt från revisionen KS/2026:10
-5 Anmälan av motioner KS/2026:13
-6 Anmälan av interpellationer KS/2026:14,
-KS/2026:71,
-KS/2026:185
-7 Anmälan av frågor KS/2026:15
-8 Inkomna beslut och skrivelser KS/2026:12,
-9 Valärenden KS/2026:7
-10 Återrapportering gällande översyn av KS/2024:910
-den politiska organisationen i Tierps
-kommun inför mandatperioden 2027 -
-2030
-11 Mitt förslag - Läktare till Sporthallen i KS/2025:302
-Örbyhus
-12 Mitt förslag - Hundrastgård i Tierp KS/2025:304
-13 Mitt förslag - Återvinningsstation KS/2025:306
-Tobo
-14 Mitt förslag - Frisbeegolfbana vid KS/2025:310
-Vegavallen
+SAMMANTRÄDESPROTOKOLL
+Kommunstyrelsen
+2026-11-27
+Tid och plats 27 november 2026, kl. 11:30 - 11:40 , digitalt via teams.
+Paragrafer §323 - §326
+Justering Protokollet justeras digitalt av ordförande, Sara Sjödal, och justerare,
+Viktoria Söderling. Se sista sidan för digitala underskrifter.
+Bevis om anslag Anslaget sätts upp: 2026-11-27 Anslaget tas ner: 2026-12-21
+Protokollets förvaringsplats Kommunhusets arkiv, Centralgatan 7, Tierp
+Beslutande Sara Sjödal (C), Ordförande
+Emma Lokander (M) 1:e vice
+ordförande
+Viktoria Söderling (S) 2:e vice
+ordförande
+Lotta Carlberg (C)
+Lars-Göran Birkehorn Karlsen (M)
+Elin Åkerlund (KD)
+Filip Håkansson (C)
+Joakim Larsson (SD)
+Maj-Louise Ljungmark (SD)
+Klas Jakobsson (SD)
+Jonas Nyberg (S)
+Marie-Louise Rindå (S)
+Benny Larsson (S)
+Matilda Svahn (S)
+Alexander Karlsson (V)
+Ersättare Eric Winding (M)
+Veronica Mattsson (SD)
+Lars-Olof Färnström (S)
+Mötessekreterare Therese Stålnacke, nämndsamordnare
 ```
 
 **Rader om budget och 2027**
 
-- s. 134: utredda inför budget 2025-2027
-- s. 140: utredda inför budget 2025-2027
-- s. 146: utredda inför budget 2025-2027
+- s. 2: § 326 Budget 2027 med plan 2028-2030 KS/2026:326
+- s. 8: Budget 2027 med plan 2028-2030
+- s. 8: att en layoutmässig översyn görs av förslag till budget 2027 med plan 2028–
+- s. 8: att fastställa Budget 2027 med Plan 2028-2030 med följande innehåll:
+- s. 8: förslag till Budget 2027 med Plan 2028-2030 för Tierps kommun.
+- s. 9: omfattar minst tre år. Föreliggande förslag till Budget 2027 med plan för
+- s. 9: unga. Ärendet avser beslut om Budget 2027 med Plan 2028-2030. Beslutet
+- s. 10: på budgetdokument 2027” /Bilaga/.
+- s. 11: • Budget 2027 med plan 2028-2030 Tierps kommun
+- s. 11: • Bilaga Budget 2027 med Plan 2028-2030
+- s. 11: • LN 2026-03-13 § 6 Budget 2027 med plan 2028-2030 lönenämnden
+- s. 11: • Budget 2027 med plan 2028-2030 lönenämnden
 
 **Beslut och förslag**
 
-- s. 175: inom vård och omsorg – Förslag inför 2027”, som visar den planerade
-- s. 176:  Taxa för avgifter inom vård och omsorg – Förslag inför 2027
-- s. 178: inom vård och omsorg – Förslag inför 2027”, som visar den planerade
-- s. 179:  Taxa för avgifter inom vård och omsorg – Förslag inför 2027
-- s. 181: inom vård och omsorg – Förslag inför 2027”, som visar den planerade
-- s. 182:  Taxa för avgifter inom vård och omsorg – Förslag inför 2027
+- s. 8: att en layoutmässig översyn görs av förslag till budget 2027 med plan 2028–
+- s. 8: att fastställa Budget 2027 med Plan 2028-2030 med följande innehåll:
+- s. 8: förslag till Budget 2027 med Plan 2028-2030 för Tierps kommun.
+- s. 9: omfattar minst tre år. Föreliggande förslag till Budget 2027 med plan för
+- s. 9: unga. Ärendet avser beslut om Budget 2027 med Plan 2028-2030. Beslutet
+- s. 10: 2027 med plan 2028–2030 inför utskick till kommunfullmäktige.
 
 **Skola och utbildning (rader med belopp)**
 
-- s. 10: I ” Regler för skolskjuts och elevresor”, sida 7, giltigt 2024-09-23 – 2027-06-30 står:
-- s. 40: förskola, en del av Tierp 2:1 ca 3 000 kvm. Fördelen med detta område är att en del
-- s. 130: 12-12 översyn av skollokaler i
-- s. 131: 2022- till skolchef och VD för
-- s. 133: Centralskolan § 31/2024 har
-- s. 136: 12-12 översyn av skollokaler i
-- s. 137: 2022- till skolchef och VD för
-- s. 139: Centralskolan § 31/2024 har
-- s. 142: 12-12 översyn av skollokaler i
-- s. 143: 2022- till skolchef och VD för
+- s. 32: Nämnd för Utbildning, Kultur & Fritid 26 493
+- s. 32: 14 560 Ramjustering för att bibehålla 2026 års prioriteringar för förskolan.
+- s. 32: 2 500 Ökad hyra förskola Örbyhus (nybyggnation, helårseffekt).
+- s. 32: 18 024 Ramjustering för att bibehålla 2026 års prioriteringar för grundskolan.
+- s. 32: 300 Naturskolan, halvårseffekt
+- s. 32: 730 Ökad hyra skola Örbyhus.
+- s. 32: 200 Satsningar på ”Läsa äger” och skolbibliotek
 
 **Reformorden**
 
-- Inga reformord i hela texten (513 sidor).
+- s. 24: …nuvarande menyn utvärderas • Fler vuxna, främst pedagoger, i både förskola och skola så att alla barn blir sedda och får en god arbetsmiljö samt för att möta reformförslaget kring lärarnas undervisningstid • Behålla personalen när antalet barn går ner för att minska antal barn per vuxen i förskolan • Förskolan ska främja alla barns utveckling och lärande samt en livslång lust att lära • Imple…
+- s. 32: …730 Ökad hyra skola Örbyhus. 200 Satsningar på ”Läsa äger” och skolbibliotek 3 000 Reformförslag lärarnas undervisningstid, delårseffekt 2027. 6 208 Ramjustering för att bibehålla 2026 års prioriteringar. 9 313 Ramjustering för att bibehå…

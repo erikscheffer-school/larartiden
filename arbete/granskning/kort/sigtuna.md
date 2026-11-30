@@ -2,7 +2,7 @@
 
 Webbplats: https://www.sigtuna.se/
 Portal: ingen känd
-Hämtade dokument: 70, hämtfel: 1
+Hämtade dokument: 85, hämtfel: 1
 Mötessida: https://www.sigtuna.se/kommun-och-politik/sa-styrs-vi/namnder/sammantradesdagar.html
 KF-möten: 2026-10-23; KS-möten: 2026-10-13
 Nuvarande sammanfattning: Remissvar 2025: ersättningen motsvarar inte kostnaderna; kräver full kompensation. Budget 2027 ej hittad.

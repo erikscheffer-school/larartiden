@@ -2,9 +2,9 @@
 
 Webbplats: https://www.laxa.se/
 Portal: ingen känd
-Hämtade dokument: 34, hämtfel: 0
-Mötessida: https://www.laxa.se/Kommun-och-politik/Demokrati-och-insyn/Moten-och-protokoll.html?folder=19.183bde2919c934a2b2236a0&sv.url=12.442d8ae317dbd32c972a12ca
-KF-möten: 2026-03-11, 2026-04-22, 2026-06-17, 2026-09-23, 2026-10-21, 2026-11-18; KS-möten: 2026-02-24, 2026-03-31, 2026-05-05, 2026-06-02, 2026-06-22, 2026-09-01, 2026-10-06, 2026-10-27
+Hämtade dokument: 36, hämtfel: 0
+Mötessida: https://www.laxa.se/Kommun-och-politik/Demokrati-och-insyn/Moten-och-protokoll.html;jsessionid=8568494C9A95381812536C4C96F79A65?folder=19.1a0a033818b85ef8545d54e&sv.url=12.1a0a033818b85ef8545d802
+KF-möten: 2026-03-11, 2026-04-22, 2026-06-17, 2026-09-23, 2026-10-21, 2026-11-18; KS-möten: 2026-02-24, 2026-03-31, 2026-05-05, 2026-06-02, 2026-06-22, 2026-09-01, 2026-10-06, 2026-10-27, 2026-12-01
 Nuvarande sammanfattning: Inga handlingar för budget 2027 hittades via sökning; de senaste träffarna var Budget 2025 och verksamhetsplan 2026–2027, som inte nämner undervisningstiden.
 Luckor: Tre sökningar gav inga handlingar för budget 2027 (förslag, beslut eller BUN-underlag). Kommunens webbplats (laxa.se) kunde inte hämtas direkt (står inte på tillåtelselistan). Datum för KF-beslutet om budget 2027 är okänt. Skedet för budget 2025-dokumentet är antaget (sannolikt beslutad version); beslutsdatum framgår inte. 2026-11-09: KS 2026-10-27 lade inte fram någon budgethandling; fullmäktiges beslut om budget 2027 flyttas fram (§ 186–187).
 

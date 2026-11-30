@@ -2,7 +2,7 @@
 
 Webbplats: https://www.hjo.se/
 Portal: ingen känd
-Hämtade dokument: 70, hämtfel: 0
+Hämtade dokument: 73, hämtfel: 0
 Mötessida: https://www.hjo.se/kommun--politik/politik-och-organisation/protokoll-och-kallelser/
 KF-möten: 2026-10-15, 2026-10-16, 2026-10-20, 2026-11-04, 2026-11-05, 2026-11-10, 2026-11-12; KS-möten: 2026-05-29, 2026-10-28, 2026-11-02, 2026-11-23
 Nuvarande sammanfattning: KF beslutar om Budget- och verksamhetsplan 2027–2029 den 2026-11-12; KS föreslog 2026-10-28 att KF antar Alliansens budgetförslag. Kommunens sammanfattning av förslaget (2026-11-04) nämner bland annat ökade kostnader för gymnasieplatser och lagkrav kring skolbibliotek, men inte lärares undervisningstid eller lärarreformen. Själva budgetdokumentet är inte publicerat.

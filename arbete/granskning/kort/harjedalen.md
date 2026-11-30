@@ -1,12 +1,76 @@
 # Härjedalen (Jämtlands län)
 
 Webbplats: https://www.herjedalen.se/
-Portal: ingen känd
-Hämtade dokument: 72, hämtfel: 0
+Portal: Formpipe Platina
+Hämtade dokument: 87, hämtfel: 0
 Mötessida: https://www.herjedalen.se/kommun-och-politik/politik-och-demokrati/protokoll/kommunstyrelsens-protokoll.html
-KF-möten: 2026-01-13, 2026-03-25, 2026-04-22, 2026-10-29, 2026-11-04, 2026-11-06, 2026-11-28; KS-möten: 2026-09-15, 2026-09-22, 2026-10-14, 2026-10-21, 2026-10-22, 2026-11-12, 2026-11-20
+KF-möten: 2026-01-13, 2026-03-25, 2026-04-22, 2026-10-29, 2026-11-04, 2026-11-06, 2026-11-26, 2026-11-28; KS-möten: 2026-09-15, 2026-09-22, 2026-10-14, 2026-10-21, 2026-10-22, 2026-11-12, 2026-11-20, 2026-11-25, 2026-12-02
 Nuvarande sammanfattning: Inga budgethandlingar för 2027 hittades. SVT rapporterade i februari 2026 att skolorna överskred budget 2026 med 14 mnkr, vilket motsvarar 20–30 tjänster. Artikeln nämner inte reformen.
 Luckor: Kommunens budgetsida och mötesportal hittades inte via sökningarna, så budgethandlingar 2027 och KF-datum saknas. Det maximala antalet sökningar (3) är använt.
+
+### Protokoll samordningsförbundet 5 oktober pdf, 821.5 kB.
+
+https://www.herjedalen.se/download/18.260f6a601a207ee186978e2/1795529320748/Samordningsf%C3%B6rbundet%20J%C3%A4mtlands%20l%C3%A4n;%20protokoll%202026-10-05.pdf
+
+Sidor: 8. Budget 2027 enligt titeln: oklart.
+
+**Förstasidorna**
+
+```
+Protokoll – styrelsen för Samordningsförbundet i Jämtlands län
+Plats Hotell Clarion, Östersund
+Tid 5 oktober 2026, kl. 13.00–14.40
+Paragrafer §§ 14–24
+Beslutande Enligt förteckning
+Övriga deltagare Sara Comén, Förbundschef
+Utses att justera Gunnel Persson Westin (S)
+Justering 2026-10-19
+Sara Comén, sekreterare
+Underskrifter (digitala) Karin Näsmark (C), ordförande
+Gunnel Persson Westin (S), justerande
+Ledamöter: Utsedd av: Beslutande Närvarande
+Karin Näsmark (S) Region Jämtland Härjedalen Ja
+Ola Kereby Arbetsförmedlingen Ja
+Mikael Broman Försäkringskassan Nej
+Karin Sundin (S) Bergs kommun Nej
+Barbro Norberg (S) Bräcke kommun Ja
+Anders Häggkvist (C) Härjedalens kommun Ja
+Gunnel Persson Westin (S) Krokoms kommun Ja
+Ellen Eriksson (S) Ragunda kommun Ja
+Morgan Olsson (S) Strömsunds kommun Nej
+Bianca Zandén (V) Åre kommun Nej
+Björn Sandal (S) Östersunds kommun Ja
+Ersättare: Utsedd av: Beslutande Närvarande
+Jennie Klaesson (M) Region Jämtland Härjedalen
+Helen Hörnqvist Arbetsförmedlingen
+Camilla Steen Försäkringskassan
+Desiré Ankarström (M) Bergs kommun
+Veronica Eklund (M) Bräcke kommun
+Christer Nordqvist (S) Härjedalens kommun
+```
+
+**Rader om budget och 2027**
+
+- s. 3: STAR för 2027 och att avsätta medel för verksamheten i budget.
+- s. 4: § 19 Verksamhetsplan 2027, dnr 26:11
+- s. 4: verksamhetsplan 2027 med tillägg utifrån det gemensamma arbetet vid dagens
+- s. 4:  Förslag till verksamhetsplan 2027
+
+**Beslut och förslag**
+
+- s. 3: § 18 Beslut om funktioner och resurser i STAR 2027, Dnr P 25-3
+- s. 3:  Förslag avseende fördelning av medel 2027
+- s. 4:  Förslag till verksamhetsplan 2027
+- s. 4: § 20 Beslut om mötestider för styrelsen första halvåret 2027
+- s. 4: Förbundsstyrelsen beslutade att fastställa följande mötestider för första halvåret 2027:
+- s. 4:  Förslag till medelstilldelning för 2027 från Försäkringskassan samt besked om matchning
+
+**Skola och utbildning (rader med belopp)**
+
+
+**Reformorden**
+
+- Inga reformord i hela texten (8 sidor).
 
 ### Protokoll kommunstyrelsen 27 maj 2026 pdf, 4.4 MB.
 
@@ -142,66 +206,3 @@ Tony Lööw, förvaltningschef bildningsförvaltningen § 16
 **Reformorden**
 
 - Inga reformord i hela texten (66 sidor).
-
-### Kommunfullmäktige 10 juni pdf, 4.6 MB.
-
-https://www.herjedalen.se/download/18.78576c8519ed42dd6a32b057/1782219521379/Protokoll%20kommunfullm%C3%A4ktige%202026-06-10%20%20webbversion.pdf
-
-Sidor: 45. Budget 2027 enligt titeln: oklart.
-
-**Förstasidorna**
-
-```
-SAMMANTRÄDESPROTOKOLL
-Kommunfullmäktige
-2026-06-10
-Plats och tid Härjedalssalen, Folkan, Sveg, 10.00–14.05
-Beslutande Ledamöter
-Pernilla Heijdenbeck Persson (S) §§ 33– Torbjörn Bergman (S)
-57, 59–66 Linda Bergström (S) §§ 33–56,
-Mats Ericsson (C) §§ 33–41, 43–52, 54– 58–66
-55, 58–66 Lena Bäckelin (S) §§ 33–56, 58–
-Jenny Hansen (C) 66
-Anders Häggkvist (C) §§ 33–51, 53–55, Per-Erik Johansson (S) §§ 33–50,
-58, 60–66 52–55, 58–66
-Lisa Sjelin (C) §§ 33–56, 58–66 Leif Nilsson (S) §§ 33–56, 58–66
-Olle Larsson (HP) §§ 33–56, 58–66 Lars-Gunnar Nordlander (S) §§
-Per-Anders Tapper (HP) §§ 33–50, 52–56, 33–55, 58–66
-58–66 Conny Persson (S) §§ 33–57, 59–
-Margareta Mahmoud-Persson (KD) §§ 33– 66
-56, 58–66 Jan Johansson (SD) §§ 33–54, 58–
-Maria Nordkvist (L) §§ 33–56, 58–66 66
-Bengt-Arne Persson (L) §§ 33–55, 58–66 Ted Länsberg (SD) §§ 33–56, 58–
-Ragnar Dillner (M) 66
-Johan Fredholm (M) §§ 33–55, 58–66 Lukas Segolsson (SD) §§ 33–56,
-Lars-Olof Mattsson (M) §§ 33–52, 54, 58– 58–66
-66, Jeannette Ek (V) §§ 33–56, 58–66
-Niklas Persson (M) §§ 33–56, 58–66 Karin Holmin (VH) §§ 33–56, 58–
-Thomas Wiklund (M) §§ 33–50, 52–54, 66
-56, 58–66 Roland Persson (VH)
-Tjänstgörande ersättare
-Barbro Eriksdotter (C) §§ 52–53, 56–57,
-59
-```
-
-**Rader om budget och 2027**
-
-- s. 12: kronor. Medel anslås i kommunens budget 2027.
-- s. 22: kostnadsökningar som hanteras i beredningen av budget 2027.
-- s. 24: kostnader för arvoden. Detta hanteras i beredningen av budget 2027.
-
-**Beslut och förslag**
-
-- s. 12: Kommunfullmäktige antar ägardirektiv 2027 för Jämtlands
-- s. 12: Ett förslag till ägardirektiv 2027 för Jämtlands räddningstjänstförbund har
-- s. 12: Kommunfullmäktige antar ägardirektiv 2027 för Jämtlands
-- s. 18: Kommunstyrelsen har under åren 2026–2027 rätt att omsätta de lån som
-- s. 18: kommunstyrelsen rätt att under åren 2025–2027 nyupplåna 1 200 miljoner
-- s. 18: Kommunfullmäktige beslutar att kommunstyrelsen under åren 2026–2027 har
-
-**Skola och utbildning (rader med belopp)**
-
-
-**Reformorden**
-
-- Inga reformord i hela texten (45 sidor).
