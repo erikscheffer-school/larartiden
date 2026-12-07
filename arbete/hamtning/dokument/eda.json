@@ -1,5 +1,45 @@
 [
  {
+  "url": "https://www.arvikanyheter.se/2026/05/12/budgetforslag-2027-ingen-forandring-av-skatten-bc430",
+  "titel": "Arvika Nyheter - Budgetförslag 2027: Ingen förändring av skatten",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "b774dbb73d2e88673fd37660d7816e7d9b4afa127563b649154586f70d98f14f",
+  "sökning": 2,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://eda.se/UserFiles/Filarkiv/842/Kommunstyrelsen/2026/2026-08-26.pdf",
+  "titel": "Sida 1 (46) Kommunstyrelsens protokoll 2026-08-26",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "3bc152d327d74daccf20a4fa65c152cd8241e22532095a3064779d640480f274",
+  "sökning": 1,
+  "kommunnamn_i_text": false,
+  "budget2027": true,
+  "sidor": 48,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 5,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "ors uppdrag och ansvar, lärarnas uppdrag samt kursplaner och krav på tidiga stödinsatser. Totalt omfattar reformpaketet 17 reformer. Skolan har fått ett riktat statsbidrag för att genomföra reformerna men reformerna är underfinansierade av staten. Reformarbetet behöver samtidigt hanteras utifrån den demografiska utvecklingen med",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 1
+ },
+ {
   "url": "https://eda.se/Userfiles/Filarkiv/958/%C3%85rsredovisning/2024.pdf",
   "titel": "Eda kommun Årsredovisning 2024",
   "typ": "pdf",

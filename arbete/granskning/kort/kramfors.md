@@ -2,7 +2,7 @@
 
 Webbplats: https://www.kramfors.se/
 Portal: ingen känd
-Hämtade dokument: 72, hämtfel: 0
+Hämtade dokument: 75, hämtfel: 0
 Mötessida: https://www.kramfors.se/kommun--demokrati/moten-kallelser-och-protokoll/overformyndarnamndens-protokoll.html
 KF-möten: 2026-10-21, 2026-10-22, 2026-10-26, 2026-11-05, 2026-11-23, 2026-11-30; KS-möten: 2026-09-17, 2026-10-13, 2026-10-18, 2026-11-09, 2026-11-24
 Nuvarande sammanfattning: Mål- och resursplan 2027 har ännu inte beslutats. KF fastställde 2026-06-22 (§ 46) planeringsförutsättningar inför arbetet med MRP 2027 med planår 2028–2029; protokollet nämner inte lärares undervisningstid eller statsbidraget. KF-protokollen 2026-09-28 och 2026-10-26 innehåller inget beslut om MRP 2027.

@@ -2,7 +2,7 @@
 
 Webbplats: https://www.hylte.se/
 Portal: ingen känd
-Hämtade dokument: 17, hämtfel: 22
+Hämtade dokument: 19, hämtfel: 22
 Mötessida: https://meetings.hylte.se/committees/kommunstyrelsen/mote-2026-12-01
 KF-möten: 2026-11-24; KS-möten: 2026-11-10, 2026-11-17, 2026-12-01
 Nuvarande sammanfattning: Två sökningar gav inga budgethandlingar för 2027 (REP 2027). Valåret 2020 beslutade KF om REP 2021–2024 den 10 december, vilket tyder på ett beslut i december 2026, men det är inte verifierat.

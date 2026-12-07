@@ -1,5 +1,21 @@
 [
  {
+  "url": "https://lund.se/download/18.275cfe7319c47c3c91151c5/1770892691809/Brukarr%C3%A5d%20m%C3%B6tesanteckningar%202026-01-28.pdf",
+  "titel": "Brukarråd för färdtjänst och övrig kollektivtrafik",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "85fc452fe8ad63a393e7698ae72b56c7119a40039d97f56ff24281c07a60f991",
+  "sökning": 1,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 5,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://lund.se/kommun-och-politik/sa-kan-du-paverka/val-2026",
   "titel": "Val 2026",
   "typ": "html",

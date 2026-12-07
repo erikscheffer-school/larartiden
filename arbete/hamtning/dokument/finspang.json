@@ -1,5 +1,37 @@
 [
  {
+  "url": "https://finspang.se/download/18.659676871a22c5895335ab/1796050697189/2026-11-25%20Protokoll%20kommunfullm%C3%A4ktige.pdf",
+  "titel": "Protokoll från kommunfullmäktiges möte 25 november (pdf)",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "9b925051d756b107e63b2ce1d6d3835813f64233470c46bbcb90ea35ba5037c4",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 33,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://finspang.se/download/18.6508e0fb18721e89b7526aa7/1680679643037/2023-03-29%20Protokoll%20kommunfullm%C3%A4ktige.pdf",
+  "titel": "Protokoll från kommunfullmäktiges möte 29 mars 2023 (pdf)",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "2e9d841f5c1226fc8e379c63db900ee17bb664f75bb6034a4cb7d384c0cc003b",
+  "sökning": 3,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 37,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://finspang.se/download/18.141103c41a1c9135f4c4efa8/1794824998956/2026-11-25%20Kallelse%20med%20handlingar%20kommunfullm%C3%A4ktige.pdf",
   "titel": "Kallelse med handlingar till kommunfullmäktiges möte 25 november 2026 (pdf)",
   "typ": "pdf",

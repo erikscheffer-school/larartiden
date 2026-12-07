@@ -1,5 +1,74 @@
 [
  {
+  "url": "https://mariestad.se/download/18.3676861f1a217f9ffdd620e/1796199444529/Budget%202027%20med%20plan%202028-2029.pdf",
+  "titel": "Microsoft Word - 2026-10-23 Majoritetens Budget 2027 med plan 2028-2029 Uppdaterad tabell KORREKT VERSION TILL KF",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "705b54ad01fd73c5093716d7ba9772b10530e6242c20bd217f3d5592dd1813a5",
+  "sökning": 5,
+  "kommunnamn_i_text": false,
+  "budget2027": true,
+  "sidor": 64,
+  "nämner_reformen": true,
+  "ord": [
+   "lärares undervisningstid",
+   "lärarnas arbetstid",
+   "planeringstid",
+   "undervisningstid",
+   "undervisningstimmar"
+  ],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 26,
+    "ord": "lärares undervisningstid",
+    "reform": true,
+    "utdrag": "sprunget ur stärkt krisberedskap är inköp och drift av ett alternativt samfärdsmedel - Rakel. 8.3. Utbildningsnämnden Riksdagen beslutade den 9 juni 2026 att lärares undervisningstid och planeringstid regleras nationellt. Tak för undervisningstimmar och garanterad tid för planering och uppföljning från läsåret 2027/28. Reformen om förändra",
+    "belopp_nara": false
+   },
+   {
+    "sida": 43,
+    "ord": "undervisningstid",
+    "reform": true,
+    "utdrag": "5,0 0,0 0,0 Verksamhetsförändringar 2027 2028 2029 Lagförändringen gällande reglering av lärarnas undervisningstid 3,0 2,9 Utgående balans 3,0 2,9 0,0 10.5.4. Socialnämnd Politiska satsningar budget 20",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 5
+ },
+ {
+  "url": "https://mariestad.se/download/18.796efce31a217e8bbd6673b/1796217027460/Protokoll%20kommunstyrelsens%20arbetsutskott%202026-12-02.pdf",
+  "titel": "Protokoll kommunstyrelsens arbetsutskott 2026-12-02.pdf\nPdf, 534.5 kB.",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "6056391560550cdfb3d39ff8bfb56bcd62da1256fa11e61d90060d7ec906e7b5",
+  "sökning": 7,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 71,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://mariestad.se/download/18.42982c081a23a65ea24175/1796284771100/Protokoll%20kommunfullm%C3%A4ktige%202026-11-30.pdf",
+  "titel": "Protokoll kommunfullmäktige 2026-11-30.pdf\nPdf, 613.1 kB.",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "d7a26cc8e798df7545474c3efc3ed4fac1a5872dca488355f82194bd9d40989f",
+  "sökning": 7,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 90,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://mariestad.se/download/18.2f4155261a1f8a6e2a25506/1795612787068/Protokoll%20kommunstyrelsens%20arbetsutskott%202026-11-25.pdf",
   "titel": "Protokoll kommunstyrelsens arbetsutskott 2026-11-25.pdf\nPdf, 331.6 kB.",
   "typ": "pdf",

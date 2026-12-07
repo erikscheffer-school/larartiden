@@ -1,5 +1,87 @@
 [
  {
+  "url": "https://kommun.falkenberg.se/nyheter/alliansen-presenterade-sitt-forslag-till-mal-och-budget-for-2027-2029",
+  "titel": "Alliansen presenterade sitt förslag till mål och budget för 2027-2029",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "e8d73fd759f25f1206f671bfcdc555d7b403d00e7b7f2aabb13f1008302f28d5",
+  "sökning": 2,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": true,
+  "ord": [
+   "undervisningstid"
+  ],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 1,
+    "ord": "undervisningstid",
+    "reform": true,
+    "utdrag": "ings- och omställningsarbete genom nämndernas verktygslådor. Stärkta pedagogiska resurser i förskola och skola, bland annat för att möta nya nationella krav på undervisningstid och stödinsatser. Stärkt kvalitet och trygghet inom omsorgen, bland annat genom anpassning till ökade omsorgsbehov och regler om dygnsvila. Hållbar samhällsutv",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 1
+ },
+ {
+  "url": "https://kommun.falkenberg.se/nyheter/budgetfoerutsaettningar-infoer-2027-29",
+  "titel": "Budgetförutsättningar inför 2027-29 - Falkenbergs kommun",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "96bdbcccbd519046ee9309c02582cc35ccb368b99a3d1879ac763cdde9c1881c",
+  "sökning": 2,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 1,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "r behöver se över hur många man räknar med kommer vara i våra verksamheter som förskola, skola och äldreomsorg. Det påverkar våra skatteintäkter, utjämning och statsbidrag. Forsatt arbete med budgeten under året Budgetförutsättningarna är ett första steg. Inga beslut om prioriteringar är fattade ännu. Nämnderna lämnar sina försla",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 1
+ },
+ {
+  "url": "https://www.hn.se/nyheter/falkenberg/forsta-skuggbudgeten-efter-maktskiftet-s-vill-satsa-pa-lagstadiet.0ad3e5cf-1ddc-52ec-a1e4-f803df056aaa",
+  "titel": "S-budget i Falkenberg 2027 – miljoner till lågstadiet | Hallands Nyheter",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "2d5c17d80357f24f5ea964324c9dfb84fd7db1e0a8ecadd9301a33e50169c8af",
+  "sökning": 2,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.mynewsdesk.com/se/falkenbergs_kommun/subjects/offentlig-sektor-regionfraagor",
+  "titel": "Falkenbergs kommun | Om Falkenberg | Mynewsdesk",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "8b06352743a085bdc336c6647d579bbdcaf202f08e80eb5eb94a07f562c849b6",
+  "sökning": 2,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://kommun.falkenberg.se/images/anslagstavla/notice1781514839.pdf",
   "titel": "Protokoll Servicenämnden 2026-06-11 Sammanträdestid 09:00-11:15 Ledamöter",
   "typ": "pdf",

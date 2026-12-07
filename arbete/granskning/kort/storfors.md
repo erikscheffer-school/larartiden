@@ -2,9 +2,9 @@
 
 Webbplats: https://www.storfors.se/
 Portal: ingen känd
-Hämtade dokument: 45, hämtfel: 7
+Hämtade dokument: 51, hämtfel: 8
 Mötessida: https://www.storfors.se/kommunochpolitik/motenkallelserochprotokoll/kallelserochprotokoll.4.e4d2db016037ff584e1032.html
-KF-möten: 2026-02-10, 2026-03-19, 2026-04-09, 2026-06-09, 2026-09-17, 2026-10-28, 2026-11-12; KS-möten: 2026-06-02, 2026-06-15, 2026-07-03, 2026-08-17, 2026-08-28, 2026-09-17, 2026-09-28, 2026-10-19, 2026-10-26, 2026-11-16, 2026-11-19, 2026-11-30
+KF-möten: 2026-02-10, 2026-03-19, 2026-04-09, 2026-06-09, 2026-09-17, 2026-10-28, 2026-11-12, 2026-12-10; KS-möten: 2026-06-15, 2026-07-03, 2026-08-17, 2026-08-28, 2026-09-17, 2026-09-28, 2026-10-19, 2026-10-26, 2026-11-16, 2026-11-19, 2026-11-30, 2026-12-02
 Nuvarande sammanfattning: Budget 2027 hittades varken i KF 2026-06-09, KS 2026-10-19 eller kallelsen till KF 2026-10-28. Skolan arbetar med 'effektiviseringar och neddragningar', och i februari 2026 hölls ett extra KS om 'Budget i balans skola och förskola 2026'. Reformen nämns inte.
 Luckor: Datum för KF-beslutet om budget 2027 har inte hittats och beslutet tas troligen nov–dec 2026. Kallelsen till KF 2026-09-17 gick inte att öppna (tidigare körning). Inga budgetförslag eller förvaltningsunderlag 2027 har hittats. Sökkvoten (3) är förbrukad. Den automatiska hämtningen 2026-11-07 hittade reformorden i fullmäktiges kallelse 2026-04-09 (årsredovisning), men det är ingen budgethandling för 2027 med ramar, belopp eller förslag.
 
@@ -140,73 +140,80 @@ miljöbalkens deltar genom Teams
 
 - Inga reformord i hela texten (322 sidor).
 
-### Protokoll KS 2026-05-25.pdf Pdf, 454.3 kB.
+### Protokoll KS 2026-11-30 extra.pdf Pdf, 7.5 MB.
 
-https://www.storfors.se/download/18.4524525f19e63383b9a265c0/1780067291210/Protokoll%20KS%202026-05-25.pdf
+https://www.storfors.se/download/18.53f408c31a22c4ab50ed3a/1796113803212/Protokoll%20KS%202026-11-30%20extra.pdf
 
-Sidor: 55. Budget 2027 enligt titeln: oklart.
+Sidor: 29. Budget 2027 enligt titeln: oklart.
 
 **Förstasidorna**
 
 ```
-STORFORS KOMMUN PROTOKOLL Sida 1 (56)
+STORFORS KOMMUN PROTOKOLL Sida 1 (7)
 Datum Organ
-2026-05-25 Kommunstyrelsen
-Protokoll kommunstyrelsen
-Plats och tid: Sammanträdesrum Kerimäki, kommunhuset Storfors, 2026-05-25, kl. 08:15-14:52
-Ajournering kl. 09:33-09:49, 10:56-11:05, 11:49-12:55, 14:14-14:24
+2026-11-30 Budgetberedning
+Protokoll Kommunstyrelsen
+Plats och tid: Kerimäki, Kommunhuset, 2026-11-30, kl. 08:45-09:10
 Beslutande
 Ingmar Olsson (M), ordförande
-Eva-Lotta Härdig-Eriksson (S), 1:e vice ordförande
-Mikael Lind (C)
+Lina Øygarden (M), tjänstgörande ersättare för Mikael Lind (C)
 Juhani Verkkoperä (SD)
 Anna-Karin Ekström (SD)
 Janina Hjälm (S)
 Peter Högberg (V), tjänstgörande ersättare för Jimmy Pettersson (V)
 Martina Eriksson (M)
 Kristina Blomquist (S)
+Jonas Carlberg (S), tjänstgörande ersättare för Eva-Lotta Härdig-Eriksson (S)
 Ej tjänstgörande ersättare
-Eivor Lindberg (KD)
-Lina Øygarden (M)
+Eivor Lindberg
 Övriga deltagande
 Johan Rosqvist, kommunchef
-Nicole Lindberg, kommunsekreterare
-Pernilla Pettersson, socialchef
 Annelie Izindre, skolchef
-Daniel Bekking, HR-chef (närvarar §§ 88-89 som föredragande)
-Hanna Andersson, miljöstrateg (närvarar §§ 75-76 som föredragande)
-Christel Iversen, Personligt ombud Värmland (närvarar § 77 som föredragande)
-Åsa Jildesten, Personligt ombud Värmland (närvarar § 77 som föredragande)
-Pajo Vujic, ekonom (närvarar 86 som föredragande)
-Alva Johansson, trygghetssamordnare (närvarar § 84 som föredragande, deltar digitalt)
+Pernilla Pettersson, socialchef
+George Afram, kommunsekreterare
+Paragrafer: §220 - §223
+Utses att justera: Direktjustering
+Justeringens plats och tid: Digital justering/direktjustering
+Underskrifter
+____________________________
+George Afram, sekreterare
+____________________________
+Ingmar Olsson, ordförande
 ```
 
 **Rader om budget och 2027**
 
-- s. 3: § 102 Information om budget 2027 ..............................................................................................42
-- s. 31: besparingsmöjligheter. Kostnaden är till största delen inräknad i budgetarbetet till 2027 där
-- s. 40: § 102 Information om budget 2027
-- s. 43: investeringsmedel för strategiska fastighetsköp i budgetförslaget för 2027.
-- s. 43: investeringsmedel för strategiska fastighetsköp i budgetförslaget för 2027.
-- s. 54: • Hjälpmedelsnämndens beslut 2026-04-29 § 23 Ekonomi och budget 2027, inkl. bilaga
+- s. 3: § 223 Budget 2027, plan 2028-2030 ..............................................................................................7
+- s. 5: • Punkt 4, Budget 2027, plan 2028-2030.
+- s. 7: § 223 Budget 2027, plan 2028-2030
+- s. 7: Kommunstyrelsen beslutar att föreslå kommunfullmäktige att anta budget 2027, plan 2028–2030
+- s. 7: enligt Bilaga 1 - Budget 2027 samt plan 2028–2030 – Budgetberedningens förslag.
+- s. 7: Kristina Blomquist (S) yrkar på egen budget enligt Bilaga 2 KS 2026-11-30 Budgetförslag 2027-
+- s. 9: § 223 Bilaga 1 KS 2026-11-30 Budget 2027 samt plan 2028-2030 - Budgetberedningens förslag
+- s. 9: Budget 2027 samt
+- s. 10: Storfors kommun Budget 2027, Plan 2028 - 2030 ..................................................................... 2
+- s. 10: Budget 2027 – 2030 ............................................................................................................. 10
+- s. 11: Storfors kommun Budget 2027, Plan 2028 - 2030
+- s. 11: Kommunstyrelsen har beslutat att föreslå nedanstående budget 2027 samt plan 2028 – 2030 för
 
 **Beslut och förslag**
 
-- s. 43: investeringsmedel för strategiska fastighetsköp i budgetförslaget för 2027.
-- s. 43: investeringsmedel för strategiska fastighetsköp i budgetförslaget för 2027.
-- s. 54: • Hjälpmedelsnämndens beslut 2026-04-29 § 23 Ekonomi och budget 2027, inkl. bilaga
+- s. 7: Kommunstyrelsen beslutar att föreslå kommunfullmäktige att anta budget 2027, plan 2028–2030
+- s. 7: enligt Bilaga 1 - Budget 2027 samt plan 2028–2030 – Budgetberedningens förslag.
+- s. 7: Kristina Blomquist (S) yrkar på egen budget enligt Bilaga 2 KS 2026-11-30 Budgetförslag 2027-
+- s. 9: § 223 Bilaga 1 KS 2026-11-30 Budget 2027 samt plan 2028-2030 - Budgetberedningens förslag
+- s. 11: Kommunstyrelsen har beslutat att föreslå nedanstående budget 2027 samt plan 2028 – 2030 för
+- s. 11: ning för år 2025. Samma finansiella mål föreslås att gälla för år 2027.
 
 **Skola och utbildning (rader med belopp)**
 
-- s. 3: § 94 Rekrytering av förändringsledare till kommunens skolverksamhet ...................................33
-- s. 4: § 105 Start projektering renovering av Bjurtjärns skola ..............................................................46
-- s. 18: Skolbarnomsorg 50 436 kr 53 462 kr
-- s. 18: Förskoleklass 83 447 kr 88 453 kr
-- s. 20: Skollagen 15 kap 32 § anger bestämmelser vad som gäller kring inackorderingstillägg för
-- s. 20: kommunala gymnasieskolor och den lägsta nivån för inackordering är 1/30 av prisbasbeloppet.
-- s. 31: förändringar i Storfors skolor 2026-04-21
-- s. 44: § 105 Start projektering renovering av Bjurtjärns skola
+- s. 17: med 2030. Vi ser att antal barn i förskoleåldern 1 - 5 år beräknas minska under perioden. Skol-
+- s. 19: befintlig skola i Bjurtjärn med ett belopp på 38 mnkr år 2026 som inte påbörjades och därför är
+- s. 21: Skola 104 330 99 682 106 171 93 785 95 909 98 557
+- s. 26: Kommunfullmäktige har beslutat att renovera Bjurtjärns skola för 38 mkr. En projektering pågår
+- s. 27: • Satsning på biblioteket och kulturskolan, 200 tkr
+- s. 27: Grundskola 14 000
 
 **Reformorden**
 
-- Inga reformord i hela texten (55 sidor).
+- Inga reformord i hela texten (29 sidor).

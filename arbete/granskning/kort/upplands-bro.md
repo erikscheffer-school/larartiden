@@ -2,7 +2,7 @@
 
 Webbplats: https://www.upplands-bro.se/
 Portal: Kommunkartan, Public 360 OpenGov
-Hämtade dokument: 47, hämtfel: 33
+Hämtade dokument: 53, hämtfel: 40
 Mötessida: https://www.upplands-bro.se/kommun-och-politik/handlingar-och-protokoll/moten-och-protokoll/moten-och-protokoll-for-pensionarsradet.html
 KF-möten: 2026-09-26, 2026-09-30, 2026-10-21; KS-möten: 2026-09-26, 2026-10-26
 Nuvarande sammanfattning: Kommunplan 2026–2028 nämner inte reformen.

@@ -1,5 +1,38 @@
 [
  {
+  "url": "https://www.vargarda.se/download/18.36ceae61a2278ab3e8e6/1796119757806/Protokoll%20Kommunstyrelsen%202026-11-25%20-%20scannad%20version.pdf",
+  "titel": "Ta del av protokollet i sin helhet",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "32df638a716a0f7168f966855710c6141d72d5c96ccb591e20fed4a91c48935e",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 68,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0,
+  "ocr": true
+ },
+ {
+  "url": "https://www.vargarda.se/download/18.36ceae61a2278ab3e811c/1796134942592/Kallelse%20Kommunfullm%C3%A4ktige%202026-12-09.pdf",
+  "titel": "Ta del av kallelsen i sin helhet",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "0e6b865120b943cea0fd0ea0781070e461f5c2dacc32ea251fc5f0921067fedf",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 5,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://www.vargarda.se/download/18.57bc3e911a203a0c6651c7/1795708006919/Protokoll%20B&M%20261126.pdf",
   "titel": "Ta del av protokollet i sin helhet",
   "typ": "pdf",

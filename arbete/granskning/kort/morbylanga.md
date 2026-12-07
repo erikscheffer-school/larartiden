@@ -2,7 +2,7 @@
 
 Webbplats: https://www.morbylanga.se/
 Portal: ingen känd
-Hämtade dokument: 55, hämtfel: 1
+Hämtade dokument: 58, hämtfel: 1
 Mötessida: https://www.morbylanga.se/kommun-och-politik/arkiv-och-allmanna-handlingar/moten-och-protokoll/
 KF-möten: 2026-02-23, 2026-04-20, 2026-06-15, 2026-09-13, 2026-10-15, 2026-10-16, 2026-10-19, 2026-11-07, 2026-11-13; KS-möten: okända
 Nuvarande sammanfattning: Ingen budget 2027 hittad; senast funna är kommunbudget 2026 med flerårsplan 2027–2029 (KF 2025-11-17), som inte nämner reformen. Kommunen var remissinstans för SOU 2025:26 och skrev (2025-05-21) att föreslagna medel inte räcker och att riktade statsmedel behövs.

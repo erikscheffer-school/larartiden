@@ -1,5 +1,21 @@
 [
  {
+  "url": "https://www.sollentuna.se/globalassets/kommun-och-politik/fakta-om-sollentuna/fakta-och-statistik/befolkningsprognos/sollentuna-befolkningsprognos-kommunen-och-delomraden-2026-2035.pdf",
+  "titel": "2026-05-06 Sollentuna kommun Befolkningsprognos 2026–2035",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "89e1167b344c16fa1e71277caada18a12f8fb27dc7e25c84533b5e20038dc1fa",
+  "sökning": 1,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 52,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://www.sollentuna.se/nyheter--press/nyhet-kommun--politik/okad-budget-starker-skola-vard-och-socialt-stod/",
   "titel": "Ökad budget stärker skola, vård och socialt stöd",
   "typ": "html",

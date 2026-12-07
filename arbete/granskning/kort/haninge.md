@@ -2,9 +2,9 @@
 
 Webbplats: https://www.haninge.se/
 Portal: Ciceron, Politikerportal, eNämnd
-Hämtade dokument: 16, hämtfel: 1
-Mötessida: https://www.haninge.se/kommun-och-politik/politik-och-organisation/organisation/politikerportal/
-KF-möten: 2026-05-22, 2026-05-26, 2026-08-14, 2026-09-18, 2026-09-21, 2026-10-12, 2026-10-16, 2026-11-13, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25; KS-möten: 2026-02-03, 2026-09-21, 2026-11-13
+Hämtade dokument: 19, hämtfel: 2
+Mötessida: https://www.haninge.se/kommun-och-politik/politik-och-organisation/moten-och-handlingar/kommunfullmaktige/
+KF-möten: 2026-05-26, 2026-08-14, 2026-09-18, 2026-09-21, 2026-10-12, 2026-10-16, 2026-11-13, 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-12-02; KS-möten: 2026-02-03, 2026-09-21, 2026-11-13
 Nuvarande sammanfattning: Grundskolenämndens årsredovisning 2025 nämner reformen som risk med ökade personalkostnader. Budget 2027 ej hittad; nytt styre från okt 2026.
 Luckor: Diariet ej åtkomligt. Statusen ändrades 2026-11-07 från Nämnt utan belopp till Ej bedömbart än. Reformen nämns bara i dokument som inte är budgethandlingar för 2027 (till exempel remissvar, årsredovisning eller planer för 2026), och ingen budgethandling för 2027 med innehåll har granskats. Den automatiska hämtningen 2026-11-07 hittade reformorden i årsredovisning 2025, men det är ingen budgethandling för 2027 med ramar, belopp eller förslag.
 

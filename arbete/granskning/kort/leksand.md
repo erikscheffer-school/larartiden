@@ -2,7 +2,7 @@
 
 Webbplats: https://www.leksand.se/
 Portal: Netpublicator
-Hämtade dokument: 76, hämtfel: 0
+Hämtade dokument: 91, hämtfel: 0
 Mötessida: https://leksand.se/kommun-och-politik/politik-och-demokrati/politisk-organisation/radgivande-organ
 KF-möten: 2026-06-01, 2026-09-09, 2026-10-20, 2026-10-21, 2026-11-09, 2026-11-12; KS-möten: 2026-06-01, 2026-10-26, 2026-11-12
 Nuvarande sammanfattning: Kommunplan 2027–2029 har inte behandlats av KF under 2026. Den står inte heller på dagordningen för KF 2026-11-09, där bara skattesatsen för 2027 tas upp. Dagordningarna för KF 2026-05-25, 2026-06-29 och 2026-10-20 i kommunens Netpublicator innehåller inget ärende om kommunplan eller budget 2027.
@@ -158,57 +158,66 @@ Bilagor 32
 
 - s. 18: lärarnas undervisningstid ska regleras från och med 2027. Kommunerna erhåller ökade statsbidrag
 
-### Kommunstyrelsen 2026-05-11 – Kallelse förstasida [Alla]
+### Kommunfullmäktige 2026-12-15 – 8. Kommunplan 2027 med inriktning 2028-2029 – 8.1 Tjänsteutlåtande kommunplan 2027 med inriktning 2028-2029
 
-https://docs.netpublicator.com/api/public/r67748107/document/17df65008c11cc19ef39-7c3e-42bb-8ad1-dfdc18625d70?hash=2b5ddd99fd11365-78599ec956b84928493-6d67b54a8f339594767
+https://docs.netpublicator.com/api/public/r67748107/document/4cbe1944e4a280bdf9ce-7488-40dc-a71a-dc264476f5ca?hash=2b5ddd99fd11365-cfb99c4b0fb94928457-38453f95c18810370946-ed41de54c9c810370970
 
-Sidor: 5. Budget 2027 enligt titeln: oklart.
+Sidor: 3. Budget 2027 enligt titeln: ja.
 
 **Förstasidorna**
 
 ```
-Sida
-KALLELSE 1(4)
-Datum
-2026-04-29
-Uppdaterad 2026-05-05
-Kommunstyrelsen
-Lotta Arnesson
-För att underlätta möteshanteringen
-ser vi gärna att yrkanden lämnas till
-ordförande och kommunsekreterare
-innan mötet.
-Kommunstyrelsens ledamöter
-Ersättare för kännedom
-Kommunstyrelsen
-Kommunhuset Plenisalen Måndag 2026-05-11 Kl 09:00
-KS-förmiddag
-Kl 9-12 Information och dialog om kommunplan 2027
-Förmiddagen leds av Samuel Svan och Lotta Zackrisson
-Föredragande:
-Kl 14-14.15 Jasmin Löf, ärende 11
-Ärenden med förslag till beslut
-1 Val av justerare
-Förslag: Lina Ruuth (SD)
-Måndag 18 maj
-2 Kommundirektören informerar 2026/12
-Förslag till beslut:
-Kommunstyrelsens beslut
-1. Lägga informationen till handlingarna.
-3 Utskottsordföranden informerar 2026/13
-Förslag till beslut:
+TJÄNSTEUTLÅTANDE
+2026-11-25
+Dnr: KOS 2026/xxx
+Verksamhetsstöd
+Samuel Svan, 0247-80597
+samuel.svan@leksand.se
+Kommunplan 2027 med inriktning för 2028–2029
+Sammanfattning
+Kommunplanen är Leksands kommuns årliga styrdokument som omfattar mål,
+budget, uppdrag och indikatorer. Kommunfullmäktiges mål och de uppdrag och
+indikatorer som beslutas i kommunplanen ska bidra till en effektiv och
+välfungerande verksamhet som strävar mot vision 2030 och skapar mesta
+möjliga nytta för kommuninnevånarna idag och i framtiden.
+Styret har lämnat förslag till kommunplan 2027 med inriktning 2028–2029.
+Kommunplanen utgår från den skattesats på 21,81 kr som fastställdes vid
+kommunfullmäktige 2026-11-09, § 15.
+Ekonomiska konsekvenser
+I kommunplanen anges förslag till hur kommunens resurser ska fördelas nästa år
+samt en plan för de två efterföljande åren. Finansieringen kommer från den
+kommunalskatt som kommunen tar in, de taxor och avgifter som kommunens
+verksamheter tar ut samt statsbidrag. Utkastet innebär ett budgeterat resultat för
+2027 med 14,4 mnkr eller 1,1 procent av skatter och bidrag.
+Samverkan med fackliga organisationer
+Information om det slutliga förslaget till kommunplan kommer att ges på CESAM
+den xx. Förvaltningen har informerat löpande om de ekonomiska och
+verksamhetsmässiga förutsättningar som ligger till grund för förslaget.
+Förslag till beslut
+Kommunfullmäktige:
+1. Anta kommunplan 2027 med inriktning för 2028–2029 för Leksands
+kommun
 ```
 
 **Rader om budget och 2027**
 
-- s. 1: Kl 9-12 Information och dialog om kommunplan 2027
+- s. 1: Kommunplan 2027 med inriktning för 2028–2029
+- s. 1: Styret har lämnat förslag till kommunplan 2027 med inriktning 2028–2029.
+- s. 1: 1. Anta kommunplan 2027 med inriktning för 2028–2029 för Leksands
+- s. 1: 2. Anta investeringsbudget för 2027–2030 enligt bilaga 1 till kommunplanen
+- s. 1: 3. Anta planprioriteringar för 2027–2029 enligt bilaga 2 till kommunplanen
+- s. 2: Kommunplan 2027 med inriktning för 2028–2029, daterad 2026-11-25
+- s. 2: Bilaga 1 till kommunplanen: Investeringsbudget för 2027–2030, daterad 2026-11-
+- s. 2: Bilaga 2 till kommunplanen: Planprioriteringar för 2027–2029, daterad 2026-11-
+- s. 2: Bilaga 4 till kommunplanen: Omvärldsanalys 2027, daterad 2026-02-10
 
 **Beslut och förslag**
 
+- s. 1: Styret har lämnat förslag till kommunplan 2027 med inriktning 2028–2029.
 
 **Skola och utbildning (rader med belopp)**
 
 
 **Reformorden**
 
-- Inga reformord i hela texten (5 sidor).
+- Inga reformord i hela texten (3 sidor).

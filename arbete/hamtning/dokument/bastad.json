@@ -1,5 +1,39 @@
 [
  {
+  "url": "https://www.bastad.se/download/18.26737ffc1a217d331e430624/1796195254996/Budget-2027-med-plan-2028-2029-for-Bastads-kommun.pdf",
+  "titel": "Budget 2027 och plan 2028-2029\npdf, 403.3 kB.",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "70ab6d9b806cbeb70b584c18b8a7ccadb49af2e01656b3834e9e534d8facc46a",
+  "sökning": 3,
+  "kommunnamn_i_text": false,
+  "budget2027": true,
+  "sidor": 36,
+  "nämner_reformen": true,
+  "ord": [
+   "undervisningstid",
+   "undervisningstimmar"
+  ],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 19,
+    "ord": "undervisningstimmar",
+    "reform": true,
+    "utdrag": "n Regeringen har beslutat att reglera tiden för lärares och förskollärares undervis- ningsuppdrag. Det innebär att det ska sättas en högsta gräns för hur många undervisningstimmar en lärare kan ha. Det ska också finnas en lägsta gräns för hur mycket tid en förskollärare eller lärare ska ha för att planera och följa upp sin undervisning.",
+    "belopp_nara": false
+   },
+   {
+    "sida": 33,
+    "ord": "undervisningstid",
+    "reform": true,
+    "utdrag": "885 885 Yrkesvux -800 -800 Lärarnas reglerade undervisningstid, HT 2027 -2 000 -2 000 Nytt reglemente 2027-2030 KAA till socialnämnden",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 3
+ },
+ {
   "url": "https://www.bastad.se/nyheter/nyheter/2026-03-27-nytt-fran-kommunfullmaktige---mars-2026.html",
   "titel": "Nytt från kommunfullmäktige - mars 2026 - Båstads kommun",
   "typ": "html",

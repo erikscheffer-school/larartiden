@@ -1,5 +1,29 @@
 [
  {
+  "url": "https://www.alvesta.se/wp-content/uploads/2026/05/Arsredovisning-2025-inklusive-beslut.pdf",
+  "titel": "Årsredovisning för Alvesta kommun år 2025",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "a070246fb41ebbf0d6f9f8888a57df714d7c6237ec6139f3167bd673f333c422",
+  "sökning": 2,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 95,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 37,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "den för köpt utbildning minskar inom grundskola med 1,3 miljoner kr i och med att antalet elever på Växjö islamiska skola minskat. Förvaltningen fick ett högre statsbidrag till elevhälsan än för- väntat, motsvarande 1,3 miljoner kr. Våra kommunala grundskolor går inklusive deras fritidsverksamhet med totalt +0,3 miljoner kr. Förv",
+    "belopp_nara": true
+   }
+  ],
+  "antal_träffar": 1
+ },
+ {
   "url": "https://www.alvesta.se/wp-content/uploads/2026/03/Handlingar-for-mote-Kommunstyrelsen-den-2026-03-10.pdf",
   "titel": "Kommunstyrelsen Kallelse / Underrättelse Sida 1(3) Utskicksdatum 2026-03-03",
   "typ": "html",

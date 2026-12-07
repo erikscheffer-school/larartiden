@@ -1,5 +1,84 @@
 [
  {
+  "url": "https://www.eskilstuna.se/download/18.28c622f01993711570317d25/1782740537329/Riktlinjer%20f%C3%B6r%20ekonomiskt%20bist%C3%A5nd%20i%20Eskilstuna%20kommun.pdf",
+  "titel": "STYRDOKUMENT Riktlinjer för ekonomiskt bistånd i ...",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "dfd8b5a42145c0c889f4e0ff73bbd72a814c5394e44b51672376935cce189cca",
+  "sökning": 1,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 61,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.eskilstuna.se/download/18.145180a519d9b25d7283e3c/1776956538018/000%20Samh%C3%A4llsbyggnadsn%C3%A4mndens%20protokoll%202026-04-23%20%C2%A7%2056.pdf",
+  "titel": "Samhällsbyggnadsnämnden Sammanträdesprotokoll Sammanträdesdatum 2026-04-23",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "e2199183b556ea8767b7d3f0f33dd344a1a942263d3523865e878e76d0de612f",
+  "sökning": 1,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 7,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.eskilstuna.se/download/18.c64bc1a19b353d7ad722f6b/1769440732744/000%20Samh%C3%A4llsbyggnadsn%C3%A4mndens%20protokoll%202026-01-20.pdf",
+  "titel": "Samhällsbyggnadsnämnden Sammanträdesprotokoll Sammanträdesdatum 2026-01-20",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "b71a49c52daca1a3bb00768162e268472ea5f44d5dd85127f5e9e8119e41be17",
+  "sökning": 1,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 25,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.vasteras.se/download/18.50773fd119c9337197f33e38/1773240039757/16.%20Dimensionering%20av%20kommunal%20vuxenutbildning%20i%20egen%20regi%202027.pdf",
+  "titel": "Dimensionering av kommunal vuxenutbildning i egen regi ...",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "458cd420ddd0508e16d390094b1257e34ba0112257172dc0ee81b66d5a334b29",
+  "sökning": 2,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 22,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 9,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "tbildningen erhåller en fast ersättning per utbildningsplats. Budgeten för att bekosta detta finns hos Vuxenutbildningscentrum, VUC. Inga statsbidrag utgår direkt till skolenheten som bedriver vuxenutbildningen, utan statsbidragen går till VUC. Statsbidraget för yrkesvux medfinansierar",
+    "belopp_nara": false
+   },
+   {
+    "sida": 21,
+    "ord": "lärartäthet",
+    "reform": false,
+    "utdrag": "6.6.2 lokaler. I detta arbete har särskild hänsyn tagits till begränsningar kopplade till lokaler, APL‑kapacitet, utrustning, lärartäthet samt ekonomiska ramar. Sammantaget utgör dimensioneringsförslaget för 2027 en avvägd och behovsstyrd planering som säkerställer att Väs",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 4
+ },
+ {
   "url": "https://www.ekuriren.se/debatt/artikel/det-dyraste-eskilstuna-kan-gora-ar-att-spara-pa-skolan/r23g1e2l",
   "titel": "DEBATT: Det dyraste Eskilstuna kan göra är att spara på skolan",
   "typ": "html",

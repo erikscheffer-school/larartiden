@@ -1,5 +1,29 @@
 [
  {
+  "url": "https://www.op.se/asikter/ragunda-behover-en-ny-skolpolitik/",
+  "titel": "Ragunda behöver en ny skolpolitik – Östersunds-Posten",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "d13af3ed6a0af03053b8ff59a53fddfc237a726be87475e45a64ccf33035fd8b",
+  "sökning": 2,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 1,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "Ragunda efter skolans nedläggning. Totalt drygt 40 personer, barn och vuxna. Det innebär inte bara färre invånare, än om skolan varit kvar, utan också minskade statsbidrag och skatteintäkter, som uppskattas till cirka 2,5–3 miljoner kronor. Kostnaderna för elever som går i andra kommuners skolor, tillsammans med förlorade skattei",
+    "belopp_nara": true
+   }
+  ],
+  "antal_träffar": 2
+ },
+ {
   "url": "https://www.ragunda.se/download/18.1d2806cb1877920d953c755/1773311530900/Bygg-%20och%20milj%C3%B6n%C3%A4mndens%20delegationsordning.pdf",
   "titel": "Bygg- och miljönämndens delegationsordning",
   "typ": "pdf",

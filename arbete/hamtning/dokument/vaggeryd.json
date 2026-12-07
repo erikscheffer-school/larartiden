@@ -1,5 +1,37 @@
 [
  {
+  "url": "https://www.vaggeryd.se/download/18.600d26f01a217bea8ed1c720/1796212105667/Arvodesreglemente%202027-2030-%20antagen%20av%20KF2026-11-23.pdf",
+  "titel": "Arvodesreglemente 2027-2030- antagen av KF2026-11-23.pdf Öppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "70682a49d55ac25864255d4d7834a17adcc103275ef4569a31be7101fb5cffd1",
+  "sökning": 5,
+  "kommunnamn_i_text": false,
+  "budget2027": true,
+  "sidor": 17,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://medborgare.vaggeryd.se/committees/kultur-och-fritidsnamnden-kfn/mote-2026-06-04",
+  "titel": "Möte 2026-06-04 | MeetingPlus [sv]",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "4a8c53780605cad6703d1aa870bad4888e263d9adff7ea6fa8e0d74f50aa2fa9",
+  "sökning": 6,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://www.vaggeryd.se/download/18.1a0f1e0d1a1f8b1529b16df8/1795598194729/Kommunala%20sammantr%C3%A4den%202027_webb.pdf",
   "titel": "Kommunala sammanträden 2027\nPdf, 64.8 kB.",
   "typ": "pdf",

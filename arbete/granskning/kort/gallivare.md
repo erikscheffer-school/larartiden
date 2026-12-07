@@ -2,9 +2,9 @@
 
 Webbplats: https://www.gallivare.se/
 Portal: Ciceron, eNämnd
-Hämtade dokument: 80, hämtfel: 1
+Hämtade dokument: 82, hämtfel: 1
 Mötessida: https://gallivare.se/kommun-och-politik/politik-och-demokrati/moten-och-protokoll
-KF-möten: 2026-02-09, 2026-03-23, 2026-04-20, 2026-06-15, 2026-09-13, 2026-09-21, 2026-10-19, 2026-10-26, 2026-11-26; KS-möten: 2026-01-19, 2026-02-12, 2026-02-26, 2026-03-30, 2026-04-13, 2026-05-25, 2026-08-24, 2026-09-07, 2026-10-12, 2026-11-16
+KF-möten: 2026-02-09, 2026-03-23, 2026-04-20, 2026-06-15, 2026-09-13, 2026-09-21, 2026-10-19, 2026-10-26, 2026-11-26, 2026-12-01; KS-möten: 2026-01-19, 2026-02-12, 2026-02-26, 2026-03-30, 2026-04-13, 2026-05-25, 2026-08-24, 2026-09-07, 2026-10-12, 2026-11-16
 Nuvarande sammanfattning: Ingen kommunplan/budget 2027 hittades. KS-protokollet 2025-09-08 gäller kommunplanen 2026 med plan 2027–2029 och nämner inte reformen. Det tyder på att Gällivare beslutar budget på hösten.
 Luckor: Kommunplan/budget 2027, KS/KF-protokoll från hösten 2026 och barn- och utbildningsnämndens underlag hittades inte. Datum för KF:s budgetbeslut 2027 är okänt. Sökkvoten (3 sökningar) är förbrukad. 2026-11-09: KS 2026-01-19 § 4 antog mål- och budgetanvisning 2027–2030; anvisningen är ingen budget med ramar och räcker inte för en status.
 

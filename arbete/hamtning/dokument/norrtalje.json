@@ -1,5 +1,101 @@
 [
  {
+  "url": "https://www.mynewsdesk.com/se/norrtalje_kommun/pressreleases/mittenstyrets-budget-foer-2027-ansvar-foer-framtiden-och-vaelfaerden-3481553",
+  "titel": "Mittenstyrets budget för 2027: Ansvar för framtiden och välfärden | Norrtälje kommun",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "b7e7a4fce77275471c1754a26911222717816086bd5e52a9dbed25801f3b0590",
+  "sökning": 6,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.mynewsdesk.com/se/norrtalje_kommun/pressreleases/pressinbjudan-mittenstyret-presenterar-sin-budget-foer-2027-3478539",
+  "titel": "Pressinbjudan: Mittenstyret presenterar sin budget för 2027 | Norrtälje kommun",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "b441dddde3b3e5e66aede88d7870c61f1e22439bbd81963bb6c452acaee93d97",
+  "sökning": 6,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.mynewsdesk.com/se/norrtalje_kommun/pressreleases/det-politiska-styret-drar-ur-skolfoerslaget-fraan-kommunstyrelsen-3485111",
+  "titel": "Det politiska styret drar ur skolförslaget från kommunstyrelsen | Norrtälje kommun",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "a811c74797da859fc59739fb20aa0d31e6c720ab9a187805411007cf40efa5b6",
+  "sökning": 2,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 1,
+    "ord": "lärartäthet",
+    "reform": false,
+    "utdrag": "s gruppledare Catarina Wahlgren säger: - Förslaget till Skolstruktur 2027 skulle bland annat leda till mindre barngrupper i förskolan med bibehållen eller ökad lärartäthet. Det är väldigt viktigt för oss, och kommer att vara en del i det fortsatta arbetet. Ämnen Skola Politik, allmänt Ekonomipolitik Regioner Stockholm Vi ska vara",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 1
+ },
+ {
+  "url": "https://www.norrteljetidning.se/debatt/har-norrtalje-rad-att-stanga-sina-skolor/",
+  "titel": "Har Norrtälje råd att stänga sina skolor? – Norrtelje Tidning",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "0afb4256ecf2d70d0f0539db9c53454bceceb71731ca7c51bdf16a890eaa0a29",
+  "sökning": 2,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://alltomnorrtalje.se/pressas-om-tidigare-loften-falk-inget-vallofte/",
+  "titel": "Pressas om tidigare löften – Falk: ”Inget vallöfte” - Allt om Norrtälje",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "01822a03bc81331b6e43be99366979f7cc979946d422f44817a5c15c55ac813d",
+  "sökning": 2,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 1,
+    "ord": "lärartäthet",
+    "reform": false,
+    "utdrag": "ala skolorna mer attraktiva. – Vår ambition är att erbjuda bra kommunala skolor som blir attraktiva val i den konkurrens som nu råder. Därav vill vi prioritera lärartäthet och mindre klasser före kostnader för lokaler som inte längre behövs. Vilka konkreta alternativ till nedläggning har utretts för skolorna i Grisslehamn, Rånäs,",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 1
+ },
+ {
   "url": "https://www.norrtalje.se/contentassets/042e5d0c63fe4059b7e4d3dec89ab409/bilaga-9-mal-och-budget-2027-2029pdf.pdf",
   "titel": "Mål & budget 2027–2029 (pdf)",
   "typ": "pdf",

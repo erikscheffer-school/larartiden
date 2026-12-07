@@ -1,5 +1,37 @@
 [
  {
+  "url": "https://www.hallandsposten.se/nyheter/hylte/budget-for-2027-klubbas-trots-tuff-kritik-det-saknas-visioner.4450f31f-da01-555f-b9b5-64797d3db4e0",
+  "titel": "Nu har budgeten för 2027 klubbats – trots tuff kritik | Hallandsposten",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "8220ee769896d4c51596f2e8976055f186ea48535cb7866517fa0b452f5db4f5",
+  "sökning": 6,
+  "kommunnamn_i_text": false,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.hylte.se/download/18.68e25e1219ed42d8da21c90e/1783069435704/Protokoll%20KSAU%202026-07-02.pdf",
+  "titel": "MÖTESPROTOKOLL Mötesdatum 2026-07-02 Kommunstyrelsens arbetsutskott",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "18aed46f03c7b0947b2b7a70b280f5eae3e7f0636503bde6b3620b15978b7efa",
+  "sökning": 1,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 9,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://www.hylte.se/download/18.6f91707a1a1c48657e614f00/1795161039962/Protokoll%20BUN%202026-11-17.pdf",
   "titel": "Protokoll BUN 2026-11-17.pdf",
   "typ": "pdf",

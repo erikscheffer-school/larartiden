@@ -1,5 +1,43 @@
 [
  {
+  "url": "https://www.borlange.se/download/18.3da9ae0319e6f87ff21aee3/1780490406904/%C3%85rsredovisning%202025.pdf",
+  "titel": "Årsredovisning 2025 Beslutad av Kommunfullmäktige, 2026-05-19 § 89",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "45f62c0880b0e66f712657c926bf3435a0098e8d045a95c86b5bde7c120dd8f9",
+  "sökning": 1,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 116,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 92,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "1 213,6 1 212,1 1 213,6 1 212,1 *) I posten föregående år ingick statsbidrag för utökning av sjuksköterskor på särskilda boenden med 3,2 mnkr samt extra medel från Skolverket med 2,6 mnkr. Not 9: Finansiella intäkter Finansiella intäk",
+    "belopp_nara": true
+   },
+   {
+    "sida": 57,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "gar för tidiga insatser och arbete på individ-, grupp- och organisationsnivå. • Det finns specialpedagogisk kompetens på samtliga grundskolor och riktade statsbidrag används strategiskt för att anställa fler specialpedagoger och speciallärare. Fortbildningsmöjligheter finns för medarbetare, och tre personer har påbö",
+    "belopp_nara": false
+   },
+   {
+    "sida": 90,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "nde. Gemensam central administration som ekonomi och personal fördelas inte ut på de olika verksamheterna. Not 2: Uppskattningar och bedömningar För erhållna statsbidrag från Skolverket har reservering gjorts för eventuell återbetalning av det sökta bidraget. Reserveringen grundar sig på återbetalningskrav om inte alla Skolverk",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 3
+ },
+ {
   "url": "https://www.borlange.se/download/18.7565929c19be70efec8419dc/1772032298069/Protokoll%20skoln%C3%A4mnden%202026-02-18%20%C2%A7%C2%A7%2011-20.pdf",
   "titel": "SAMMANTRÄDESPROTOKOLL sid 1(2) Sammanträdesdatum Skolnämnden 2026-02-18",
   "typ": "pdf",

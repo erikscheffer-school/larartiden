@@ -1,5 +1,130 @@
 [
  {
+  "url": "https://www.beloud.com/news/149126179",
+  "titel": "Styret håller skatten stilla – men Eslövsbornas lån rusar, Skåne, Eslöv Beloud",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "8f19c3aeb5e7028069eaf45297ffe4ea3dba139de6d86d9475d7f1f5c7479b34",
+  "sökning": 6,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "http://eslov.se/wp-content/uploads/kallelse-och-handlingar-till-kommunfullmaktige-2026-12-14.pdf",
+  "titel": "Kallelse och handlingar till kommunfullmäktiges sammanträde 2026-12-14",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "3af408ca290b354c21c4797c393703f2bcf298820c1de0180c41c2f60f4c2380",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 418,
+  "nämner_reformen": true,
+  "ord": [
+   "tid för undervisningsuppdraget",
+   "undervisningsuppdrag"
+  ],
+  "belopp_nära_träff": true,
+  "träffar": [
+   {
+    "sida": 294,
+    "ord": "undervisningsuppdrag",
+    "reform": true,
+    "utdrag": "Sveriges Lärare undrar var i budgeten man kan se att arbetsgivaren har tagit höjd för den nya regleringen av lärares undervisningsuppdrag och tid för planering/upp följ ning. Arbetsgivaren svarar att de ligger i posten om 4,7 mkr som kallas",
+    "belopp_nara": true
+   },
+   {
+    "sida": 188,
+    "ord": "undervisningsuppdrag",
+    "reform": true,
+    "utdrag": "ädesprotokoll 2026-09-16 Barn- och familjenämnden En rad reformer har beslutats, bland annat tid för lärares undervisningsuppdrag som kommer att införas under 2027. Arbetet med att ta fram kostnaderna för denna reform pågår, och det finns stor risk att statsbidrag för detta inte kommer at",
+    "belopp_nara": false
+   },
+   {
+    "sida": 194,
+    "ord": "undervisningsuppdrag",
+    "reform": true,
+    "utdrag": "rad reformer har beslutats och kommer under budgetår 2027 och under de kommande budgetåren att träda i kraft. Under 2027 kommer tid för lärares undervisningsuppdrag att införas, kommunen har fortfarande för lite information för att kunna räkna fullt ut på de ekonomiska konsekvenserna av detta. St",
+    "belopp_nara": false
+   },
+   {
+    "sida": 195,
+    "ord": "undervisningsuppdrag",
+    "reform": true,
+    "utdrag": "En fortsatt utmaning inom anpassad grundskola är behovet av större lokaler. • Avsaknad av full finansiering kring tid för lärares undervisningsuppdrag, samt minskning av statsbidraget stärkt kunskapsutveckling kommer att leda till besparingar inom grundskolan om motsvarande pengar inte erh",
+    "belopp_nara": false
+   },
+   {
+    "sida": 209,
+    "ord": "undervisningsuppdrag",
+    "reform": true,
+    "utdrag": "ntinuerligt för att samtliga mål ska vara uppfyllda innan periodens slut. Nämndens verksamheter står inför utmaningar kommande år, bland annat reformen Tid för undervisningsuppdrag som införs hösten 2027, nytt betygsystem, tillhandahålla aktivitetskrav för personer som får försörjningsstöd och fler elever på anpassat gymnasium. Utdra",
+    "belopp_nara": false
+   },
+   {
+    "sida": 212,
+    "ord": "tid för undervisningsuppdraget",
+    "reform": true,
+    "utdrag": "je år visar fortsatt försiktigt positiva resultat, vilket indikerar att de genomförda åtgärderna har haft avsedd effekt. Omvärld • Den statliga reformen Tid för undervisningsuppdraget införs hösten 2027 och syftar till att ge lärare bättre förutsättningar. Reformen tydliggör att undervisningsuppdraget omfattar undervisning, pla",
+    "belopp_nara": false
+   },
+   {
+    "sida": 304,
+    "ord": "lärartäthet",
+    "reform": false,
+    "utdrag": "der. Kommunen bedömer därför att det inte är ändamålsenligt att generellt besluta om minskade barn- och elevgrupper/lärartäthet. Yrkande 2 Sveriges Lärare yrkar att Eslövs kommun minskar elevgruppernas storlek i skolan",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 17
+ },
+ {
+  "url": "http://eslov.se/wp-content/uploads/protokoll-kommunstyrelsen-2026-11-30_for-anslag-utan-sekretess.pdf",
+  "titel": "Kommunstyrelsens kallelser och protokoll — Eslövs kommun –",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "7df535087bcd361cdb00a5c5724aa97bf8072294c294c488c4a855e9f3eba920",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 33,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://eslov.se/kommun-politik/kommunens-organisation/kommunfullmaktige/fullmaktiges-sammantraden-och-protokoll/",
+  "titel": "Fullmäktiges kallelser och protokoll — Eslövs kommun",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "35bfae98d3c562089e43345df4c05f8d940bc4bab05c6064f5744db8a0b14b50",
+  "sökning": 2,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 1,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "003) Ansvarsprövning av 2021 års verksamhet för samtliga nämnder, styrelser och enskilda förtroendevalda i Eslövs kommun (KS.2022.0003) Överföring av generellt statsbidrag avseende Skolmiljarden och statsbidrag för att säkerställa god vård och omsorg för äldre (KS.2021.0001) Antagande av fritidspolitisk strategi 2022-2030 för Esl",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 2
+ },
+ {
   "url": "http://eslov.se/wp-content/uploads/kallelse-till-kommunstyrelsens-sammantrade-2026-11-30_till-hemsidan.pdf",
   "titel": "Kommunstyrelsens kallelser och protokoll — Eslövs kommun –",
   "typ": "pdf",

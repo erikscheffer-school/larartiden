@@ -1,5 +1,21 @@
 [
  {
+  "url": "https://www.sla.se/karlsborg/kommunen-lanar-60-miljoner-till-va-satsningar",
+  "titel": "Kommunen lånar 60 miljoner till VA-satsningar  – Skaraborgs Allehanda",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "7df10d52bc29a4d874e744fe414b372ba9cb78d2923a8f8a25f84598136c045c",
+  "sökning": 6,
+  "kommunnamn_i_text": false,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://www.karlsborg.se/globalassets/documents/politiskt-beslutade-styrdokument/reglementen-och-agardirektiv/reglemente-folkhalsoradet.pdf",
   "titel": "Reglemente folkhälsorådet",
   "typ": "pdf",

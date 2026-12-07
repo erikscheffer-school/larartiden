@@ -1,5 +1,21 @@
 [
  {
+  "url": "https://www.falun.se/download/18.507e80fa19e6332001933d4d/1780730000494/Information%20om%20tomter%20i%20Tallskogen%20%2020260604.pdf",
+  "titel": "2026-06-04 Tomter i Tallskogen",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "4142f529e36b2378c8eb6a13ba63941ac18d30b42cc05c86f43d3aaaec765490",
+  "sökning": 1,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 10,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://www.falukuriren.se/falun/harbarget-far-ha-oppet-aret-runt-i-styrets-sista-budget",
   "titel": "Härbärget får ha öppet året runt i styrets sista budget – Falu-Kuriren",
   "typ": "html",

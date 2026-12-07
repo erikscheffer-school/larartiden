@@ -1,5 +1,37 @@
 [
  {
+  "url": "https://www.laxa.se/download/18.356a6a0c1a2358ad32616bfb/1796456596118/Kallelse%20KS%202026-12-08.pdf",
+  "titel": "Kallelse KS 2026-12-08.pdf\nPdf, 288.8 kB, öppnas i nytt fönster.",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "d5aac8b0cb65e01a001c30ed8563c292d171324fa25b7a960d08087864e978a8",
+  "sökning": 7,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 21,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.laxa.se/download/18.356a6a0c1a2358ad326175a2/1796463733728/Protokoll%20KS%202026-12-01.pdf",
+  "titel": "Protokoll KS 2026-12-01.pdf\nPdf, 1.4 MB, öppnas i nytt fönster.",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "00d20dcf67b24f23dec0953d484b5db4431dbde8360df5bd99960d9ff5ac8de9",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 36,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://www.laxa.se/download/18.5c0b4fd41a217e961956a03/1795770821060/Kallelse%20KS%202026-12-01.pdf",
   "titel": "Kallelse KS 2026-12-01.pdf\nPdf, 7.5 MB, öppnas i nytt fönster.",
   "typ": "pdf",

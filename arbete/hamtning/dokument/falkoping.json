@@ -1,5 +1,68 @@
 [
  {
+  "url": "https://www.falkoping.se/download/18.70d1f82819d70e1e38c11dd/1776691581215/Kallelse%20och%20handlingar%20-%20%20Kommunfullm%C3%A4ktige%202026-04-27%20-%20del%205.pdf",
+  "titel": "Falköpings kommuns finansrapport",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "07871d7d3cc7098111296ba4962ff68afad30947b49c603993fe911d7bb019aa",
+  "sökning": 1,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 259,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.falkoping.se/download/18.1eb706c819e6eadae8a452c/1781077974770/Handlingar%20kultur-%20och%20fritidsn%C3%A4mnden%202026-06-16.pdf",
+  "titel": "KALLELSE Sida 1 (3) Sammanträde med Kultur- och fritidsnämnden",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "304b354eda81f119dadfb2b9142e8279dbf2052c841cec6640013a5a12a49913",
+  "sökning": 1,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 186,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 28,
+    "ord": "undervisningstid",
+    "reform": false,
+    "utdrag": "ntervjuerna nämns bland annat projekt i skolan, kulturduschar, stråkfritidsinsatser och kulturpedagogisk verksamhet med större närvaro före och efter ordinarie undervisningstid. Dessa erfarenheter visar att det finns delar i den befintliga verksamheten som kan användas som utgångspunkt för fortsatt utveckling efter överflyttningen.",
+    "belopp_nara": false
+   },
+   {
+    "sida": 38,
+    "ord": "undervisningstid",
+    "reform": false,
+    "utdrag": "Intervjuerna visar exempel på kulturduschar, projekt i skolan, stråkfritidsinsatser och kulturpedagogisk verksamhet med större närvaro före och efter ordinarie undervisningstid. Dessa exempel visar att utvecklingen kan bygga vidare på befintliga erfarenheter, snarare än att börja om från början. En samlad bedömning är att Kulturskola",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 2
+ },
+ {
+  "url": "https://www.falkoping.se/download/18.582b050219c0f3580a611653/1772445231035/Riktlinje%20f%C3%B6r%20AI-anv%C3%A4ndning.pdf",
+  "titel": "Riktlinje för AI-användning",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "06af9c735babdaf9cf73d886677aa43f0bfe6774b07e6753338d567cf7557fb3",
+  "sökning": 1,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 4,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://www.falkoping.se/download/18.4933f3551a04786e30419134/1788525716726/Kallelse%20och%20handlingar%20-%20Kommunfullm%C3%A4ktige%202026-09-07.pdf",
   "titel": "Kallelse och handlingar - Kommunfullmäktige 2026-09-07.pdf",
   "typ": "pdf",

@@ -1,8 +1,8 @@
 # Boden (Norrbottens län)
 
 Webbplats: https://www.boden.se/
-Portal: Ciceron, Politikerportal, eNämnd
-Hämtade dokument: 1, hämtfel: 2
+Portal: eNämnd
+Hämtade dokument: 1, hämtfel: 4
 Mötessida: https://boden.se/kommun-och-politik/politik/politikerportal
 KF-möten: 2026-09-13; KS-möten: okända
 Nuvarande sammanfattning: Tre sökningar gav inga budgethandlingar för 2027 från Bodens kommun, bara gamla pressmeddelanden (2019) och irrelevanta träffar.

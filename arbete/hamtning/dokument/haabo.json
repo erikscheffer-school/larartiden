@@ -1,5 +1,45 @@
 [
  {
+  "url": "https://www.habo.se/download/18.2fcdce7b1a162f02e8f4dc75/1793112021654/Kallelse%20med%20handlingar%20VN%202026-11-03.pdf",
+  "titel": "Kallelse med handlingar VN 2026-11-03.pdf",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "b312b89978366d483612120b172243ad38a34308f1cbbbdfd0eb1c335f5e0ac3",
+  "sökning": 1,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 88,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.habo.se/download/18.6764815215a82aee52273975/1488546300136/Protokoll%20Kommunfullm%C3%A4ktige%202017-02-27.pdf",
+  "titel": "Protokoll Kommunfullmäktige 2017-02-27.pdf Pdf, 224.4 kB.",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "3753abb78ab161dea204fc43922ef710cd30b360afb4f9bb790afa0ead061086",
+  "sökning": 3,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 48,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 33,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "a, fritidshem och pedagogisk omsorg att gälla från och med den 1 mars 2017. Sammanfattning Skolverket fastställer slutligt statsbidrag för kommande bidragsår senast den sista december varje år. Statsbidraget betalas ut under förutsättning att kommunen följer villkoren i",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 3
+ },
+ {
   "url": "https://www.habo.se/download/18.118aff561a1f86515b64cda8/1795615989583/Protokoll%20direktjusterade%20paragrafer%20%C2%A7300-%C2%A7301%20Kommunstyrelsen%202026-11-25.pdf",
   "titel": "Protokoll direktjusterade paragrafer § 300-301 kommunstyrelsen 2026-11-25\npdf, 1.4 MB, öppnas i nytt fönster.",
   "typ": "pdf",

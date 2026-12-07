@@ -1,5 +1,37 @@
 [
  {
+  "url": "https://www.trosa.se/nyheter/budget-2027-ekonomisk-stabilitet-och-fortsatt-utveckling-med-smaskalig-tillvaxt",
+  "titel": "Budget 2027 – ekonomisk stabilitet och fortsatt utveckling med småskalig tillväxt - Trosa kommun",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "c171f0b7cf37fc818e14621431eedca35ff7e65cf91a8b53ec096f76a58095e9",
+  "sökning": 6,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.trosa.se/nyheter/ny-budget-med-okad-satsning-pa-foreningslivet",
+  "titel": "Ny budget - med ökad satsning på föreningslivet - Trosa kommun",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "7a375fe7d558731640d113a2a1e1aad95835fec7640cde1b8b1a0b07983b45fc",
+  "sökning": 2,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://www.trosa.se/nyheter/mandatfordelning-i-trosa-kommunfullmaktige-efter-valet-2026",
   "titel": "Mandatfördelning i Trosa kommunfullmäktige efter valet 2026 - Trosa kommun",
   "typ": "html",

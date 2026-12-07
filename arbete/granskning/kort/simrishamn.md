@@ -2,11 +2,69 @@
 
 Webbplats: https://www.simrishamn.se/
 Portal: Netpublicator
-Hämtade dokument: 78, hämtfel: 2
+Hämtade dokument: 87, hämtfel: 3
 Mötessida: https://www.simrishamn.se/politik-och-paverkan/anslagstavlan
-KF-möten: 2026-02-23, 2026-03-30, 2026-04-27, 2026-05-25, 2026-06-15, 2026-08-31, 2026-09-28, 2026-11-04; KS-möten: 2026-01-14, 2026-03-11, 2026-04-15, 2026-05-13, 2026-06-03, 2026-08-12, 2026-09-15, 2026-10-14, 2026-11-11, 2027-01-27
+KF-möten: 2026-02-23, 2026-03-30, 2026-04-27, 2026-05-25, 2026-06-15, 2026-08-31, 2026-09-28, 2026-11-04, 2026-11-30; KS-möten: 2026-01-14, 2026-03-11, 2026-04-15, 2026-05-13, 2026-06-03, 2026-08-12, 2026-09-15, 2026-10-14, 2026-11-11, 2027-01-27
 Nuvarande sammanfattning: Simrishamn har en flerårig 'Budget 2026–2030'. BUN:s kallelse 2026-06-16 har ärendet 'Budget 2027 - Resultatbudget', men handlingen gick inte att granska. Reformen nämns inte i de granskade kallelserna.
 Luckor: Själva budgetdokumentet 'Budget 2026-2030' och underlaget till BUN:s ärende 'Budget 2027 - Resultatbudget' hittades inte. Det är oklart om KF ska fatta ett separat beslut om budget 2027 hösten 2026.
+
+### Kallelse 2026-09-01 pdf, 205.7 kB.
+
+https://www.simrishamn.se/download/18.2494749c1a01f48f85e37a25/1787675069210/Kallelse%202026-09-01.pdf
+
+Sidor: 3. Budget 2027 enligt titeln: oklart.
+
+**Förstasidorna**
+
+```
+Barn- och utbildningsförvaltningen Kallelse 1 (2)
+Sammanträde Barn- och utbildningsnämnden
+Tid och plats tisdagen den 1 september 2026
+kl. 13.00
+Stora Mötesrummet BUF
+Kallade
+Ledamöter: Ersättare: (för kännedom)
+Jaennine Olesen (M) Beslutas i KF i augusti (M)
+Christina Brandt (M) Hans Vikbrant (C)
+Titti Öhrn (M) Anne-Li Roshagen (KD)
+Eva Persson (C)
+Jan Rydén (L)
+Christer Grankvist (S) Agneta Steen Selander (S)
+Else-Beth Rolf (S) Lennart Månsson (S)
+Martin Nkoubou (S)
+Vinda Ekström (MP) Ingalill Cedergren (ÖP)
+Tomas Assarsson (SD) Sofie Zhang Ingemansson (SD)
+Mats Jönsson (SD)
+Föredragande
+Ärenden
+1 Val av justerare 2026/1
+2 Fastställande av ärendelista 2026/2
+3 INFORMATION
+4 Information från förvaltningschef 2026 2026/3
+5 Information från ordförande 2026 2026/4
+6 REDOVISNING
+7 Budget 2026 - Intern kontroll - uppföljning 2025/40
+ADRESS: 272 80 Simrishamn
+BESÖK: Stortorget 6
+T ELEFON: 0414-819000
+```
+
+**Rader om budget och 2027**
+
+- s. 2: 19 Budget 2027 - Taxor och Avgifter 2026/30
+
+**Beslut och förslag**
+
+
+**Skola och utbildning (rader med belopp)**
+
+- s. 2: skollagen 2026
+- s. 2: 15 Samlad gymnasieskola på Södra kajen - svar på 2026/57
+- s. 2: 16 Ny förskola Simrishamn 2025/114
+
+**Reformorden**
+
+- Inga reformord i hela texten (3 sidor).
 
 ### Protokoll 2026-09-09 pdf, 187.1 kB, öppnas i nytt fönster.
 
@@ -118,75 +176,3 @@ TELEFON: 0414–819000
 **Reformorden**
 
 - Inga reformord i hela texten (4 sidor).
-
-### Protokoll 2026-09-24 pdf, 3 MB, öppnas i nytt fönster.
-
-https://www.simrishamn.se/download/18.3d6213e61a0adcd63d7907a9/1790599388934/Protokoll%20SN%20260924.pdf
-
-Sidor: 47. Budget 2027 enligt titeln: oklart.
-
-**Förstasidorna**
-
-```
-Socialnämnden Sammanträdesprotokoll
-2026-09-24
-Plats och tid Simrishamns sjukhus, sjukhusvägen 1, samlingssalen, kl 08.00-15.34,
-ajournering 14.10-14.51
-Beslutande Enligt särskild förteckning, sidan 2
-Övriga närvarande Enligt särskild förteckning, sidan 2
-Utses att justera Anton Wikbourn
-Justeringens Digital justering måndagen den 28 september
-plats och tid
-Underskrifter Paragrafer 98-125
-Sekreterare Dennis Lundbladh
-Ordförande Ingela Bröndel
-Justerande Anton Wikbourn
-ANSLAG/BEVIS
-Signature reference: a0aa0726-0b30-4154-8c52-8d3d9a9cf6d7
-Protokollet är justerat. Justeringen har tillkännagivits genom anslag
-Organ Socialnämnden
-Sammanträdesdatum 2026-09-24
-Datum för 2026-09-28 Datum för 2026-10-20
-anslags uppsättande anslags nedtagande
-Förvaringsplats Socialförvaltningen
-för protokollet
-Underskrift
-Dennis Lundbladh
-Justerandes sign Protokollsutdrag intygas:
-Sida 1 av 45
-Socialnämnden Sammanträdesprotokoll
-2026-09-24
-Beslutande: Ingela Bröndel (M)
-Monica Engebo (M)
-```
-
-**Rader om budget och 2027**
-
-- s. 3: § 108 Revidering av äskanden budget 2027–2031 2026/19 17 - 19
-- s. 14: budget i balans 2027. Uppdraget gavs vidare till socialförvaltningen genom socialnämndens
-- s. 14: Socialnämnden, åtgärdsplan budget i balans 2027
-- s. 14: • Att godkänna förvaltningens förslag till åtgärdsplan för budget i balans 2027 enligt
-- s. 14: • Att godkänna förvaltningens förslag till åtgärdsplan för budget i balans 2027 enligt
-- s. 17: Revidering av äskanden budget 2027–2031
-- s. 17: Socialförvaltningen har tagit fram en åtgärdsplan för att uppnå en budget i balans 2027.
-- s. 17: cirka 56 mnkr för 2027. I budgetskrivelsen inför budget 2027 bedömdes behovet öka
-- s. 17: Efter socialnämndens beslut om äskanden inför budget 2027 har förutsättningarna förändrats.
-- s. 19: • Att godkänna revidering av äskande inför budget 2027–2031.
-- s. 27: driftsbudgetram med 4 029 tkr för verksamhetsåret 2027.
-- s. 45: - Beslut KF 2026-06-15 – Investerings- och exploateringsbudget 2027–2031 med
-
-**Beslut och förslag**
-
-- s. 14: • Att godkänna förvaltningens förslag till åtgärdsplan för budget i balans 2027 enligt
-- s. 14: • Att godkänna förvaltningens förslag till åtgärdsplan för budget i balans 2027 enligt
-- s. 17: 2027–2031 som socialnämnden prioriterade och beslutade om i juni 2026. Därutöver har vissa
-- s. 17: Efter socialnämndens beslut om äskanden inför budget 2027 har förutsättningarna förändrats.
-- s. 18: socialnämnden fastställer reviderade äskanden för perioden 2027–2031 enligt föreliggande
-- s. 18: fullmäktigemål 2027 2028 2029 2030 2031
-
-**Skola och utbildning (rader med belopp)**
-
-
-**Reformorden**
-
-- Inga reformord i hela texten (47 sidor).

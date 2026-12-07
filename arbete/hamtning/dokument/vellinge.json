@@ -1,5 +1,21 @@
 [
  {
+  "url": "https://www.sydsvenskan.se/vellinge/vellinge-slar-av-pa-byggtakten-investeringar-for-300-miljoner-2027/",
+  "titel": "Vellinge slår av på byggtakten – investeringar för 300 miljoner 2027 – Sydsvenskan",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "d5241bc4da03a11a73247528f065d8b5908f080cbc24bd974deaff579f31429e",
+  "sökning": 2,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://vellinge.se/download/18.46606cd71a1c49895f74ed17/1794931847306/Bilaga%201%20F%C3%B6rslag%20till%20Taxor%20och%20avgifter%20Budget%202027.pdf",
   "titel": "Bilaga 1 Förslag till Taxor och avgifter Budget 2027.pdf\nPdf, 2.1 MB.",
   "typ": "pdf",

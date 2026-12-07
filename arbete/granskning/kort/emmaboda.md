@@ -2,9 +2,9 @@
 
 Webbplats: https://www.emmaboda.se/
 Portal: ingen känd
-Hämtade dokument: 63, hämtfel: 0
+Hämtade dokument: 66, hämtfel: 12
 Mötessida: https://www.emmaboda.se/kommun--politik/om-kommunen/politik-och-demokrati/kallelser-och-protokoll.html
-KF-möten: 2026-02-23, 2026-03-30, 2026-04-27, 2026-05-25, 2026-06-22, 2026-08-03, 2026-09-28, 2026-10-26, 2026-11-03, 2026-11-23; KS-möten: 2026-02-10, 2026-03-10, 2026-04-14, 2026-05-12, 2026-06-09, 2026-09-15, 2026-10-13, 2026-10-20, 2026-11-03, 2026-11-24
+KF-möten: 2026-02-23, 2026-03-30, 2026-04-27, 2026-05-25, 2026-06-22, 2026-08-03, 2026-09-28, 2026-10-26, 2026-11-03, 2026-11-23, 2026-12-14; KS-möten: 2026-02-10, 2026-03-10, 2026-04-14, 2026-05-12, 2026-06-09, 2026-09-15, 2026-10-13, 2026-10-20, 2026-11-03, 2026-11-24
 Nuvarande sammanfattning: KS beslutade 2026-03-10 (§ 42) att budget 2027 med flerårsplan 2028–2029 ska beslutas i november av nya kommunfullmäktige. Inga budgethandlingar för 2027 hittades. Varken KS-protokollet eller Budget 2026 med plan 2027–2028 nämner reformen.
 Luckor: Ej hittat: budgetförslag 2027, bildningsnämndens budgetunderlag 2027 och KF-protokoll för hösten 2026. Sökningar hittade bara äldre protokoll. Ramtabellerna i Budget 2026/plan 2027 gick inte att läsa ut. Kommunstyrelsen ändrade 2026-10-13 § 141 tidplanen för fastställande av budget 2027.
 

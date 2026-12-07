@@ -2,7 +2,7 @@
 
 Webbplats: https://www.hassleholm.se/
 Portal: ingen känd
-Hämtade dokument: 76, hämtfel: 0
+Hämtade dokument: 89, hämtfel: 2
 Mötessida: https://www.hassleholm.se/kommun-och-politik/kommunens-organisation/kommunstyrelsen/kallelser-protokoll-och-motestider-for-kommunstyrelsens-arbetsutskott
 KF-möten: 2026-08-24, 2026-10-20, 2026-11-24; KS-möten: 2026-01-30, 2026-06-22, 2026-06-23, 2026-09-11, 2026-11-18, 2026-11-24
 Nuvarande sammanfattning: Enligt lokalmedia (Frilagt, 2026-10-26) innehåller S-M-L-styrets förslag till budget 2027 ett sparkrav på barn- och utbildningsnämnden: 50 mnkr på fyra år, varav 12 mnkr 2027. Skolorganisationen ska ses över. Reformen om undervisningstid nämns inte i artikeln. Själva budgetdokumentet för 2027 hittades inte.

@@ -2,9 +2,9 @@
 
 Webbplats: https://www.nykoping.se/
 Portal: eNämnd
-Hämtade dokument: 64, hämtfel: 0
+Hämtade dokument: 79, hämtfel: 0
 Mötessida: https://www.nykoping.se/kommun--politik/politik-och-demokrati/kommunstyrelsen/kommunstyrelsen---tidigare-protokoll-och-kallelser/
-KF-möten: 2026-10-15, 2026-10-20, 2026-10-21, 2026-11-04, 2026-11-10, 2026-11-12, 2026-11-13, 2026-11-18, 2026-11-19, 2026-11-24, 2026-11-25, 2026-11-26; KS-möten: 2026-10-20, 2026-10-21, 2026-10-23, 2026-11-02, 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-18, 2026-11-19, 2026-11-24, 2026-11-25, 2026-11-26
+KF-möten: 2026-11-04, 2026-11-10, 2026-11-12, 2026-11-13, 2026-11-18, 2026-11-19, 2026-11-24, 2026-11-25, 2026-11-26, 2026-12-02, 2026-12-03, 2026-12-08; KS-möten: 2026-11-02, 2026-11-12, 2026-11-13, 2026-11-16, 2026-11-18, 2026-11-19, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-30, 2026-12-02, 2026-12-03
 Nuvarande sammanfattning: Budget 2027 hittades inte. Varken Budget 2026 med flerårsplan 2027–2028 (KF 2025-10-14) eller BUN:s mål och budget 2026 (BUN 2026-06-03) nämner reglerad undervisningstid.
 Luckor: OMKÖRNING R02: 3 webbsökningar gjordes. Budget 2027 hittades inte. Nyköping beslutar normalt i oktober (2025-10-14, 2024-10-08), men datumet 2026 är inte verifierat. BUN:s underlag för 2027 hittades inte.
 
@@ -128,67 +128,72 @@ Samordningsförbundet Sörmland
 
 - Inga reformord i hela texten (2 sidor).
 
-### Kommunstyrelsen 2026 2026-11-30 – KF 1. Budget 2027 med flerårsplan för 2028 - 2029 – Budget 2027 med flerårsplan för 2028 - 2029
+### Kommunstyrelsen 2026 2026-11-30 – KF 1. Budget 2027 med flerårsplan för 2028 - 2029 – Alternativ budget 2027: Socialdemokraterna
 
-https://docs.netpublicator.com/api/public/r25731201/document/f127eebabe3a614f6a0e-8b81-4fb7-b9ec-dfc6979c9f7a?hash=f3e23853c6e6363-033bd19559fa4501239-335d2c9cff3a8811260-338e78f03bcb8811413-4fa6c9fa5e049127352
+https://docs.netpublicator.com/api/public/r25731201/document/317a62c184e25b12e25e-9b56-49c9-8890-974ca11080d0?hash=f3e23853c6e6363-033bd19559fa4501239-335d2c9cff3a8811260-338e78f03bcb8811413-4fa6c9fa5e049127352
 
-Sidor: 4. Budget 2027 enligt titeln: ja.
+Sidor: 12. Budget 2027 enligt titeln: ja.
 
 **Förstasidorna**
 
 ```
-Ekonomi Tjänsteskrivelse Dnr KK26/458
-2026-11-12
-Kommunfullmäktige
-Budget 2027 med flerårsplan för 2028 – 2029
-Bakgrund
-Förslag till budget 2027 och flerårsplan 2028–2029 anger fördelning av ramar till
-kommunens verksamheter. I budgetförslaget finns medräknade kompensationer
-för löneökningar och inflation, enligt gällande prognoser. Förslag till budget 2027
-och plan för 2027 – 2028 lämnas som bilaga till tjänsteskrivelse.
-Den totala budgetramen för 2027 uppgår till 4 836,3 miljoner kronor och årets
-budgeterat resultat beräknas uppgå till 97,1 miljoner kronor vilket motsvarar två
-procent av skatter och generella statsbidrag. Den totala förändringen i ramarna
-från 2026 till 2027 uppgår till 188,5 miljoner kronor. Uppföljning av budget görs
-löpande under året som en del av planering -och uppföljningsprocess.
-Prövning av barnets bästa enligt barnkonventionen
-Ärendet berör eller påverkar inte barn direkt eller indirekt så att det i enlighet med
-barnkonventionen funnits skäl att genomföra en prövning av barnets bästa.
-Förslag till beslut
-Kommunfullmäktige beslutar
-1) att skattesatsen är oförändrad 21,42 procent, enligt tidigare beslut KK26/338,
-2) att godkänna förslaget till budget 2027 med flerårsplan 2028–2029, enligt
-bilaga till tjänsteskrivelse,
-3) att resultatet före exploateringsresultatet i kommunen ska vara minst 2,0
-procent av skatter och generella statsbidrag för år 2027 samt 3,2 procent per
-år för åren 2028–2029,
-4) att verksamhetens totala nettokostnader årligen inte ökar mer än
-skatteintäkter, generella statsbidrag och bidraget från utjämningssystemet
-under perioden 2027–2029,
-5) att självfinansieringsgraden av investeringar för skattekollektivet ska vara
-minst 86 procent under perioden 2027–2031,
+Budget 2027 – Ett
+Nyköping för alla
+Socialdemokraterna i Nyköping
+Förord
+Landets kommuner står inför stora utmaningar och Nyköpings kommun är inget undantag.
+Det handlar om ett förändrat befolkningsunderlag, ett ansträngt ekonomiskt läge, stora
+investeringsbehov och ett växande behov av att stärka välfärden och sammanhållningen i
+samhället. I vårt förslag till budget för 2027 presenterar vi Socialdemokraternas politiska
+inriktning för hela mandatperioden. Vi gör också några viktiga förändringar i den
+ekonomiska budgeten som en start på den fortsatta utveckling vi vill se i ett Nyköping för
+alla.
+Vi kan samtidigt konstatera att det nya styrets budget i hög grad bygger vidare på den
+planering och de långsiktiga vägval som vi socialdemokrater och moderater gemensamt
+arbetat fram under den gångna mandatperioden. Det välkomnar vi. En kommun behöver
+långsiktighet och stabilitet. Inte minst är kontinuiteten viktig för kommunens medarbetare,
+som varje dag tar ansvar för att verksamheterna fungerar och utvecklas. Stora förändringar i
+den politiska ledningen ska inte behöva innebära att allt arbete börjar om från början.
+Vi är också särskilt glada över att den hållbarhetsstyrning som vi etablerat i Nyköpings
+kommun får leva vidare. Arbetet med att skapa en hållbar gemensam framtid, med
+utgångspunkt i de globala målen och Agenda 2030, är en viktig grund för kommunens
+utveckling. Hållbarhet måste genomsyra hela kommunens verksamhet och vara en självklar
+del av de beslut vi fattar, både på kort och lång sikt.
+Men det finns också förändringar i den nya budgeten som oroar oss. Vi saknar en inriktning
+där förskolan och skolan förstärks ekonomiskt. I skolan lägger vi grunden för alla barns och
+vår gemensamma framtid och den måste prioriteras. Detsamma gäller vår äldreomsorg och
+hemtjänst, där fler medarbetare och avskaffad minutstyrning är avgörande för en god
+omsorg och arbetsmiljö.
+Vi saknar också satsningar på det förebyggande sociala arbetet genom kultur, fritid och
+föreningsliv. Ett starkt föreningsliv, tillgängliga kulturupplevelser och meningsfulla
+fritidsaktiviteter är viktiga både för vår livskvalitet och vår gemensamma trygghet.
 ```
 
 **Rader om budget och 2027**
 
-- s. 1: Budget 2027 med flerårsplan för 2028 – 2029
-- s. 1: Förslag till budget 2027 och flerårsplan 2028–2029 anger fördelning av ramar till
-- s. 1: för löneökningar och inflation, enligt gällande prognoser. Förslag till budget 2027
-- s. 1: Den totala budgetramen för 2027 uppgår till 4 836,3 miljoner kronor och årets
-- s. 1: från 2026 till 2027 uppgår till 188,5 miljoner kronor. Uppföljning av budget görs
-- s. 1: 2) att godkänna förslaget till budget 2027 med flerårsplan 2028–2029, enligt
+- s. 1: Budget 2027 – Ett
+- s. 2: samhället. I vårt förslag till budget för 2027 presenterar vi Socialdemokraternas politiska
+- s. 2: Budget 2027 – Ett Nyköping för alla 2 (11)
+- s. 3: Budget 2027 – Ett Nyköping för alla 3 (11)
+- s. 4: Budget 2027 – Ett Nyköping för alla 4 (11)
+- s. 5: Budget 2027 – Ett Nyköping för alla 5 (11)
+- s. 6: Budget 2027 – Ett Nyköping för alla 6 (11)
+- s. 7: Budget 2027 – Ett Nyköping för alla 7 (11)
+- s. 8: Budget 2027 – Ett Nyköping för alla 8 (11)
+- s. 9: Budget 2027 – Ett Nyköping för alla 9 (11)
+- s. 10: Budget 2027 Budget 2027
+- s. 10: Budget 2027 – Ett Nyköping för alla 10 (11)
 
 **Beslut och förslag**
 
-- s. 1: Förslag till budget 2027 och flerårsplan 2028–2029 anger fördelning av ramar till
-- s. 1: för löneökningar och inflation, enligt gällande prognoser. Förslag till budget 2027
-- s. 1: 2) att godkänna förslaget till budget 2027 med flerårsplan 2028–2029, enligt
-- s. 2: 9) att besluta om investeringsram för åren 2027–2031,
-- s. 2: 13) att kommunstyrelsen under år 2027 har rätt att omsätta lån som förfaller till
+- s. 2: samhället. I vårt förslag till budget för 2027 presenterar vi Socialdemokraternas politiska
 
 **Skola och utbildning (rader med belopp)**
 
+- s. 10: Barn- och ungdomsnämnden -1744,7 -1751,5
+- s. 10: Förstärkning i förskolan för bättre bemanning under hela förskoledagen. 6 000 000 kr i
+- s. 10: med plan för införande till höstterminen. 800 000 kr i utökning till Barn- och
 
 **Reformorden**
 
-- Inga reformord i hela texten (4 sidor).
+- Inga reformord i hela texten (12 sidor).

@@ -1,10 +1,10 @@
 # Lidköping (Västra Götalands län)
 
 Webbplats: https://www.lidkoping.se/
-Portal: Netpublicator, eNämnd
-Hämtade dokument: 45, hämtfel: 0
+Portal: eNämnd
+Hämtade dokument: 46, hämtfel: 0
 Mötessida: https://lidkoping.se/kommun-och-politik/politik-och-demokrati/anslagstavla
-KF-möten: 2026-04-27, 2026-10-15, 2026-10-26, 2026-11-30; KS-möten: 2026-10-28, 2026-11-04, 2026-11-18
+KF-möten: 2026-04-27, 2026-10-15, 2026-10-26, 2026-11-30; KS-möten: 2026-10-28, 2026-11-04, 2026-11-18, 2026-11-30, 2026-12-02
 Nuvarande sammanfattning: Strategisk plan och budget 2026–2028, där 2027 är planår, nämner inte reglerad undervisningstid. Den enda träffen gäller den tidigare reformen om utökad undervisningstid i lågstadiet. Strategisk plan och budget 2027–2029 hittades inte. Regeringens remissvar från Lidköping gäller SOU 2024:94 (förstärkningsundervisning), inte SOU 2025:26.
 Luckor: Strategisk plan och budget 2027–2029 hittades inte. Tidigare år har KF beslutat i juni, men något beslutsdatum för 2027 hittades inte. Sidan lidkoping.se/kommun-och-politik/ekonomi-och-budget/kommunens-budget gav bara menyer vid hämtning. Bildningsnämndens budgetunderlag för 2027 hittades inte. Sökkvoten tog slut. Statusen ändrades 2026-11-07 till Ej bedömbart än, eftersom ingen budgethandling för 2027 med ramar, belopp eller förslag har granskats. Fullmäktige godkände 2026-06-15 § 126 majoritetens (S, C, V, MP) strategiska plan och budget för 2027 med plan 2028–2030. Protokollet och tjänsteskrivelsen nämner inte reformen, men själva budgetdokumentet har inte granskats. Det behövs för en status.
 

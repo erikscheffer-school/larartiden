@@ -2,7 +2,7 @@
 
 Webbplats: https://www.ragunda.se/
 Portal: Formpipe Platina
-Hämtade dokument: 6, hämtfel: 22
+Hämtade dokument: 7, hämtfel: 22
 Mötessida: https://ragundakommun.ondemand.formpipe.com/committees/kommunstyrelsen/kommunstyrelsen-45883
 KF-möten: okända; KS-möten: 2026-11-10
 Nuvarande sammanfattning: Inga budgethandlingar för 2027 hittades. Sökningarna gav bara Budget 2025 och äldre årsredovisningar.
@@ -12,6 +12,7 @@ Inga kandidater till budgethandling för 2027 bland de hämtade dokumenten.
 
 Senast daterade hämtade dokument:
 
+- Ragunda behöver en ny skolpolitik – Östersunds-Posten – https://www.op.se/asikter/ragunda-behover-en-ny-skolpolitik/
 - Bygg- och miljönämndens delegationsordning – https://www.ragunda.se/download/18.1d2806cb1877920d953c755/1773311530900/Bygg-%20och%20milj%C3%B6n%C3%A4mndens%20delegationsordning.pdf
 - Biblioteksplan 2027–2030 | Ragunda 2026 | Stuguns bibliotek – https://kommunkartan.se/karta/ragunda-kommun/370270/
 - Budget Ragunda kommun 2025 pdf, 605.5 kB. – https://www.ragunda.se/download/18.3679ff70193deb55b5b18b00/1736763785529/Budget%202025.pdf

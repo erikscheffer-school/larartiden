@@ -1,5 +1,21 @@
 [
  {
+  "url": "https://www.svt.se/nyheter/lokalt/blekinge/olofstromsstyret-forsvarar-chefsutkopet-kostar-53-miljoner",
+  "titel": "Olofströmsstyret försvarar chefsutköpet – kostar 5,3 miljoner | SVT Nyheter",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "12b50808c5766a11f86141f1b27a0e1f4f9bf4e73af83e85ed6f41e230097c7c",
+  "sökning": 2,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://olofstrom.se/download/18.3601b8cf1a1ce6527f68d9a/1794815966303/Reglemente%20f%C3%B6r%20styrelse%20och%20n%C3%A4mnder.pdf",
   "titel": "Reglemente för samtliga nämnder\npdf, 518.4 kB, öppnas i nytt fönster.",
   "typ": "pdf",

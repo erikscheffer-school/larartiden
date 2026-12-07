@@ -2,11 +2,70 @@
 
 Webbplats: https://www.svalov.se/
 Portal: ingen känd
-Hämtade dokument: 62, hämtfel: 1
+Hämtade dokument: 77, hämtfel: 1
 Mötessida: https://www.svalov.se/kommun--politik/politik/arenden-handlingar--protokoll
 KF-möten: 2026-03-13, 2026-10-20, 2026-11-27; KS-möten: okända
 Nuvarande sammanfattning: Tre sökningar gav inga handlingar för budget 2027. Det enda granskade dokumentet var KS-protokollet 2026-02-09. Det gäller nämndplaner 2026 och nämner varken budget 2027 eller reformen.
 Luckor: Budgetförslaget och budgetbeslutet för 2027, KF-datum och nämndernas underlag hittades inte, varken i sökresultaten eller via sökmotorn. Svalövs mötesportal kunde inte nås, eftersom bara URL:er som syns i sökresultaten får hämtas.
+
+### Protokoll Socialnämnden
+
+https://www.svalov.se/download/18.2e799f0c19ddca07934bfc1/1777536848543/SN%20260424.pdf
+
+Sidor: 25. Budget 2027 enligt titeln: oklart.
+
+**Förstasidorna**
+
+```
+Sida
+Socialnämnden SAMMANTRÄDESPROTOKOLL 1(24)
+Sammanträdesdatum
+2026-04-24
+Plats och tid Kommunhuset, Svalöv, kl. 13:00 – 17:02
+Mötet ajournerades kl. 13:44 – 13:56
+Mötet ajournerades kl. 15:14 – 15:30
+Beslutande Hans Lindström (SD)
+Anneli Persson (S), 2:e vice ordf.
+Wioletta Kopanska (SD)
+Sonja Zielinski (S)
+Anna Berg von Linde (M), 1:e vice ordf.
+Aase Jönsson (KD), ordf.
+Annelie Johnsson (C)
+Ej tjänstgörande Stefan Persson (SD)
+ersättare Katarina Lundgren (S)
+Thomas Frej (SD)
+Evie Soli (V)
+Micke Petersson (M)
+Lars Kristensson (KD)
+Päivi Olsson (S)
+Insynsplatser Annelie Frykholm (L) §§ 43–56
+Övriga deltagare Marléne Andersson, socialchef vård och omsorg, LSS samt IFO
+Matilda Mosvold, nämndsekreterare
+Cornelia Andersson, kvalitetsstrateg, §§ 43–44 g)
+Cassandra Zutic, verksamhetsutvecklare, §§ 43–44 c)
+Marie Brynbo, områdeschef IFO, §§ 43–44 m)
+Rusmir Fajkovic, områdeschef vård och omsorg, §§ 43–44 c)
+Hanna Bergstedt, Medicinskt ansvarig sjuksköterska och
+verksamhetschef hälso- och sjukvård, §§ 43–44 d)
+```
+
+**Rader om budget och 2027**
+
+- s. 3: § 54 Investeringsbudget 2027 med plan 2028–2031...................................... 20
+- s. 4: e) Investeringsbudget 2027 med plan 2028–2031
+- s. 20: § 54 Investeringsbudget 2027 med plan 2028–2031
+- s. 20: 1. Investeringsbudget 2027 med plan 2028 – 2031 för socialnämnden
+- s. 20: Aase Jönsson (KD): 1. Investeringsbudget 2027 med plan 2028 – 2031 för
+
+**Beslut och förslag**
+
+
+**Skola och utbildning (rader med belopp)**
+
+
+**Reformorden**
+
+- Inga reformord i hela texten (25 sidor).
 
 ### KS 261116.signerad.pub.pdf Öppnas i en ny flik
 
@@ -152,62 +211,3 @@ Maria Stjerndahl, miljöstrateg §§ 110–112
 **Reformorden**
 
 - Inga reformord i hela texten (15 sidor).
-
-### Ärenden, handlingar & protokoll | Svalövs kommun – SN 260827 -.pdfÖppnas i en ny flik
-
-https://www.svalov.se/download/18.3b9d50541a07ed627cb69b7e/1788943835680/SN%20260827%20-.pdf
-
-Sidor: 19. Budget 2027 enligt titeln: oklart.
-
-**Förstasidorna**
-
-```
-Sida
-Socialnämnden SAMMANTRÄDESPROTOKOLL 1(18)
-Sammanträdesdatum
-2026-08-27
-Plats och tid Kommunhuset, Svalöv, kl. 13:00-16:03
-Mötet ajournerades kl. 13.01-13.02
-Mötet ajournerades kl. 15.25-15.40
-Mötet ajournerades kl. 15.42-15.45
-Mötet ajournerades kl. 15:52-16:01
-Beslutande Hans Lindström (SD)
-Anneli Persson (S), 2:e vice ordf.
-Wioletta Kopanska (SD)
-Sonja Zielinski (S)
-Anna Berg von Linde (M), 1:e vice ordf.
-Aase Jönsson (KD), ordf.
-Annelie Johnsson (C)
-Ej tjänstgörande Stefan Persson (SD)
-ersättare Evie Soli (V)
-Micke Petersson (M)
-Marie Dahlström (KD)
-Insynsplatser Annelie Frykholm (L)
-Övriga deltagare Marléne Andersson, socialchef vård och omsorg, LSS samt IFO
-Matilda Mosvold, nämndsekreterare
-Stefan Segerman, MAS §§ 94 och 96
-Janny Bildtgård, verksamhetskoordinator §§ 94 och 96
-Dragana Pribak, enhetschef öppenvård IFO §§ 94–96
-Carin Larsson, ekonom § 96
-Eva Marie Tancred, stabschef, §§ 94 och 96
-Justerare Utdragsbestyrkande
-Protokollet är justerat med digital signering
-```
-
-**Rader om budget och 2027**
-
-- s. 3: § 100 Socialnämndens remissvar – Ramar Budget 2027 med plan 2028–2029
-- s. 5: g) Socialnämndens remissvar – Ramar Budget 2027 med plan 2028–2029
-- s. 11: § 100 Socialnämndens remissvar – Ramar Budget 2027
-- s. 11: Budget 2027 med plan 2028 - 2029 remitteras till socialnämnden,
-- s. 11: Ramar Budget 2027 med plan 2028–2029, daterad 2026-05-24
-
-**Beslut och förslag**
-
-
-**Skola och utbildning (rader med belopp)**
-
-
-**Reformorden**
-
-- Inga reformord i hela texten (19 sidor).

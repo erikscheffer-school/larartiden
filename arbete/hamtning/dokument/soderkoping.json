@@ -1,5 +1,21 @@
 [
  {
+  "url": "https://www.nt.se/nyheter/soderkoping/artikel/stram-langsiktig-budget-for-2027-i-soderkoping/jn3pn92r",
+  "titel": "Stram långsiktig budget för 2027 i Söderköping",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "ce6edee357cad31dd878c1c1fccd3a3d70619ab28a0bfc0a78a5a0ba31e4def5",
+  "sökning": 6,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://www.soderkoping.se/globalassets/documents/06-kommun-och-politik/03-politik-och-beslut/demokrati-och-inflytande/demokratiberedningen/db2021/protokoll-demokratiberedningen-2021-01-25.pdf",
   "titel": "Protokoll Demokratiberedningen 2021-01-25",
   "typ": "pdf",

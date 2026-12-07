@@ -1,5 +1,37 @@
 [
  {
+  "url": "https://gallivare.se/download/18.3c1fea441a217e89bde9eb1d/1796115837367/Sammantr%C3%A4desplan%202026%20uppdaterad%20261201.pdf",
+  "titel": "Sammanträdesplan 2026 (pdf)",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "b3963a61d6e70d08a597025740a2d247d8184303878eb1dc5c03d9d6be08a977",
+  "sökning": 7,
+  "kommunnamn_i_text": false,
+  "budget2027": true,
+  "sidor": 3,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.nsd.se/nyheter/gallivare/artikel/budgeten-aterremitteras-i-gallivare-kommunfullmaktige/l78z1q8j",
+  "titel": "Budgeten återremitteras i Gällivare kommunfullmäktige",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "8dd387f200e595fe480c371f1537579ae42e781223c751ac34c794299319d678",
+  "sökning": 2,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://gallivare.se/download/18.23eb3b1c1a1f8a737859c6ff/1795592252599/Kommunplan%202027-2030%20Dundretkoalitionen.pdf",
   "titel": "Kommunplan 2027-2030 Dundretkoalitionen.pdf\nÖppnas i en ny flik",
   "typ": "pdf",

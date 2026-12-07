@@ -2,9 +2,9 @@
 
 Webbplats: https://www.bjurholm.se/
 Portal: Politikerportal
-Hämtade dokument: 53, hämtfel: 1
+Hämtade dokument: 57, hämtfel: 1
 Mötessida: https://www.bjurholm.se/kommun-och-politik/politik/protokoll
-KF-möten: 2026-04-20, 2026-06-08, 2026-10-14, 2026-10-15, 2026-10-26, 2026-11-05, 2026-11-09, 2026-11-11; KS-möten: 2026-01-05, 2026-11-24
+KF-möten: 2026-04-20, 2026-06-08, 2026-10-14, 2026-10-15, 2026-10-26, 2026-11-05, 2026-11-09, 2026-11-11, 2026-12-14; KS-möten: 2026-01-05, 2026-11-24
 Nuvarande sammanfattning: Kommunstyrelsen beslutade 2026-02-03 om utgångspunkter för budget 2027 (invånarantal, skattesats, PO, internränta, PKV och resultatmål), utan ramar eller belopp per nämnd. Budget 2026 (KF 2025-06-09) har plansiffror för 2027 och nämner inte reformen.
 Luckor: Budget 2027 (förslag och KF-beslut) och utbildningsnämndens underlag har inte hittats. KF-protokollet 2026-04-20 innehåller inget budgetärende för 2027. Beslutsdatum för budget 2027 är okänt; budget 2026 beslutades i juni 2025.
 

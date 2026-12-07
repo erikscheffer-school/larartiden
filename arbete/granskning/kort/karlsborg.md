@@ -2,7 +2,7 @@
 
 Webbplats: https://www.karlsborg.se/
 Portal: eNämnd
-Hämtade dokument: 64, hämtfel: 0
+Hämtade dokument: 65, hämtfel: 0
 Mötessida: https://www.karlsborg.se/kommun--politik/sa-styrs-karlsborgs-kommun/politik/sammantraden-arenden-handlingar-och-protokoll/sammantradesdagar/
 KF-möten: 2026-05-06, 2026-05-25, 2026-05-29, 2026-06-22, 2026-06-23, 2026-09-21, 2026-10-27, 2026-11-23; KS-möten: 2026-03-11, 2026-03-26, 2026-04-08, 2026-05-13, 2026-05-25, 2026-07-21, 2026-10-27, 2026-11-11
 Nuvarande sammanfattning: Inga handlingar för budget och verksamhetsplan 2027–2029 hittades vid omkörningen heller. Sökträffarna gällde äldre budgetar, bland annat 2025–2027, en folkhälsoplan 2026–2028 och en biblioteksplan 2024–2027.

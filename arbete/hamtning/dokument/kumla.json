@@ -1,5 +1,37 @@
 [
  {
+  "url": "https://www.na.se/kumla/oppositionen-s-vill-satsa-pa-barn-och-unga",
+  "titel": "Oppositionen (S): Vill satsa på barn och unga – Nerikes Allehanda",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "8e3813171a0880eac83cff8f3eb2729f43143985f00d64192f6be48a9b38ab75",
+  "sökning": 6,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.sydnarkenytt.se/kumla/artikel/s-kumla-med-offensiv-budget",
+  "titel": "(S) Kumla med en offensivare budget än majoriteten - Sydnärkenytt",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "189b186e66893ae48f77e313e4482fb1c674a4c0c4260a3c7a3a5b7e79eefa04",
+  "sökning": 6,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://www.kumla.se/download/18.81211541a0422ea87447/1787830053451/Kallelse%20till%20n%C3%A4mnd%202026-08-27.pdf",
   "titel": "Kallelse till nämnd 2026-08-27.pdf Öppnas i en ny flik",
   "typ": "pdf",

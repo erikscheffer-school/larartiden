@@ -1,5 +1,349 @@
 [
  {
+  "url": "https://www.boras.se/download/18.4596ea151a230eebcf12fa95/1796377735139/BUDGET%202027%20till%20KF%2015-16%20dec.pdf",
+  "titel": "BUDGET 2027 till KF 15-16 dec.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "e065b83837963382cd259fc1a82bd9b53df6aa357b7c183b76f414aa9b47a67f",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 79,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 58,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "ilket innebär att nämndens ram minskas med motsvarande 1 %, 9,7 mnkr för att hanteras i en central buffert. Förskolenämnden erhåller ett flertal olika riktade statsbidrag som inte ingår i nämndens tilldelade kommunbidrag. Investeringar Övriga inventarier Förskolor inventarier 1,0 mnkr Ospecificerade inventarier årligt anslag",
+    "belopp_nara": true
+   },
+   {
+    "sida": 60,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "et innebär att nämndens ram minskas med motsvarande 1 %, 20,6 mnkr för att hanteras i en central buffert. Grundskolenämnden erhåller ett flertal olika riktade statsbidrag som inte ingår i nämndens tilldelade kommunbidrag. Investeringar Tummarpskolan, om- och tillbyggnad Projektet innefattar en om- och tillbyggnation för total",
+    "belopp_nara": true
+   },
+   {
+    "sida": 76,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "ing av avsatta medel uppgående till högst 7 000 000 kr till särskilda lönesatsningar. • att bemyndiga Kommunstyrelsen att besluta om fördelning av statsbidrag avseende maxtaxa inom barnomsorgen till Förskolenämnden och Grundskolenämnden. • att flytta ansvaret för de öppna mötesplatserna samt tillhörande",
+    "belopp_nara": true
+   }
+  ],
+  "antal_träffar": 3
+ },
+ {
+  "url": "https://www.boras.se/download/18.4596ea151a230eebcf12fb62/1796378108183/V%C3%A4nsterpartiets%20Bor%C3%A5s%20Alternativa%20Budgetf%C3%B6rslag%202027%20-%20Ett%20Bor%C3%A5s%20f%C3%B6r%20alla%20(Reviderad%2020261203)%20(2).pdf",
+  "titel": "Vänsterpartiets Borås Alternativa Budgetförslag 2027 - Ett Borås för alla (Reviderad 20261203) (2).pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "5984fe5f934ff68c94b9cf556bb4780902c5d012830ff98141b30c91d5855b2d",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 65,
+  "nämner_reformen": true,
+  "ord": [
+   "lärares undervisningstid"
+  ],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 3,
+    "ord": "lärares undervisningstid",
+    "reform": true,
+    "utdrag": "av grundskolans behov är dock beroende av statliga medel. Innan en regering är på plats är det svårt att bedöma kostnaderna för bland annat den nya reformen om lärares undervisningstid. Vänsterpartiet är beredda att tillföra de resurser som behövs, men anser att den totala kostnadsbilden och statens finansiering behöver klargöras innan kommun",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 1
+ },
+ {
+  "url": "https://www.boras.se/download/18.632bc0131a217e5ea163a571/1796020659481/V%C3%A4nsterpartiets%20Bor%C3%A5s%20Alternativa%20Budgetf%C3%B6rslag%202027%20-%20Ett%20Bor%C3%A5s%20f%C3%B6r%20alla.pdf",
+  "titel": "Vänsterpartiets Borås Alternativa Budgetförslag 2027 - Ett Borås för alla.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "b8dda7b6f6f2ac54e1b0820ca8d7178bb239fb7fa10e0aa3fc49c5fec5bc507a",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 62,
+  "nämner_reformen": true,
+  "ord": [
+   "lärares undervisningstid"
+  ],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 3,
+    "ord": "lärares undervisningstid",
+    "reform": true,
+    "utdrag": "av grundskolans behov är dock beroende av statliga medel. Innan en regering är på plats är det svårt att bedöma kostnaderna för bland annat den nya reformen om lärares undervisningstid. Vänsterpartiet är beredda att tillföra de resurser som behövs, men anser att den totala kostnadsbilden och statens finansiering behöver klargöras innan kommun",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 1
+ },
+ {
+  "url": "https://www.boras.se/download/18.1e02910b1a22b530b8745b/1796025243728/Milj%C3%B6partiets%20budget%202027.pdf",
+  "titel": "Miljöpartiets budget 2027.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "3384247a6e080a1cd7b1d9d83b64a792c697df9959e86c27abefa0c64739bac0",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 97,
+  "nämner_reformen": true,
+  "ord": [
+   "lärares undervisningstid"
+  ],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 79,
+    "ord": "lärares undervisningstid",
+    "reform": true,
+    "utdrag": "ltningen kopplat till ny socialtjänstlag. Mot bakgrund av de nationella reformer som berör grundskolan, bland annat stärkt kunskapsutveckling och reglering av lärares undervisningstid, avsätts inga särskilda medel i nämndens ram i detta budgetförslag. Det finns fortfarande osäkerheter kring reformernas samlade ekonomiska konsekvenser för kom",
+    "belopp_nara": false
+   },
+   {
+    "sida": 77,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "vilket innebär att nämndens ram minskas med motsvarande 1%, 9,7 mnkr för att hanteras i en central buffert. Förskolenämnden erhåller ett flertal olika riktade statsbidrag som inte ingår i nämndens tilldelade kommunbidrag. Borås Stad, BUDGET 2027 77(96)",
+    "belopp_nara": true
+   },
+   {
+    "sida": 82,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "ndens ram minskas med motsvarande 1%, 7,7 mnkr för att hanteras i en central buffert. Gymnasie- och vuxenutbildningsnämnden erhåller ett flertal olika riktade statsbidrag som inte ingår i nämndens tilldelade kommunbidrag. Investeringar Ombyggnad Bäckängsgymnasiet Bäckängsgymnasiets ombyggnad kommer att ge nya lokaler för dans,",
+    "belopp_nara": true
+   },
+   {
+    "sida": 95,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "rdelning av avsatta medel uppgående till högst 8 000 000 kr ur den sociala bufferten. • att bemyndiga Kommunstyrelsen att besluta om fördelning av statsbidrag avseende maxtaxa inom barnomsorgen till Förskolenämnden och Grundskolenämnden. • att flytta ansvaret för de öppna mötesplatserna samt tillh",
+    "belopp_nara": true
+   }
+  ],
+  "antal_träffar": 5
+ },
+ {
+  "url": "https://www.boras.se/download/18.4596ea151a230eebcf12fa9a/1796377735499/Milj%C3%B6partiets%20budget%202027.pdf",
+  "titel": "Miljöpartiets budget 2027.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "3384247a6e080a1cd7b1d9d83b64a792c697df9959e86c27abefa0c64739bac0",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 97,
+  "nämner_reformen": true,
+  "ord": [
+   "lärares undervisningstid"
+  ],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 79,
+    "ord": "lärares undervisningstid",
+    "reform": true,
+    "utdrag": "ltningen kopplat till ny socialtjänstlag. Mot bakgrund av de nationella reformer som berör grundskolan, bland annat stärkt kunskapsutveckling och reglering av lärares undervisningstid, avsätts inga särskilda medel i nämndens ram i detta budgetförslag. Det finns fortfarande osäkerheter kring reformernas samlade ekonomiska konsekvenser för kom",
+    "belopp_nara": false
+   },
+   {
+    "sida": 77,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "vilket innebär att nämndens ram minskas med motsvarande 1%, 9,7 mnkr för att hanteras i en central buffert. Förskolenämnden erhåller ett flertal olika riktade statsbidrag som inte ingår i nämndens tilldelade kommunbidrag. Borås Stad, BUDGET 2027 77(96)",
+    "belopp_nara": true
+   },
+   {
+    "sida": 82,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "ndens ram minskas med motsvarande 1%, 7,7 mnkr för att hanteras i en central buffert. Gymnasie- och vuxenutbildningsnämnden erhåller ett flertal olika riktade statsbidrag som inte ingår i nämndens tilldelade kommunbidrag. Investeringar Ombyggnad Bäckängsgymnasiet Bäckängsgymnasiets ombyggnad kommer att ge nya lokaler för dans,",
+    "belopp_nara": true
+   },
+   {
+    "sida": 95,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "rdelning av avsatta medel uppgående till högst 8 000 000 kr ur den sociala bufferten. • att bemyndiga Kommunstyrelsen att besluta om fördelning av statsbidrag avseende maxtaxa inom barnomsorgen till Förskolenämnden och Grundskolenämnden. • att flytta ansvaret för de öppna mötesplatserna samt tillh",
+    "belopp_nara": true
+   }
+  ],
+  "antal_träffar": 5
+ },
+ {
+  "url": "https://www.boras.se/download/18.4596ea151a230eebcf12fa9c/1796377735985/Centerpartiet%20Bor%C3%A5s%20budget%202027%20PDF.pdf",
+  "titel": "Centerpartiet Borås budget 2027 PDF.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "3ececebf6c91f2aa38768a8f78aca3d34302b3baa137abae13baad329590cd22",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 40,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 11,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "od ekonomisk framförhållning. Prognos för 2027 Budgeten för 2027 visar ett resultat på 136 mnkr, vilket motsvarar 1,5 procent av skatteintäkter och generella statsbidrag. Resultatet ligger därmed under det finansiella målet på 2–3 procent. Budgeten innehåller prioriteringar inom förskola, grundskola och gymnasie- och vuxenutbil",
+    "belopp_nara": true
+   }
+  ],
+  "antal_träffar": 2
+ },
+ {
+  "url": "https://www.boras.se/download/18.4596ea151a230eebcf12fa9d/1796377736038/E3%20Socialdemokraternas%20alternativa%20budgetf%C3%B6rslag%202027.pdf",
+  "titel": "E3 Socialdemokraternas alternativa budgetförslag 2027.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "ca50fe0e50df14867c138bbbb2004743f83d3e9b511cb1c3ceb9467b00b30def",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 79,
+  "nämner_reformen": true,
+  "ord": [
+   "tid för undervisningsuppdraget"
+  ],
+  "belopp_nära_träff": true,
+  "träffar": [
+   {
+    "sida": 61,
+    "ord": "tid för undervisningsuppdraget",
+    "reform": true,
+    "utdrag": "karna samt 19,0 mnkr i volymtilldelning för merkostnad ny hyra Erikslundskolan och Tummarpskolan. Nämnden erhåller 17 mnkr för införandet av reformen \"Lärares tid för undervisningsuppdraget\". Förändrade principer för interndebitering av Koncerninköp, badavgifter, facklig tid och digitalisering samt ändrat PO pålägg är kostnadsneutralt för nämnden",
+    "belopp_nara": true
+   },
+   {
+    "sida": 59,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "uppräkningen av övriga kostnader i budget i enlighet med reglerna för internhyra. Förskolenämnden erhåller ett flertal olika riktade statsbidrag som inte ingår i nämndens tilldelade kommunbidrag. Investeringar Övriga inventarier Förskolor inventarier 1,0 mnkr Ospecificerade inventarier årligt anslag",
+    "belopp_nara": true
+   },
+   {
+    "sida": 77,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "ing av avsatta medel uppgående till högst 7 000 000 kr till särskilda lönesatsningar. • att bemyndiga Kommunstyrelsen att besluta om fördelning av statsbidrag avseende maxtaxa inom barnomsorgen till Förskolenämnden och Grundskolenämnden. • att flytta ansvaret för de öppna mötesplatserna samt tillhörande",
+    "belopp_nara": true
+   }
+  ],
+  "antal_träffar": 4
+ },
+ {
+  "url": "https://www.boras.se/download/18.539bd1b71a230f4a5543245c/1796392607202/E5%20Alternativt%20f%C3%B6rslag%20MP%20Budget%202027%20f%C3%B6r%20de%20kommunala%20bolagen.pdf",
+  "titel": "E5 Alternativt förslag MP Budget 2027 för de kommunala bolagen.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "dee459c481841bc570cf1d057780bbdfbb4b1c5e7e87bb71a50461832786d9d7",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 2,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.boras.se/download/18.4596ea151a230eebcf12fa96/1796377735306/Arbetsordning%20vid%20Kommunfullm%C3%A4ktiges%20budgetsammantr%C3%A4de%20den%2014%E2%80%9315%20december%202026.pdf",
+  "titel": "Arbetsordning vid Kommunfullmäktiges budgetsammanträde den 14–15 december 2026.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "23fcc00c4030b3a9116e0b4a88d2b1ece7368d4b5df1c1514cecc21a80c31440",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 3,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.boras.se/download/18.4596ea151a230eebcf12fa97/1796377735322/Taxor%20o%20avgifter%202027%20KS%2020261116.pdf",
+  "titel": "Taxor o avgifter 2027 KS 20261116.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "9c56579a0ed7236ec548c282f23de4601e71454bef3880e221e959508f377c2e",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 47,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.boras.se/download/18.4596ea151a230eebcf12f918/1796377337590/Kommunfullm%C3%A4ktige%202026-12-14-15%20handlingar.pdf",
+  "titel": "Kommunfullmäktige 2026-12-14-15 handlingar.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "5a81a041fd4eec3162b1e15062df2bb0daf671f690c52911d95afeb6e1afd2b2",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 175,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.boras.se/download/18.1e02910b1a22b530b876c2/1796026090861/Alternativt%20fo%CC%88rslag%20V%20-%20Beredningen%20fo%CC%88r%20medborgarinflytande%20-%20KS%2020261130.pdf",
+  "titel": "Alternativt förslag V - Beredningen för medborgarinflytande - KS 20261130.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "ecb497d7fe927750138e21f35b4ae3aed1107f8e47a724e61967a2c5c5437b6d",
+  "sökning": 7,
+  "kommunnamn_i_text": false,
+  "budget2027": false,
+  "sidor": 2,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.boras.se/download/18.4596ea151a230eebcf11fb62/1796286906155/Kommunfullm%C3%A4ktige%202026-11-26%20protokoll.pdf",
+  "titel": "Kommunfullmäktige 2026-11-26 protokoll.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "73779235af32ffb10aba781b80c0418126134c386d81ad266fe406ce43c7df1c",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 26,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://www.boras.se/download/18.9e17b7b1a1f852557c4d32b/1795601761999/Fullm%C3%A4ktigeskrivelse%20Budget%202027.pdf",
   "titel": "Fullmäktigeskrivelse Budget 2027.pdf\nÖppnas i en ny flik",
   "typ": "pdf",

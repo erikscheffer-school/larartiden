@@ -1,5 +1,21 @@
 [
  {
+  "url": "https://lidkoping.se/kommun-och-politik/nyheter-kommun--politik/2026-10-27-lidkopings-politiska-styre-kommande-mandatperiod",
+  "titel": "Lidköpings politiska styre kommande mandatperiod - Lidköpings kommun",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "6691f7526f7d3f92a33715900b3a5ed1d9f37876514e7419dc990048ac13d74e",
+  "sökning": 6,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://docs.netpublicator.com/api/public/r28002453/document/795b2ab24bd1d1c924d3-afad-45a1-9986-55e3615aef7c?hash=1a63a6055ee2350-229aa02b6a694389387-fa6ada0e169610313040-c0f23df240bc10313061",
   "titel": "Kommunstyrelsens arbetsutskott 2026-12-02 – 8. Plan för lokalt folkhälsoarbete 2027 i Lidköpings kommun – 8.1 Tjänsteskrivelse 2026-11-11 Plan för lokalt folkhälsoarbete 2027 i Lidköpings kommun",
   "typ": "pdf",

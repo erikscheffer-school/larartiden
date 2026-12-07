@@ -1,5 +1,21 @@
 [
  {
+  "url": "https://motala.vansterpartiet.se/budget-for-motala-2027-2029/",
+  "titel": "Budget för Motala 2027-2029 - Vänsterpartiet Motala",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "dbf561f2b5a5b1ac658e4cb53a0b4394e584d8978ad8801f8a58e6fc4ea02c77",
+  "sökning": 6,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://www.motala.se/nyheter/ny-politisk-majoritet-tar-over-den-1-november/",
   "titel": "Ny politisk majoritet tar över den 1 november - Motala kommun",
   "typ": "html",

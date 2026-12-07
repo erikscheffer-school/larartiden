@@ -2,7 +2,7 @@
 
 Webbplats: https://www.askersund.se/
 Portal: Politikerportal, eNämnd
-Hämtade dokument: 61, hämtfel: 0
+Hämtade dokument: 62, hämtfel: 0
 Mötessida: https://www.askersund.se/kommun--politik/politik-och-demokrati/moten-och-protokoll.printable
 KF-möten: 2026-10-20; KS-möten: 2026-05-18
 Nuvarande sammanfattning: Inga budgethandlingar för 2027 hittades. Budgetöverenskommelsen för 2026 (plan 2027–2029; M, KD, L, LPO, SD) och årsredovisning 2025 nämner inte reformen. Årsredovisningen säger att resultatet för 2027 måste revideras när 2027 års budget beslutas, men inget datum anges.

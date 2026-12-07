@@ -1,7 +1,7 @@
 # Mölndal (Västra Götalands län)
 
 Webbplats: https://www.molndal.se/
-Portal: eNämnd
+Portal: ingen känd
 Hämtade dokument: 17, hämtfel: 0
 Mötessida: https://www.molndal.se/kommun-och-politik/insyn-och-paverkan/anslagstavla/anslag/2026-04-15-kommunfullmaktiges-sammantrade-2026-04-22
 KF-möten: 2026-03-16, 2026-04-15, 2026-04-16, 2026-04-22, 2026-04-24, 2026-05-13, 2026-05-20, 2026-05-22, 2026-10-15, 2026-10-20, 2026-10-21, 2026-11-10; KS-möten: 2026-03-10, 2026-04-22, 2026-05-27, 2026-06-02, 2026-06-23, 2026-09-23, 2026-09-24, 2026-10-15, 2026-10-21, 2026-10-28, 2026-11-18

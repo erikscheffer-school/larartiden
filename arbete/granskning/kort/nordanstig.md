@@ -2,7 +2,7 @@
 
 Webbplats: https://www.nordanstig.se/
 Portal: ingen känd
-Hämtade dokument: 79, hämtfel: 0
+Hämtade dokument: 81, hämtfel: 0
 Mötessida: https://nordanstig.se/startsida/sidor/kommun-och-politik/organisation/kommunstyrelsen-ks.html
 KF-möten: 2026-02-23, 2026-04-27, 2026-05-25, 2026-06-22, 2026-08-31, 2026-10-14, 2026-10-15, 2026-10-26, 2026-11-23; KS-möten: okända
 Nuvarande sammanfattning: Inga budgethandlingar för 2027 hittades. Protokollen från utbildningsutskottet (2025-09-16) och ledningsutskottet (2024-06-18) som granskades nämner varken budget 2027 eller undervisningstid.

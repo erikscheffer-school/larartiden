@@ -1,5 +1,61 @@
 [
  {
+  "url": "https://www.kramfors.se/download/18.7d30dd821a2359126e01d83/1796285564820/Protokoll%20H%C3%B6ga%20Kusten%20Airport%2028%20oktober.pdf",
+  "titel": "Protokoll Höga Kusten Airport 28 oktober.pdf\nÖppnas i en ny flik",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "a0df0e75b9f2596cdaf9cf276d3e814b4ac7217110a09d68628059d3c3d9efa7",
+  "sökning": 7,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 7,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://www.kramfors.se/download/18.4ccc669119c47c5351b2fecc/1771402385797/Kramfors-%20granskningsrapport%20uppf%C3%B6ljning%20ekonomistyrning.pdf",
+  "titel": "Postadress Kramfors kommun Revisionen 872 80 Kramfors E-post",
+  "typ": "pdf",
+  "hämtad": "2026-12-07",
+  "sha256": "b204c711884979f77af821eccf920837e08efd0e5e48365718e2409c904f2406",
+  "sökning": 1,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 27,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [
+   {
+    "sida": 14,
+    "ord": "statsbidrag",
+    "reform": false,
+    "utdrag": "atsbidrag I intervjuer bekräftas att förvaltningens styrdokument inte reglerar hanteringen av statsbidrag. De intervjuade har förståelse för att de riktade statsbidragen kan upphöra och anger att det i uppdraget om ny resursmodell ingår att tydliggöra statsbidragens del av budgeten. Det avser framför allt förskolan och gr",
+    "belopp_nara": false
+   }
+  ],
+  "antal_träffar": 3
+ },
+ {
+  "url": "https://www.tidningenangermanland.se/insandare/varna-de-anstallda-inom-skolan-i-kramfors/",
+  "titel": "Värna de anställda inom skolan i Kramfors – Tidningen Ångermanland",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "f002a9910d69e86a1b0d8adea4d9929c0113ebe91add46c5cb999a963792cd17",
+  "sökning": 2,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://www.kramfors.se/download/18.358d89401a1f8547f465a73/1795461618029/Kallelse%20och%20handlingar%20till%20Kommunfullm%C3%A4ktige%202026-11-30.pdf",
   "titel": "Kallelse och handlingar till Kommunfullmäktige 2026-11-30.pdf\nÖppnas i en ny flik",
   "typ": "pdf",

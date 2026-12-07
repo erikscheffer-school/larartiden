@@ -2,9 +2,9 @@
 
 Webbplats: https://www.avesta.se/
 Portal: ingen känd
-Hämtade dokument: 86, hämtfel: 3
+Hämtade dokument: 89, hämtfel: 3
 Mötessida: https://www.avesta.se/kommun-demokrati/handlingar-protokoll/protokoll/KS/
-KF-möten: 2026-01-15, 2026-02-09, 2026-03-23, 2026-04-27, 2026-05-25, 2026-06-15, 2026-09-21, 2026-10-19, 2026-10-21, 2026-10-23, 2026-11-09, 2026-11-12; KS-möten: 2026-05-18, 2026-06-01, 2026-06-22, 2026-08-24, 2026-09-07, 2026-09-22, 2026-09-30, 2026-10-05, 2026-10-26, 2026-10-28, 2026-11-16, 2026-11-20
+KF-möten: 2026-01-15, 2026-02-09, 2026-03-23, 2026-04-27, 2026-05-25, 2026-06-15, 2026-09-21, 2026-10-19, 2026-10-21, 2026-10-23, 2026-11-09, 2026-11-12; KS-möten: 2026-06-01, 2026-06-22, 2026-08-24, 2026-09-07, 2026-09-22, 2026-09-30, 2026-10-05, 2026-10-26, 2026-10-28, 2026-11-16, 2026-11-20, 2026-11-30
 Nuvarande sammanfattning: Kommunstyrelsen behandlade S+C:s förslag till Budget 2027 med plan 2028–2029 den 2026-06-01 (§ 105) och föreslog att KF bifaller det. M, KD och SD deltog inte i beslutet. Protokollet nämner inte undervisningstid, och själva budgetdokumentet för 2027 hittades inte.
 Luckor: Budgetdokumentet för 2027 och KF-protokollet från juni 2026 hittades inte; KF:s protokollsidor är inte på allowlist och Avesta Tidning blockeras av robots. Enligt budgetprocessen beslutas budgeten i juni och revideras i november, eller i december under valår. Det exakta KF-datumet för budget 2027 är inte verifierat, och en revidering hösten 2026 är trolig men inte verifierad. Bildningsstyrelsens underlag är inte granskat. Statusen ändrades 2026-11-07 till Ej bedömbart än, eftersom ingen budgethandling för 2027 med ramar, belopp eller förslag har granskats. 2026-11-09: Bildningsstyrelsen behandlade 2026-11-04 (§ 128) en budgetanpassning för 2027 utan belopp; kommunens budget 2027 har inte hittats.
 

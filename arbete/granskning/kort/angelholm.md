@@ -2,7 +2,7 @@
 
 Webbplats: https://www.engelholm.se/
 Portal: ingen känd
-Hämtade dokument: 16, hämtfel: 0
+Hämtade dokument: 17, hämtfel: 0
 Mötessida: https://www.engelholm.se/kommun-och-politik/politik-och-demokrati/kommunfullmaktige.html
 KF-möten: 2026-07-16, 2026-10-21; KS-möten: okända
 Nuvarande sammanfattning: Inga budgethandlingar för 2027 från kommunen hittades. Allians för Ängelholm (styret) skriver i en partinyhet 2026-05-25 om budgetramar 2027 att familje- och utbildningsnämnden får mer resurser, men nämner inte undervisningstidsreformen eller belopp för skolan. Den slutliga budgeten 2027 beslutas av KF under hösten 2026.

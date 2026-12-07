@@ -4,7 +4,7 @@ Webbplats: https://www.haparanda.se/
 Portal: Ciceron
 Hämtade dokument: 62, hämtfel: 1
 Mötessida: https://www.haparanda.se/kommun-och-politik/demokrati-och-insyn/forfattningssamling-
-KF-möten: 2026-02-23, 2026-04-20, 2026-06-15, 2026-10-19, 2026-11-23; KS-möten: okända
+KF-möten: 2026-02-23, 2026-04-20, 2026-06-15, 2026-10-19, 2026-11-23, 2026-12-07; KS-möten: okända
 Nuvarande sammanfattning: Tre sökningar gav inga budgethandlingar 2027 från Haparanda kommun.
 Luckor: Budget 2027, nämndunderlag och KF-beslutsdatum hittades inte. Sökresultaten innehöll bara en gammal årsredovisning (2023) från haparanda.se. Sökkvoten (3 sökningar) är förbrukad.
 

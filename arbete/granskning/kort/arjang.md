@@ -2,7 +2,7 @@
 
 Webbplats: https://www.arjang.se/
 Portal: ingen känd
-Hämtade dokument: 55, hämtfel: 0
+Hämtade dokument: 70, hämtfel: 0
 Mötessida: https://www.arjang.se/kommunalservice/startsida/kommunochpolitik/motenhandlingarochprotokoll/kallelserochprotokoll/kommunstyrelsen.11989.html
 KF-möten: 2026-03-30, 2026-04-27, 2026-05-25, 2026-06-15, 2026-07-09, 2026-07-23, 2026-09-28, 2026-10-26, 2026-11-06, 2026-11-19, 2026-11-23; KS-möten: 2026-02-04, 2026-03-02, 2026-04-13, 2026-05-06, 2026-06-03, 2026-06-23, 2026-07-23, 2026-09-09, 2026-10-06, 2026-11-10, 2026-11-19, 2026-12-02
 Nuvarande sammanfattning: Enligt KS tidplan (2025-12-03, § 178) sätts skattesatsen för 2027 den 15 juni 2026, och budget 2027 beslutas i KF den 23 november 2026 av det nyvalda fullmäktige. Reformen nämns inte i granskade handlingar.

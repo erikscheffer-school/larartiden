@@ -1,5 +1,21 @@
 [
  {
+  "url": "https://s-planaden.se/aktuellt/s-mote-kommunens-budget-3/",
+  "titel": "S-möte - Kommunens budget - Socialdemokraterna i Nässjö",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "1df6c2887f74ca65f6e1763452188ea059f03471835d46ae088cca6134eac62c",
+  "sökning": 6,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://nassjo.se/download/18.56bbf3ad1a1c46b53b11a0d0/1795788207505/KS%202026.1501_Bilaga%201%20Verksamhetsplan%202027%20%20budget%202027%20%20plan%202028%20och%20ram%202029.pdf",
   "titel": "KS 2026.1501_Bilaga 1 Verksamhetsplan 2027 budget 2027 plan 2028 och ram 2029.pdf\nÖppnas i en ny flik",
   "typ": "pdf",

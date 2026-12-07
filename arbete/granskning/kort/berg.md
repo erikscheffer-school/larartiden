@@ -2,9 +2,9 @@
 
 Webbplats: https://www.berg.se/
 Portal: ingen känd
-Hämtade dokument: 75, hämtfel: 0
+Hämtade dokument: 80, hämtfel: 0
 Mötessida: https://berg.se/kommun-och-politik/politisk-organisation-moten-och-protokoll/kommunstyrelsen
-KF-möten: 2026-02-05, 2026-04-15, 2026-06-16, 2026-09-30, 2026-10-09, 2026-11-19, 2026-11-26, 2026-11-28; KS-möten: 2026-06-16, 2026-09-08, 2026-10-07, 2026-11-04, 2026-11-10, 2026-11-15, 2026-11-17, 2026-11-18, 2026-11-19, 2026-12-08, 2026-12-10, 2026-12-11
+KF-möten: 2026-02-05, 2026-04-15, 2026-06-16, 2026-09-30, 2026-10-09, 2026-11-19, 2026-11-26, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-23; KS-möten: 2026-09-08, 2026-10-07, 2026-11-04, 2026-11-10, 2026-11-15, 2026-11-17, 2026-11-18, 2026-11-19, 2026-12-01, 2026-12-08, 2026-12-10, 2026-12-11
 Nuvarande sammanfattning: Inga budgethandlingar för 2027 hittades. Två remissvar från Berg på regeringen.se gäller andra frågor, transportinfrastruktur 2022 och kostnadsutjämning 2026, inte SOU 2025:26. KF-protokollet från oktober 2024 visar arbetsgången: preliminära budgetramar beslutas i juni, budgeten tas fram under hösten.
 Luckor: Hittade inga budgethandlingar 2027, inget budgetunderlag från bildningsnämnden och inget KF-datum för budget 2027. Det maximala antalet sökningar (3) är använt. Inget remissvar på SOU 2025:26 hittades. Budget 2027 står på kommunstyrelsens dagordning 2026-11-10; bara dagordningen har hittats.
 
@@ -154,62 +154,82 @@ Inger Wetterstrand
 
 - Inga reformord i hela texten (12 sidor).
 
-### Kommunfullmäktiges kallelse 2026-11-26 pdf, 202.6 kB.
+### 26 november 2026-11-26 pdf, 4.5 MB. 2026-11-26 pdf, 202.6 kB.
 
-https://berg.se/download/18.454fc9601a1ce3177141c1e2/1795111963515/Kallelse%20f%C3%B6rstasida%20kommunfullm%C3%A4ktige%2026%20november%202026.pdf
+https://berg.se/download/18.1a0540ea1a217f3321f12a5c/1796140434875/Kommunfullm%C3%A4ktiges%20protokoll%20den%2026%20november%202026%20f%C3%B6r%20delning.pdf
 
-Sidor: 6. Budget 2027 enligt titeln: oklart.
+Sidor: 88. Budget 2027 enligt titeln: oklart.
 
 **Förstasidorna**
 
 ```
-KALLELSE
+SAMMANTRÄDESPROTOKOLL
+Sammanträdesdatum
 2026-11-26
 Kommunfullmäktige
-Plats och tid Samlingssalen i Nya Kumminåkern (nya biblioteket),
-för sammanträde Centrumvägen 12A, Svenstavik, torsdag den 26 november
-2026 kl. 15.00.
-Tänk på att personer i din närhet kan vara överkänsliga/allergiska
-mot dofter. Var försiktig med doseringen av exempelvis parfym,
-rakvatten och hårspray. Röklukt och blomdoft kan också orsaka
-besvär.
-• Kommunfullmäktigesammanträdet är öppet för allmänheten från kl. 14.45.
-• Sammanträdet webbsänds kl. 15.00 på kommunens hemsida: www.berg.se/kf
-• Efter sammanträdet genomförs val av kongressombud till Sveriges kommuner och
-regioner för perioden 2027-2031. Samtliga ledamöter och tjänstgörande ersättare
-ombeds stanna kvar tills valet är förrättat.
-Partigrupperna sammanträder kl. 13.00-14.30. Lokalerna är tillgängliga från kl. 12.00.
-• S och V – Kumminåkern
-• C och M – Kommunkontoret, Storsjön (tidigare Storsjörummet)
-• SD – Kommunkontoret, Ljungan (tidigare Datasalen)
-Informationspunkter
-1 11.00-11.30 Praktisk information som ny i
-kommunfullmäktige - Ingegerd Backlund,
-kommunsekreterare och Elin Ryd, nämndsekreterare
-2 11.30-12.00 Bergs Kommun som arbetsgivare och
-myndighet - Fredrik Åström, HR-chef och Lina
-Östman, operativ strateg
-3 12.00-13.00 Lunchpaus
-KALLELSE
+Plats och tid Samlingssalen i Nya Kumminåkern (nya biblioteket), Svenstavik,
+torsdag den 26 november 2026, kl. 15.00-17.43.
+Ajournering 15.05-15.10, 16.26-16.39, 16.58-17.05.
+Beslutande Enligt bilagd närvarolista.
+Övriga deltagande Anders Wennerberg, kommundirektör
+Elin Ryd, nämndsekreterare
+Ingegerd Backlund, kommunsekreterare
+Irja Eriksson, nämndadministratör
+Jesper Tjulin, stabschef
+Malin Skönström (M), revisionens ordförande
+Justeringens plats Elektronisk justering måndag den 30 november 2026 kl. 14.00.
+och tid
+Sekreterare Ingegerd Backlund
+Ordförande Dan Martinsson (S), § 98 Paragrafer 98-136
+Elise Ryder Wikén (M), §§ 99-136
+Justeringsperson Lennart Mattsson (S) och Annika Skott (M)
+Signature reference: 43cc0903-4519-4105-93e7-f355073fe240
+ANSLAG/BEVIS
+Bevis om justerade protokoll anslås på kommunens officiella tillika digitala anslagstavla.
+Besök www.berg.se för att nå anslagstavlan.
+Protokollet expedierat Utdragsbestyrkande
+Sida 1 av 86
+SAMMANTRÄDESPROTOKOLL
+Sammanträdesdatum
 2026-11-26
 Kommunfullmäktige
 ```
 
 **Rader om budget och 2027**
 
-- s. 3: 23 Skattesats 2027 2026/317
-- s. 3: 24 Revisorernas budget 2027 2026/202
-- s. 3: 25 Budget 2027 2026/202
-- s. 3: 27 Kommunal borgen och låneramar 2027 2026/369
+- s. 3: 23 Skattesats 2027 2026/317 21
+- s. 3: 24 Revisorernas budget 2027 2026/202 22 - 23
+- s. 3: 25 Budget 2027 2026/202 24 - 43
+- s. 3: 27 Kommunal borgen och låneramar 2027 2026/369 45 - 46
+- s. 21: Skattesats 2027
+- s. 22: Revisorernas budget 2027
+- s. 22: Kommunfullmäktige fastställer budget 2027 för verksamhet 120 –
+- s. 22: 2026. Presidiet föreslår att revisorernas budget för 2027 ska
+- s. 24: Budget 2027
+- s. 24: Enligt budgetförslag för år 2027.
+- s. 24: Budgetarbetet inför 2027 inleddes den 1 april med en
+- s. 25: generellt räkna upp budgetramarna med 1,5% för 2027 jämfört med
 
 **Beslut och förslag**
 
-- s. 5: 44 Sammanträdesplan för kommunfullmäktige 2027 2026/114
+- s. 4: 44 Sammanträdesplan för kommunfullmäktige 2027 2026/114 74 - 75
+- s. 22: Kommunfullmäktige fastställer budget 2027 för verksamhet 120 –
+- s. 22: 2026. Presidiet föreslår att revisorernas budget för 2027 ska
+- s. 24: - fastställer kommunstyrelsens ram 2027 till 172,65 mkr.
+- s. 24: - fastställer miljö- och byggnämndens ram 2027 till 5,4 mkr.
+- s. 24: - fastställer vård- och socialnämndens ram 2027 till 271,7 mkr.
 
 **Skola och utbildning (rader med belopp)**
 
-- s. 4: 40 Reglemente för utbildningsnämnden mandatperioden 2026/375
+- s. 4: 40 Reglemente för utbildningsnämnden 2026/375 69
+- s. 24: - fastställer utbildningsnämndens ram 2027 till 191,8 mkr.
+- s. 24: - fastställer utbildningsnämndens investeringsram 2027 till 1,30
+- s. 24: - fastställer utbildningsnämndens förslag till taxor för 2027.
+- s. 32: Utbildning 1 300
+- s. 69: Utbildningsnämndens reglemente 2027-2030.
+- s. 79: utbildningsnämndens område, för perioden 1 november 2025 till 30
+- s. 79: Utbildningsnämndens beslut den 14 oktober 2026, § 45.
 
 **Reformorden**
 
-- Inga reformord i hela texten (6 sidor).
+- Inga reformord i hela texten (88 sidor).

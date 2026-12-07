@@ -2,9 +2,9 @@
 
 Webbplats: https://www.bjuv.se/
 Portal: Ciceron, eNämnd
-Hämtade dokument: 90, hämtfel: 1
+Hämtade dokument: 97, hämtfel: 1
 Mötessida: https://www.bjuv.se/kommun-och-politik/kallelser-och-protokoll/kommunfullmaktige.html
-KF-möten: 2026-02-23, 2026-03-30, 2026-04-27, 2026-06-08, 2026-08-24, 2026-09-28, 2026-10-12, 2026-10-15, 2026-10-26; KS-möten: okända
+KF-möten: 2026-02-23, 2026-03-30, 2026-04-27, 2026-06-08, 2026-08-24, 2026-09-28, 2026-10-12, 2026-10-15, 2026-10-26, 2026-11-30; KS-möten: okända
 Nuvarande sammanfattning: Kommunens budgetsida listar bara budget 2025 och 2026 (med planår 2027–2028). Den säger att budgeten ”fastställs en gång om året, i juni”, men något dokument för budget 2027 eller ett KF-beslut hittades inte.
 Luckor: Hittade inget KF-protokoll från juni 2026 och inga nämndhandlingar för budget 2027. Sökbudgeten (WebSearch) tog slut under arbetet. ”Budget 2026 och ekonomisk plan 2027-2028” (https://www.bjuv.se/download/18.118f46b419a76858e77a27ac/1764589793668/Budget%202026%20och%20ekonomisk%20plan%202027-2028%2020251105.pdf) har inte granskats.
 

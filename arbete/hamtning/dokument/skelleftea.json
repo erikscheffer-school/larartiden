@@ -1,5 +1,37 @@
 [
  {
+  "url": "https://www.norran.se/nyheter/skelleftea/artikel/stram-budget-foreslas-i-skelleftea-kommun/r49kd38j",
+  "titel": "Stram budget föreslås i Skellefteå kommun",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "0f5f306cce984f44a365316acdd12d131caf63c2bdfde44e9bb752d54bbce359",
+  "sökning": 6,
+  "kommunnamn_i_text": true,
+  "budget2027": true,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
+  "url": "https://kommunmannen.se/skelleftea/arende/ks-2026-000090/",
+  "titel": "Fastställd uppdragsplan 2027–2031 för kommunstyrelsen | Skellefteå kommun | Kommunmannen",
+  "typ": "html",
+  "hämtad": "2026-12-07",
+  "sha256": "a609d515db452253da3f96ebc7ac447b1f12415fbb036118c33d68baa15cc99e",
+  "sökning": 2,
+  "kommunnamn_i_text": true,
+  "budget2027": false,
+  "sidor": 1,
+  "nämner_reformen": false,
+  "ord": [],
+  "belopp_nära_träff": false,
+  "träffar": [],
+  "antal_träffar": 0
+ },
+ {
   "url": "https://skelleftea.se/download/18.59b652c01a1f85333a05d52/1795427942836/bilaga_skellefte%C3%A5f%C3%B6rslag_vintercykling%20(2).pdf",
   "titel": "Bilaga till förslag (pdf, nytt fönster)\npdf, 113.3 kB, öppnas i nytt fönster.",
   "typ": "pdf",
